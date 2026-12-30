@@ -21,24 +21,6 @@
     max-width: none !important;
   }
 
-  .print-only-mount {
-    display: block !important;
-  }
-
-  .print-sheet {
-    page-break-after: always;
-    break-after: page;
-  }
-
-  .print-sheet:last-child {
-    page-break-after: auto;
-    break-after: auto;
-  }
-
-  .tata-lembar {
-    grid-template-columns: 1.15fr 1fr !important;
-  }
-
   .lembar-cetak,
   .tabel-peserta tr {
     break-inside: avoid;

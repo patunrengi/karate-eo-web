@@ -40,9 +40,8 @@ export class Store {
       filters: { type: "all", discipline: "all", onlyUnderQuota: false },
       selectedCategoryId: null,
       festivalByeOverrides: {},
-      printPoolSize: 16,
-      printShowScoreBox: true,
       previewOpen: false,
+      exportingPdf: false,
       data: this.#cloneSeed()
     };
   }
@@ -108,6 +107,11 @@ export class Store {
 
   setPreviewOpen(open) {
     this.state.previewOpen = Boolean(open);
+    this.emit();
+  }
+
+  setExportingPdf(exporting) {
+    this.state.exportingPdf = Boolean(exporting);
     this.emit();
   }
 

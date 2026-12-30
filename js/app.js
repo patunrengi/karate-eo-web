@@ -2,7 +2,7 @@ import { Store } from "./store.js";
 import { evaluateCategoryEligibility } from "./rules.js";
 import { generateOpenBracket, renderOpenBracketHtml } from "./bracketOpen.js";
 import { buildFestivalPairing, renderFestivalPairingHtml } from "./bracketFestival.js";
-import { splitIntoPools, buildPrintSheetsHtml } from "./cetakBagan.js";
+import { buildExportSheetHtml, exportSheetToPdf } from "./cetakBagan.js";
 
 const store = new Store();
 
@@ -72,15 +72,21 @@ function bindFestivalDragAndDrop(state, categoryId) {
   });
 }
 
-function ensurePrintMount() {
-  let mount = document.getElementById("print-mount");
-  if (!mount) {
-    mount = document.createElement("div");
-    mount.id = "print-mount";
-    mount.className = "print-only-mount";
-    document.body.appendChild(mount);
+async function handleExportPdf(tournament, category, entries) {
+  store.setExportingPdf(true);
+  try {
+    const htmlContent = buildExportSheetHtml({ tournament, category, entries });
+    const res = await exportSheetToPdf({ htmlContent, tournament, category });
+    if (res.mode === "pdf") {
+      toast(`PDF diunduh: ${res.fileName}`);
+    } else {
+      toast("Library PDF offline, memakai dialog cetak browser.");
+    }
+  } catch {
+    toast("Gagal mengekspor PDF.");
+  } finally {
+    store.setExportingPdf(false);
   }
-  return mount;
 }
 
 function renderTopbar(state) {
@@ -137,7 +143,6 @@ function renderMain(state) {
   const clubMap = new Map(state.data.clubs.map((c) => [c.id, c.name]));
 
   const main = document.getElementById("main-content");
-  const printMount = ensurePrintMount();
 
   if (state.activeRoute === "classes") {
     const { type, discipline, onlyUnderQuota } = state.filters;
@@ -207,14 +212,7 @@ function renderMain(state) {
       state.data.categories[0];
     const entries = buildEntriesForCategory(state, trn.id, activeCat.id);
     const elig = evaluateCategoryEligibility(activeCat, entries.length, trn);
-    const pools = splitIntoPools(entries, Number(state.printPoolSize || 16));
-    const sheetsHtml = buildPrintSheetsHtml({
-      tournament: trn,
-      category: activeCat,
-      pools,
-      showScoreBox: Boolean(state.printShowScoreBox)
-    });
-    printMount.innerHTML = sheetsHtml;
+    const sheetHtml = buildExportSheetHtml({ tournament: trn, category: activeCat, entries });
 
     const catOptions = state.data.categories
       .map((c) => {
@@ -233,26 +231,19 @@ function renderMain(state) {
       bodyHtml = renderFestivalPairingHtml(pairing, clubMap, state.role === "admin");
     }
 
+    const exportLabel = state.exportingPdf ? "Mengunduh PDF..." : "Ekspor PDF";
     const modalHtml = state.previewOpen
       ? `
         <div class="preview-backdrop" id="preview-backdrop">
           <div class="preview-modal">
             <div class="preview-toolbar">
-              <strong>Preview Lembar Cetak (${activeCat.id})</strong>
+              <strong>Preview Ekspor PDF (${activeCat.id})</strong>
               <div class="filters">
-                <select id="sel-pool-size">
-                  <option value="8" ${state.printPoolSize === 8 ? "selected" : ""}>Pool 8</option>
-                  <option value="16" ${state.printPoolSize === 16 ? "selected" : ""}>Pool 16</option>
-                  <option value="32" ${state.printPoolSize === 32 ? "selected" : ""}>Pool 32</option>
-                </select>
-                <label style="font-size:12px;display:flex;align-items:center;gap:4px">
-                  <input type="checkbox" id="chk-score" ${state.printShowScoreBox ? "checked" : ""} /> Kolom Ket.
-                </label>
-                <button class="btn btn-primary" id="btn-modal-print">Cetak</button>
+                <button class="btn btn-primary" id="btn-modal-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
                 <button class="btn" id="btn-close-preview">Tutup</button>
               </div>
             </div>
-            ${sheetsHtml}
+            ${sheetHtml}
           </div>
         </div>
       `
@@ -268,7 +259,7 @@ function renderMain(state) {
           <div class="filters">
             <select id="sel-bracket-cat">${catOptions}</select>
             <button class="btn" id="btn-preview">Preview</button>
-            <button class="btn btn-primary" id="btn-print">Cetak</button>
+            <button class="btn btn-primary" id="btn-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
           </div>
         </div>
         ${bodyHtml}
@@ -278,13 +269,11 @@ function renderMain(state) {
 
     document.getElementById("sel-bracket-cat").onchange = (e) => store.setSelectedCategory(e.target.value);
     document.getElementById("btn-preview").onclick = () => store.setPreviewOpen(true);
-    document.getElementById("btn-print").onclick = () => window.print();
+    document.getElementById("btn-export").onclick = () => handleExportPdf(trn, activeCat, entries);
 
     if (state.previewOpen) {
       document.getElementById("btn-close-preview").onclick = () => store.setPreviewOpen(false);
-      document.getElementById("btn-modal-print").onclick = () => window.print();
-      document.getElementById("sel-pool-size").onchange = (e) => store.setPrintOptions({ printPoolSize: Number(e.target.value) });
-      document.getElementById("chk-score").onchange = (e) => store.setPrintOptions({ printShowScoreBox: e.target.checked });
+      document.getElementById("btn-modal-export").onclick = () => handleExportPdf(trn, activeCat, entries);
     }
 
     if (activeCat.type === "festival") {
@@ -310,7 +299,7 @@ function renderMain(state) {
     <div class="card">
       <h2 style="margin-top:0">Aturan Aktif — ${trn.name}</h2>
       <p style="margin:6px 0">Mode Juara 3 Open: <strong>${trn.thirdPlaceMode}</strong> • Ambang Minimal Open: <strong>${trn.openMinAthletes}</strong> • Kuota Kontingen: <strong>${trn.clubQuota ?? "Tanpa batas"}</strong></p>
-      <p style="margin:6px 0;color:var(--text-muted)">Preview & Cetak tergabung di menu <strong>Bagan Pertandingan</strong>.</p>
+      <p style="margin:6px 0;color:var(--text-muted)">Preview & Ekspor PDF tergabung di menu <strong>Bagan Pertandingan</strong>.</p>
     </div>
   `;
 }
