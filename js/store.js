@@ -21,7 +21,11 @@ export class Store {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return this.#defaultState();
       const parsed = JSON.parse(raw);
-      return { ...this.#defaultState(), ...parsed };
+      return {
+        ...this.#defaultState(),
+        ...parsed,
+        activeRoute: parsed.activeRoute === "print" ? "brackets" : (parsed.activeRoute || "overview")
+      };
     } catch {
       return this.#defaultState();
     }
@@ -34,6 +38,11 @@ export class Store {
       activeTournamentId: INITIAL_SEED.tournaments[0].id,
       activeRoute: "overview",
       filters: { type: "all", discipline: "all", onlyUnderQuota: false },
+      selectedCategoryId: null,
+      festivalByeOverrides: {},
+      printPoolSize: 16,
+      printShowScoreBox: true,
+      previewOpen: false,
       data: this.#cloneSeed()
     };
   }
@@ -62,6 +71,7 @@ export class Store {
 
   setRoute(route) {
     this.state.activeRoute = route;
+    this.state.previewOpen = false;
     this.emit();
   }
 
@@ -72,6 +82,32 @@ export class Store {
 
   setFilter(patch) {
     this.state.filters = { ...this.state.filters, ...patch };
+    this.emit();
+  }
+
+  setSelectedCategory(categoryId) {
+    this.state.selectedCategoryId = categoryId;
+    this.emit();
+  }
+
+  setFestivalBye(categoryId, athleteId) {
+    this.state.festivalByeOverrides = {
+      ...this.state.festivalByeOverrides,
+      [categoryId]: athleteId
+    };
+    this.emit();
+  }
+
+  setPrintOptions(patch) {
+    this.state = {
+      ...this.state,
+      ...patch
+    };
+    this.emit();
+  }
+
+  setPreviewOpen(open) {
+    this.state.previewOpen = Boolean(open);
     this.emit();
   }
 

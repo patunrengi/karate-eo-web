@@ -1,0 +1,215 @@
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.tab-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+.bracket-tree {
+  display: flex;
+  gap: 36px;
+  overflow-x: auto;
+  padding: 14px 6px;
+  align-items: stretch;
+}
+
+.round-col {
+  min-width: 235px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 14px;
+  position: relative;
+}
+
+.round-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.match-card {
+  position: relative;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.round-col:not(:last-child) .match-card::after {
+  content: "";
+  position: absolute;
+  right: -20px;
+  top: 22%;
+  width: 20px;
+  height: 56%;
+  border-top: 2px solid #64748b;
+  border-right: 2px solid #64748b;
+  border-bottom: 2px solid #64748b;
+  pointer-events: none;
+}
+
+.slot-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.slot-idx {
+  font-weight: 700;
+  min-width: 18px;
+  color: var(--primary);
+}
+
+.slot-row.clash {
+  border-color: #ef4444;
+  background: var(--danger-soft);
+}
+
+.slot-row.bye {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.festival-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.pair-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drop-zone {
+  min-height: 44px;
+  border: 1.5px dashed #3b82f6;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--primary-soft);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.drop-zone.drag-over {
+  background: #dbeafe;
+  border-color: var(--primary);
+}
+
+/* Lembar Preview & Cetak Bagan Pertandingan */
+.lembar-cetak {
+  background: #fff;
+  color: #0f172a;
+  border: 1.5px solid #0f172a;
+  padding: 14px 16px;
+  border-radius: 6px;
+}
+
+.kop-lembar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.tata-lembar {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.tabel-peserta {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.tabel-peserta th,
+.tabel-peserta td {
+  border: 1px solid #334155;
+  padding: 5px 7px;
+  text-align: left;
+}
+
+.tabel-peserta th {
+  background: #f1f5f9;
+}
+
+.preview-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 999;
+}
+
+.preview-modal {
+  background: var(--surface);
+  width: min(1120px, 96vw);
+  max-height: 90vh;
+  overflow: auto;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.preview-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.print-only-mount {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .tata-lembar {
+    grid-template-columns: 1fr;
+  }
+}
