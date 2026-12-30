@@ -220,12 +220,14 @@ function renderMain(state) {
     if (!activeCat) {
       main.innerHTML = `
         <div class="card">
-          <div class="toolbar">
-            <div>
-              <h2 style="margin:0">Bagan Pertandingan</h2>
-              <small style="color:var(--text-muted)">Tidak ada kelas untuk filter terpilih.</small>
+          <div class="bracket-toolbar">
+            <div class="bracket-toolbar-row">
+              <div>
+                <h2 style="margin:0">Bagan Pertandingan</h2>
+                <small style="color:var(--text-muted)">Tidak ada kelas untuk filter terpilih.</small>
+              </div>
+              <div class="bracket-filter-group">${filterTabsHtml}</div>
             </div>
-            ${filterTabsHtml}
           </div>
         </div>
       `;
@@ -310,13 +312,14 @@ function renderMain(state) {
     }
 
     const exportLabel = state.exportingPdf ? "Mengunduh PDF..." : "Ekspor PDF";
+    const isOpen = activeCat.type === "open";
     const modalHtml = state.previewOpen
       ? `
         <div class="preview-backdrop" id="preview-backdrop">
           <div class="preview-modal">
             <div class="preview-toolbar">
               <strong>Preview Ekspor PDF (${activeCat.id} • ${sheetItems.length} lembar)</strong>
-              <div class="filters">
+              <div class="bracket-action-group">
                 <button class="btn btn-primary" id="btn-modal-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
                 <button class="btn" id="btn-close-preview">Tutup</button>
               </div>
@@ -329,22 +332,26 @@ function renderMain(state) {
 
     main.innerHTML = `
       <div class="card">
-        <div class="toolbar">
-          <div>
-            <h2 style="margin:0">Bagan Pertandingan — ${activeCat.id}</h2>
-            <small style="color:var(--text-muted)">${activeCat.name} • Peserta: ${entries.length} • <span class="badge ${elig.badgeClass}">${elig.label}</span></small>
+        <div class="bracket-toolbar">
+          <div class="bracket-toolbar-row">
+            <div>
+              <h2 style="margin:0">Bagan Pertandingan — ${activeCat.id}</h2>
+              <small style="color:var(--text-muted)">${activeCat.name} • Peserta: ${entries.length} • <span class="badge ${elig.badgeClass}">${elig.label}</span></small>
+            </div>
+            <div class="bracket-filter-group">
+              ${filterTabsHtml}
+              <select id="sel-bracket-cat">${catOptions}</select>
+            </div>
           </div>
-          <div class="filters" style="flex-wrap:wrap;gap:8px;align-items:center">
-            ${filterTabsHtml}
-            <select id="sel-bracket-cat">${catOptions}</select>
-            ${
-              activeCat.type === "open"
-                ? `<button class="btn" id="btn-regenerate">Generate Ulang</button>
-                   <button class="btn" id="btn-reset-order" ${activeSeed ? "" : "disabled"}>Reset Urutan</button>`
-                : ""
-            }
-            <button class="btn" id="btn-preview">Preview</button>
-            <button class="btn btn-primary" id="btn-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
+          <div class="bracket-toolbar-row">
+            <div class="bracket-action-group">
+              <button class="btn" id="btn-regenerate" ${isOpen ? "" : "disabled"}>Generate Ulang</button>
+              <button class="btn" id="btn-reset-order" ${isOpen && activeSeed ? "" : "disabled"}>Reset Urutan</button>
+            </div>
+            <div class="bracket-action-group">
+              <button class="btn" id="btn-preview">Preview</button>
+              <button class="btn btn-primary" id="btn-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
+            </div>
           </div>
         </div>
         ${bodyHtml}
@@ -371,7 +378,7 @@ function renderMain(state) {
     document.getElementById("btn-export").onclick = exportAllSheets;
 
     const btnRegen = document.getElementById("btn-regenerate");
-    if (btnRegen) {
+    if (btnRegen && isOpen) {
       btnRegen.onclick = () => {
         const nextSeed = (activeSeed || 0) + 1 + Math.floor(Math.random() * 999);
         store.setBracketSeed(activeCat.id, nextSeed);
@@ -380,7 +387,7 @@ function renderMain(state) {
     }
 
     const btnResetOrder = document.getElementById("btn-reset-order");
-    if (btnResetOrder) {
+    if (btnResetOrder && isOpen && activeSeed) {
       btnResetOrder.onclick = () => {
         store.resetBracketSeed(activeCat.id);
         toast("Urutan dikembalikan ke pendaftaran awal.");

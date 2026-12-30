@@ -31,10 +31,6 @@ function shuffleWithSeed(items, seed) {
   return arr;
 }
 
-/**
- * Bagi peserta ke pool kelipatan 8 yang diseimbangkan.
- * Contoh: 10 -> [5, 5], 17 -> [6, 6, 5], <= 8 -> [N].
- */
 export function splitIntoBalancedPools(entries, maxPerPool = 8, seed = 0) {
   if (!entries.length) return [];
   const poolCount = Math.max(1, Math.ceil(entries.length / maxPerPool));
@@ -63,10 +59,6 @@ export function splitIntoBalancedPools(entries, maxPerPool = 8, seed = 0) {
   return pools;
 }
 
-/**
- * Urutkan atlet di dalam satu half dengan interleaving antar-kontingen
- * agar atlet dari kontingen yang sama tidak saling bertetangga di Babak 1.
- */
 function interleaveByClub(list) {
   const byClub = new Map();
   list.forEach((e) => {
@@ -91,9 +83,6 @@ function interleaveByClub(list) {
   return result;
 }
 
-/**
- * Prioritas pisah half (upper half vs lower half) + BYE standar (tanpa super seeding).
- */
 function placeWithHalfSeparation(entries, size, seed = 0) {
   const slots = Array(size).fill(null);
   const byeCount = Math.max(0, size - entries.length);
@@ -118,7 +107,7 @@ function placeWithHalfSeparation(entries, size, seed = 0) {
 
   const byeSet = new Set(byeOrder);
   byeSet.forEach((idx) => {
-    slots[idx] = { isBye: true, name: "BYE", clubId: null, startNo: "" };
+    slots[idx] = { isBye: true, name: "", clubId: null, startNo: "" };
   });
 
   const upperOpen = [];
@@ -129,7 +118,6 @@ function placeWithHalfSeparation(entries, size, seed = 0) {
     else lowerOpen.push(i);
   }
 
-  // Kelompokkan per kontingen dan distribusikan seimbang ke upper vs lower half
   const byClub = new Map();
   entries.forEach((e) => {
     const key = e.clubId || `solo-${e.athleteId}`;
@@ -180,7 +168,7 @@ function placeWithHalfSeparation(entries, size, seed = 0) {
 export function generateOpenBracket(entries, tournament, seed = 0) {
   if (!entries.length) return { rounds: [], thirdPlaceMatch: null, size: 0 };
 
-  const size = Math.max(2, nextPowerOfTwo(entries.length));
+  const size = Math.max(8, nextPowerOfTwo(entries.length));
   const slots = placeWithHalfSeparation(entries, size, seed);
 
   const rounds = [];
@@ -195,6 +183,7 @@ export function generateOpenBracket(entries, tournament, seed = 0) {
     for (let i = 0; i < currentSlots.length; i += 2) {
       const a = currentSlots[i];
       const b = currentSlots[i + 1];
+      const isByeMatch = (a.isBye && !b.isBye) || (b.isBye && !a.isBye) || (a.isBye && b.isBye);
       const sameClub = Boolean(
         a &&
           b &&
@@ -211,13 +200,14 @@ export function generateOpenBracket(entries, tournament, seed = 0) {
         round: roundIdx,
         slotA: a,
         slotB: b,
-        sameClubClash: sameClub
+        sameClubClash: sameClub,
+        hiddenByeMatch: roundIdx === 1 && isByeMatch
       };
       matches.push(match);
 
-      if (a.isBye && !b.isBye) nextSlots.push(b);
-      else if (b.isBye && !a.isBye) nextSlots.push(a);
-      else nextSlots.push({ isBye: false, name: `Pemenang ${match.id}`, clubId: null, startNo: "", pending: true });
+      if (a.isBye && !b.isBye) nextSlots.push({ ...b, advancedByBye: true });
+      else if (b.isBye && !a.isBye) nextSlots.push({ ...a, advancedByBye: true });
+      else nextSlots.push({ isBye: false, name: "", clubId: null, startNo: "", pending: true });
     }
 
     rounds.push({
@@ -231,7 +221,7 @@ export function generateOpenBracket(entries, tournament, seed = 0) {
 
   const thirdPlaceMatch =
     tournament?.thirdPlaceMode === "perebutan" && rounds.length >= 2
-      ? { id: "J3-PLAYOFF", label: "Perebutan Juara 3", slotA: "Kalah SF-1", slotB: "Kalah SF-2" }
+      ? { id: "J3-PLAYOFF", label: "Perebutan Juara 3", slotA: "", slotB: "" }
       : null;
 
   return { rounds, thirdPlaceMatch, size };
@@ -274,21 +264,22 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
       }
 
       const y = centerY - cardH / 2;
-      roundPos.push({ x, y, centerY });
+      roundPos.push({ x, y, centerY, hidden: m.hiddenByeMatch });
 
       const renderSlot = (s, cornerClass) => {
-        if (s.isBye) {
-          return `<div class="slot-row bye ${compact ? "slot-compact" : ""}"><span class="slot-idx neutral">—</span><span>BYE</span><small>—</small></div>`;
+        const isEmpty = !s || s.isBye || s.pending;
+        if (isEmpty) {
+          return `<div class="slot-row empty-slot ${compact ? "slot-compact" : ""}"><span class="slot-idx ${cornerClass}-empty"></span><span></span><small></small></div>`;
         }
         const club = clubMap.get(s.clubId) || "";
-        const clashClass = m.sameClubClash && !s.pending ? "clash" : "";
-        const badgeText = s.startNo || "—";
-        const badgeClass = s.pending ? "neutral" : cornerClass;
-        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(s.name)} — ${escapeHtml(club)}"><span class="slot-idx ${badgeClass}">${escapeHtml(badgeText)}</span><span>${escapeHtml(s.name)}</span><small>${escapeHtml(club)}</small></div>`;
+        const clashClass = m.sameClubClash ? "clash" : "";
+        const badgeText = s.startNo || "";
+        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(s.name)} — ${escapeHtml(club)}"><span class="slot-idx ${cornerClass}">${escapeHtml(badgeText)}</span><span>${escapeHtml(s.name)}</span><small>${escapeHtml(club)}</small></div>`;
       };
 
+      const hiddenClass = m.hiddenByeMatch ? "match-card-hidden" : "";
       cardsHtml.push(
-        `<div class="match-card-abs ${compact ? "card-compact" : ""}" style="left:${x}px;top:${y}px;width:${cardW}px;height:${cardH}px">${renderSlot(m.slotA, "aka")}${renderSlot(m.slotB, "ao")}</div>`
+        `<div class="match-card-abs ${hiddenClass} ${compact ? "card-compact" : ""}" style="left:${x}px;top:${y}px;width:${cardW}px;height:${cardH}px">${renderSlot(m.slotA, "aka")}${renderSlot(m.slotB, "ao")}</div>`
       );
     });
 
@@ -302,20 +293,22 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
     next.forEach((target, nIdx) => {
       const a = curr[nIdx * 2];
       const b = curr[nIdx * 2 + 1];
-      const midX = a.x + cardW + gapX / 2;
+      const midX = target.x - gapX / 2;
 
-      if (a && b) {
-        paths.push(`<path d="M ${a.x + cardW} ${a.centerY} H ${midX} V ${b.centerY} H ${b.x}" fill="none" stroke="#475569" stroke-width="1.8" />`);
+      if (a && !a.hidden && b && !b.hidden) {
+        paths.push(`<path d="M ${a.x + cardW} ${a.centerY} H ${midX} V ${b.centerY} H ${b.x + cardW}" fill="none" stroke="#475569" stroke-width="1.8" />`);
         paths.push(`<path d="M ${midX} ${target.centerY} H ${target.x}" fill="none" stroke="#475569" stroke-width="1.8" />`);
-      } else if (a) {
-        paths.push(`<path d="M ${a.x + cardW} ${a.centerY} H ${target.x}" fill="none" stroke="#475569" stroke-width="1.8" />`);
+      } else if (a && !a.hidden) {
+        paths.push(`<path d="M ${a.x + cardW} ${a.centerY} H ${midX} V ${target.centerY} H ${target.x}" fill="none" stroke="#475569" stroke-width="1.8" />`);
+      } else if (b && !b.hidden) {
+        paths.push(`<path d="M ${b.x + cardW} ${b.centerY} H ${midX} V ${target.centerY} H ${target.x}" fill="none" stroke="#475569" stroke-width="1.8" />`);
       }
     });
   }
 
   const j3Html = bracket.thirdPlaceMatch
-    ? `<div class="j3-note"><strong>${escapeHtml(bracket.thirdPlaceMatch.label)}:</strong> ${escapeHtml(bracket.thirdPlaceMatch.slotA)} vs ${escapeHtml(bracket.thirdPlaceMatch.slotB)}</div>`
-    : `<div class="j3-note"><small>Juara 3: Bersama (sesuai pengaturan turnamen).</small></div>`;
+    ? `<div class="j3-note"><strong>${escapeHtml(bracket.thirdPlaceMatch.label)}</strong></div>`
+    : `<div class="j3-note"><small>Juara 3: Bersama</small></div>`;
 
   return `
     <div class="bracket-scroll ${compact ? "compact-wrap" : ""}">
