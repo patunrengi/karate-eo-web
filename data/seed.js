@@ -1,0 +1,91 @@
+export const INITIAL_SEED = {
+  tournaments: [
+    {
+      id: "trn-2026-01",
+      name: "Kejuaraan Karate Wali Kota Cup 2026",
+      status: "buka pendaftaran",
+      thirdPlaceMode: "bersama",
+      clubQuota: 30,
+      openMinAthletes: 2,
+      festivalByeRule: "auto_medal_matchcard",
+      lockDrawing: false
+    },
+    {
+      id: "trn-2026-02",
+      name: "Festival Karate Pelajar Daerah 2026",
+      status: "draft",
+      thirdPlaceMode: "perebutan",
+      clubQuota: null,
+      openMinAthletes: 3,
+      festivalByeRule: "exhibition",
+      lockDrawing: false
+    }
+  ],
+  clubs: [
+    { id: "club-01", name: "Dojo Bina Prestasi", quotaOverride: null },
+    { id: "club-02", name: "Dojo SD Lanraki 1", quotaOverride: null },
+    { id: "club-03", name: "INKAI Makassar", quotaOverride: null },
+    { id: "club-04", name: "KKI Sulawesi Selatan", quotaOverride: null },
+    { id: "club-05", name: "Lemkari Kota", quotaOverride: null },
+    { id: "club-06", name: "Shotokan Jaya", quotaOverride: null },
+    { id: "club-07", name: " Wadokai Nusantara", quotaOverride: null },
+    { id: "club-08", name: "BKC Dojo Pusat", quotaOverride: null }
+  ],
+  categories: [
+    { id: "F01", type: "festival", name: "Pra Usia Dini Kata Perorangan Putra", ageGroup: "Pra Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F02", type: "festival", name: "Pra Usia Dini Kumite Perorangan -25 Kg Putra", ageGroup: "Pra Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-25 Kg", weightMinKg: null, weightMaxKg: 25, parentOpenCategoryId: null },
+    { id: "F04", type: "festival", name: "Pra Usia Dini Kata Perorangan Putri", ageGroup: "Pra Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: "P04" },
+    { id: "F06", type: "festival", name: "Pra Usia Dini Kumite Perorangan +20 Kg Putri", ageGroup: "Pra Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "+20 Kg", weightMinKg: 20, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F07", type: "festival", name: "Usia Dini Kata Perorangan Putra", ageGroup: "Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: "P07" },
+    { id: "F08", type: "festival", name: "Usia Dini Kumite Perorangan -30 Kg Putra", ageGroup: "Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-30 Kg", weightMinKg: null, weightMaxKg: 30, parentOpenCategoryId: "P08" },
+    { id: "F09", type: "festival", name: "Usia Dini Kumite Perorangan +30 Kg Putra", ageGroup: "Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "+30 Kg", weightMinKg: 30, weightMaxKg: null, parentOpenCategoryId: "P09" },
+    { id: "F10", type: "festival", name: "Usia Dini Kata Perorangan Putri", ageGroup: "Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: "P10" },
+    { id: "F13", type: "festival", name: "Pra Pemula Kata Perorangan Putra", ageGroup: "Pra Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: "P13" },
+    { id: "F14", type: "festival", name: "Pra Pemula Kumite Perorangan -30 Kg Putra", ageGroup: "Pra Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-30 Kg", weightMinKg: null, weightMaxKg: 30, parentOpenCategoryId: "P14" },
+    { id: "F16", type: "festival", name: "Pra Pemula Kumite Perorangan +30 Kg Putra", ageGroup: "Pra Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "+30 Kg", weightMinKg: 30, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F17", type: "festival", name: "Pra Pemula Kata Perorangan Putri", ageGroup: "Pra Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F18", type: "festival", name: "Pra Pemula Kumite Perorangan -30 Kg Putri", ageGroup: "Pra Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-30 Kg", weightMinKg: null, weightMaxKg: 30, parentOpenCategoryId: null },
+    { id: "F21", type: "festival", name: "Pemula Kata Perorangan Putra", ageGroup: "Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F22", type: "festival", name: "Pemula Kumite Perorangan -57 Kg Putra", ageGroup: "Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-57 Kg", weightMinKg: null, weightMaxKg: 57, parentOpenCategoryId: null },
+    { id: "F26", type: "festival", name: "Pemula Kata Perorangan Putri", ageGroup: "Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "F27", type: "festival", name: "Pemula Kumite Perorangan -47 Kg Putri", ageGroup: "Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-47 Kg", weightMinKg: null, weightMaxKg: 47, parentOpenCategoryId: null },
+    { id: "F31", type: "festival", name: "Cadet Kata Perorangan Putra", ageGroup: "Cadet", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P04", type: "open", name: "Pra Usia Dini Kata Perorangan Putri", ageGroup: "Pra Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P05", type: "open", name: "Pra Usia Dini Kumite Perorangan -20 Kg Putri", ageGroup: "Pra Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-20 Kg", weightMinKg: null, weightMaxKg: 20, parentOpenCategoryId: null },
+    { id: "P07", type: "open", name: "Usia Dini Kata Perorangan Putra", ageGroup: "Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P08", type: "open", name: "Usia Dini Kumite Perorangan -30 Kg Putra", ageGroup: "Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-30 Kg", weightMinKg: null, weightMaxKg: 30, parentOpenCategoryId: null },
+    { id: "P09", type: "open", name: "Usia Dini Kumite Perorangan +30 Kg Putra", ageGroup: "Usia Dini", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "+30 Kg", weightMinKg: 30, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P10", type: "open", name: "Usia Dini Kata Perorangan Putri", ageGroup: "Usia Dini", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P13", type: "open", name: "Pra Pemula Kata Perorangan Putra", ageGroup: "Pra Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P14", type: "open", name: "Pra Pemula Kumite Perorangan -30 Kg Putra", ageGroup: "Pra Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-30 Kg", weightMinKg: null, weightMaxKg: 30, parentOpenCategoryId: null },
+    { id: "P16", type: "open", name: "Pra Pemula Kata Perorangan Putri", ageGroup: "Pra Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P18", type: "open", name: "Pra Pemula Kumite Perorangan +30 Kg Putri", ageGroup: "Pra Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "+30 Kg", weightMinKg: 30, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P19", type: "open", name: "Pemula Kata Perorangan Putra", ageGroup: "Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P20", type: "open", name: "Pemula Kumite Perorangan -57 Kg Putra", ageGroup: "Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-57 Kg", weightMinKg: null, weightMaxKg: 57, parentOpenCategoryId: null },
+    { id: "P21", type: "open", name: "Pemula Kumite Perorangan +57 Kg Putra", ageGroup: "Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "+57 Kg", weightMinKg: 57, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P22", type: "open", name: "Pemula Kata Perorangan Putri", ageGroup: "Pemula", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P23", type: "open", name: "Pemula Kumite Perorangan -47 Kg Putri", ageGroup: "Pemula", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-47 Kg", weightMinKg: null, weightMaxKg: 47, parentOpenCategoryId: null },
+    { id: "P27", type: "open", name: "Cadet Kumite Perorangan +63 Kg Putra", ageGroup: "Cadet", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "+63 Kg", weightMinKg: 63, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P28", type: "open", name: "Cadet Kata Perorangan Putri", ageGroup: "Cadet", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P29", type: "open", name: "Cadet Kumite Perorangan -54 Kg Putri", ageGroup: "Cadet", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-54 Kg", weightMinKg: null, weightMaxKg: 54, parentOpenCategoryId: null },
+    { id: "P31", type: "open", name: "Junior Kata Perorangan Putra", ageGroup: "Junior", discipline: "Kata", mode: "Perorangan", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P32", type: "open", name: "Junior Kumite Perorangan -67 Kg Putra", ageGroup: "Junior", discipline: "Kumite", mode: "Perorangan", gender: "Putra", weightLabel: "-67 Kg", weightMinKg: null, weightMaxKg: 67, parentOpenCategoryId: null },
+    { id: "P34", type: "open", name: "Junior Kata Perorangan Putri", ageGroup: "Junior", discipline: "Kata", mode: "Perorangan", gender: "Putri", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null },
+    { id: "P35", type: "open", name: "Junior Kumite Perorangan -55 Kg Putri", ageGroup: "Junior", discipline: "Kumite", mode: "Perorangan", gender: "Putri", weightLabel: "-55 Kg", weightMinKg: null, weightMaxKg: 55, parentOpenCategoryId: null },
+    { id: "P90", type: "open", name: "Pra Pemula Kata Beregu Putra", ageGroup: "Pra Pemula", discipline: "Kata", mode: "Beregu", gender: "Putra", weightLabel: null, weightMinKg: null, weightMaxKg: null, parentOpenCategoryId: null }
+  ],
+  athletes: [
+    { id: "ath-001", nik: "7371000000000001", name: "Abdul Hafizh Hasriadi", clubId: "club-02", age: 6, gender: "Putra", weightKg: null, docType: "Akta Lahir", docStatus: "valid", docNote: "" },
+    { id: "ath-002", nik: "7371000000000002", name: "Muhammad Ammar Zubair", clubId: "club-02", age: 7, gender: "Putra", weightKg: null, docType: "Akta Lahir", docStatus: "valid", docNote: "" },
+    { id: "ath-003", nik: "7371000000000003", name: "Muh Fadil Saputra", clubId: "club-02", age: 7, gender: "Putra", weightKg: 24, docType: "Akta Lahir", docStatus: "menunggu", docNote: "" },
+    { id: "ath-004", nik: "7371000000000004", name: "Nayla Putri Maharani", clubId: "club-01", age: 10, gender: "Putri", weightKg: 32, docType: "Akta Lahir", docStatus: "valid", docNote: "" },
+    { id: "ath-005", nik: "7371000000000005", name: "Raka Pratama Wijaya", clubId: "club-03", age: 14, gender: "Putra", weightKg: 61, docType: "Akta Lahir", docStatus: "ditolak", docNote: "Scan Akta buram" }
+  ],
+  registrations: [
+    { id: "reg-001", tournamentId: "trn-2026-01", categoryId: "F01", athleteId: "ath-001", clubId: "club-02", movedFromCategoryId: null, moveReason: "" },
+    { id: "reg-002", tournamentId: "trn-2026-01", categoryId: "F01", athleteId: "ath-002", clubId: "club-02", movedFromCategoryId: null, moveReason: "" },
+    { id: "reg-003", tournamentId: "trn-2026-01", categoryId: "F02", athleteId: "ath-003", clubId: "club-02", movedFromCategoryId: null, moveReason: "" },
+    { id: "reg-004", tournamentId: "trn-2026-01", categoryId: "P04", athleteId: "ath-004", clubId: "club-01", movedFromCategoryId: null, moveReason: "" },
+    { id: "reg-005", tournamentId: "trn-2026-01", categoryId: "P27", athleteId: "ath-005", clubId: "club-03", movedFromCategoryId: null, moveReason: "" }
+  ]
+};
