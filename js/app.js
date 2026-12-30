@@ -1,8 +1,17 @@
 import { Store } from "./store.js";
 import { evaluateCategoryEligibility } from "./rules.js";
-import { generateOpenBracket, renderOpenBracketHtml } from "./bracketOpen.js";
+import {
+  splitIntoBalancedPools,
+  generateOpenBracket,
+  renderOpenBracketHtml
+} from "./bracketOpen.js";
 import { buildFestivalPairing, renderFestivalPairingHtml } from "./bracketFestival.js";
-import { buildExportSheetHtml, exportSheetToPdf } from "./cetakBagan.js";
+import {
+  buildPdfFileName,
+  buildExportSheetHtml,
+  buildFinalPoolSheetHtml,
+  exportSheetToPdf
+} from "./cetakBagan.js";
 
 const store = new Store();
 
@@ -70,23 +79,6 @@ function bindFestivalDragAndDrop(state, categoryId) {
     store.setFestivalBye(categoryId, athleteId);
     toast("Slot BYE Festival diperbarui.");
   });
-}
-
-async function handleExportPdf(tournament, category, entries) {
-  store.setExportingPdf(true);
-  try {
-    const htmlContent = buildExportSheetHtml({ tournament, category, entries });
-    const res = await exportSheetToPdf({ htmlContent, tournament, category });
-    if (res.mode === "pdf") {
-      toast(`PDF diunduh: ${res.fileName}`);
-    } else {
-      toast("Library PDF offline, memakai dialog cetak browser.");
-    }
-  } catch {
-    toast("Gagal mengekspor PDF.");
-  } finally {
-    store.setExportingPdf(false);
-  }
 }
 
 function renderTopbar(state) {
@@ -206,15 +198,99 @@ function renderMain(state) {
   }
 
   if (state.activeRoute === "brackets") {
+    const bracketType = state.filters?.type || "all";
+    const filteredCategories = state.data.categories.filter(
+      (c) => bracketType === "all" || c.type === bracketType
+    );
+
     const activeCat =
-      state.data.categories.find((c) => c.id === state.selectedCategoryId) ||
-      state.data.categories.find((c) => c.id === "P13") ||
-      state.data.categories[0];
+      filteredCategories.find((c) => c.id === state.selectedCategoryId) ||
+      filteredCategories.find((c) => c.id === "P13") ||
+      filteredCategories[0] ||
+      null;
+
+    const filterTabsHtml = `
+      <div class="tab-bar" role="tablist" aria-label="Filter Tipe Bagan">
+        <button class="tab-btn ${bracketType === "all" ? "active" : ""}" data-bracket-type="all">Semua</button>
+        <button class="tab-btn ${bracketType === "open" ? "active" : ""}" data-bracket-type="open">Open (P*)</button>
+        <button class="tab-btn ${bracketType === "festival" ? "active" : ""}" data-bracket-type="festival">Festival (F*)</button>
+      </div>
+    `;
+
+    if (!activeCat) {
+      main.innerHTML = `
+        <div class="card">
+          <div class="toolbar">
+            <div>
+              <h2 style="margin:0">Bagan Pertandingan</h2>
+              <small style="color:var(--text-muted)">Tidak ada kelas untuk filter terpilih.</small>
+            </div>
+            ${filterTabsHtml}
+          </div>
+        </div>
+      `;
+      document.querySelectorAll("[data-bracket-type]").forEach((b) => {
+        b.onclick = () => store.setFilter({ type: b.dataset.bracket-type });
+      });
+      return;
+    }
+
     const entries = buildEntriesForCategory(state, trn.id, activeCat.id);
     const elig = evaluateCategoryEligibility(activeCat, entries.length, trn);
-    const sheetHtml = buildExportSheetHtml({ tournament: trn, category: activeCat, entries });
 
-    const catOptions = state.data.categories
+    const pools = splitIntoBalancedPools(entries, 8);
+    const sheetItems = pools.map((p) => ({
+      key: `pool-${p.index}`,
+      label: pools.length > 1 ? `Pool ${p.index}` : "Lembar 1",
+      fileName: buildPdfFileName(activeCat.id, p.index, pools.length, false),
+      html: buildExportSheetHtml({
+        tournament: trn,
+        category: activeCat,
+        entries: p.entries,
+        clubMap,
+        poolLabel: p.label,
+        totalPools: pools.length,
+        poolIndex: p.index
+      })
+    }));
+
+    if (pools.length > 1) {
+      sheetItems.push({
+        key: "final",
+        label: "Final Antar-Pool",
+        fileName: buildPdfFileName(activeCat.id, 0, pools.length, true),
+        html: buildFinalPoolSheetHtml({
+          tournament: trn,
+          category: activeCat,
+          pools,
+          clubMap
+        })
+      });
+    }
+
+    const previewSheetsHtml = sheetItems.map((s) => s.html).join("");
+
+    const exportAllSheets = async () => {
+      store.setExportingPdf(true);
+      try {
+        let usedFallback = false;
+        for (const sheet of sheetItems) {
+          const res = await exportSheetToPdf({ htmlContent: sheet.html, fileName: sheet.fileName });
+          if (res.mode !== "pdf") usedFallback = true;
+        }
+        toast(
+          usedFallback
+            ? "Library PDF offline, memakai dialog cetak browser."
+            : `${sheetItems.length} file PDF siap diunduh.`
+        );
+      } catch {
+        toast("Gagal mengekspor PDF.");
+      } finally {
+        store.setExportingPdf(false);
+      }
+    };
+
+    const catOptions = filteredCategories
       .map((c) => {
         const cnt = countByCat.get(c.id) || 0;
         return `<option value="${c.id}" ${c.id === activeCat.id ? "selected" : ""}>${c.id} — ${c.name} (${cnt})</option>`;
@@ -237,13 +313,13 @@ function renderMain(state) {
         <div class="preview-backdrop" id="preview-backdrop">
           <div class="preview-modal">
             <div class="preview-toolbar">
-              <strong>Preview Ekspor PDF (${activeCat.id})</strong>
+              <strong>Preview Ekspor PDF (${activeCat.id} • ${sheetItems.length} lembar)</strong>
               <div class="filters">
                 <button class="btn btn-primary" id="btn-modal-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
                 <button class="btn" id="btn-close-preview">Tutup</button>
               </div>
             </div>
-            ${sheetHtml}
+            ${previewSheetsHtml}
           </div>
         </div>
       `
@@ -256,7 +332,8 @@ function renderMain(state) {
             <h2 style="margin:0">Bagan Pertandingan — ${activeCat.id}</h2>
             <small style="color:var(--text-muted)">${activeCat.name} • Peserta: ${entries.length} • <span class="badge ${elig.badgeClass}">${elig.label}</span></small>
           </div>
-          <div class="filters">
+          <div class="filters" style="flex-wrap:wrap;gap:8px;align-items:center">
+            ${filterTabsHtml}
             <select id="sel-bracket-cat">${catOptions}</select>
             <button class="btn" id="btn-preview">Preview</button>
             <button class="btn btn-primary" id="btn-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
@@ -267,13 +344,27 @@ function renderMain(state) {
       ${modalHtml}
     `;
 
+    document.querySelectorAll("[data-bracket-type]").forEach((b) => {
+      b.onclick = () => {
+        const nextType = b.dataset.bracketType;
+        const nextList = state.data.categories.filter(
+          (c) => nextType === "all" || c.type === nextType
+        );
+        const keepCurrent = nextList.some((c) => c.id === state.selectedCategoryId);
+        if (!keepCurrent && nextList[0]) {
+          store.setSelectedCategory(nextList[0].id);
+        }
+        store.setFilter({ type: nextType });
+      };
+    });
+
     document.getElementById("sel-bracket-cat").onchange = (e) => store.setSelectedCategory(e.target.value);
     document.getElementById("btn-preview").onclick = () => store.setPreviewOpen(true);
-    document.getElementById("btn-export").onclick = () => handleExportPdf(trn, activeCat, entries);
+    document.getElementById("btn-export").onclick = exportAllSheets;
 
     if (state.previewOpen) {
       document.getElementById("btn-close-preview").onclick = () => store.setPreviewOpen(false);
-      document.getElementById("btn-modal-export").onclick = () => handleExportPdf(trn, activeCat, entries);
+      document.getElementById("btn-modal-export").onclick = exportAllSheets;
     }
 
     if (activeCat.type === "festival") {

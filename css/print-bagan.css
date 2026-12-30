@@ -1,7 +1,7 @@
 @media print {
   @page {
-    size: A4 landscape;
-    margin: 9mm;
+    size: A4 portrait;
+    margin: 8mm;
   }
 
   .topbar,

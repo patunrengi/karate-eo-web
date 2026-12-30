@@ -1,3 +1,5 @@
+import { generateOpenBracket, renderOpenBracketHtml } from "./bracketOpen.js";
+
 function escapeHtml(str = "") {
   return String(str)
     .replaceAll("&", "&amp;")
@@ -14,68 +16,46 @@ function sanitizeFileName(name = "") {
     .replace(/^-|-$/g, "");
 }
 
-function buildBaganBawahHtml(entries, thirdPlaceMode) {
-  if (!entries.length) {
-    return `<div class="slot-row bye">Belum ada peserta terdaftar pada kelas ini.</div>`;
-  }
-
-  const pairs = [];
-  for (let i = 0; i < entries.length; i += 2) {
-    const a = entries[i];
-    const b = entries[i + 1];
-    pairs.push(`
-      <div class="pair-card" style="background:#fff;border-color:#475569;padding:8px 10px">
-        <div style="font-size:11px;font-weight:700;color:#334155">Partai #${i / 2 + 1}</div>
-        <div class="slot-row" style="background:#f8fafc;color:#0f172a">
-          <span class="slot-idx">${i + 1}</span>
-          <span>${escapeHtml(a.startNo)} • ${escapeHtml(a.name)}</span>
-          <small>${escapeHtml(a.clubName)}</small>
-        </div>
-        ${
-          b
-            ? `<div class="slot-row" style="background:#f8fafc;color:#0f172a">
-                <span class="slot-idx">${i + 2}</span>
-                <span>${escapeHtml(b.startNo)} • ${escapeHtml(b.name)}</span>
-                <small>${escapeHtml(b.clubName)}</small>
-              </div>`
-            : `<div class="slot-row bye"><span>BYE (Lolos otomatis)</span><small>—</small></div>`
-        }
-      </div>
-    `);
-  }
-
-  const j3Label = thirdPlaceMode === "perebutan" ? "Perebutan Juara 3" : "Juara 3 Bersama";
-  return `
-    <div>
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-        <strong style="font-size:12px;text-transform:uppercase">Bagan Pertandingan</strong>
-        <span style="font-size:12px;color:#334155">Final • ${escapeHtml(j3Label)}</span>
-      </div>
-      <div class="bagan-bawah-grid">${pairs.join("")}</div>
-    </div>
-  `;
+export function buildPdfFileName(categoryId, poolIndex, totalPools, isFinalSheet = false) {
+  const safeId = sanitizeFileName(categoryId);
+  if (isFinalSheet) return `${safeId}-Final.pdf`;
+  if (totalPools <= 1) return `${safeId}.pdf`;
+  return `${safeId}-Pool-${poolIndex}.pdf`;
 }
 
-export function buildExportSheetHtml({ tournament, category, entries }) {
+export function buildExportSheetHtml({
+  tournament,
+  category,
+  entries,
+  clubMap,
+  poolLabel = "",
+  totalPools = 1,
+  poolIndex = 1
+}) {
+  const bracket = generateOpenBracket(entries, tournament);
+  const treeHtml = renderOpenBracketHtml(bracket, clubMap, { compact: true });
+  const subLabel = totalPools > 1 ? ` • ${poolLabel} (${poolIndex}/${totalPools})` : "";
+
   return `
-    <section class="lembar-cetak">
+    <section class="lembar-cetak lembar-a4">
       <div class="kop-lembar">
         <div>
           <div style="font-size:11px;font-weight:700;letter-spacing:.04em">${escapeHtml(tournament.name)}</div>
           <h3 style="margin:2px 0">${escapeHtml(category.id)} — ${escapeHtml(category.name)}</h3>
-          <small>Tipe: ${escapeHtml(category.type.toUpperCase())} • Disiplin: ${escapeHtml(category.discipline || "-")}</small>
+          <small>Tipe: ${escapeHtml(category.type.toUpperCase())} • Disiplin: ${escapeHtml(category.discipline || "-")}${escapeHtml(subLabel)}</small>
         </div>
         <div style="text-align:right;font-size:12px">
           <div><strong>LEMBAR BAGAN</strong></div>
           <div>Peserta: <strong>${entries.length}</strong></div>
         </div>
       </div>
+
       <div class="tata-lembar">
         <table class="tabel-peserta">
           <thead>
             <tr>
-              <th style="width:52px">No.</th>
-              <th style="width:92px">No. Dada</th>
+              <th style="width:46px">No.</th>
+              <th style="width:86px">No. Dada</th>
               <th>Nama</th>
               <th>Kontingen</th>
             </tr>
@@ -99,20 +79,56 @@ export function buildExportSheetHtml({ tournament, category, entries }) {
             }
           </tbody>
         </table>
-        ${buildBaganBawahHtml(entries, tournament.thirdPlaceMode)}
+
+        <div class="lembar-bagan-wrap">
+          <div class="lembar-section-title">Pohon Bagan Pertandingan${escapeHtml(subLabel)}</div>
+          ${treeHtml}
+        </div>
       </div>
     </section>
   `;
 }
 
-export async function exportSheetToPdf({ htmlContent, tournament, category }) {
-  const fileName = `Bagan-${sanitizeFileName(category.id)}-${sanitizeFileName(tournament.name)}.pdf`;
+export function buildFinalPoolSheetHtml({ tournament, category, pools, clubMap }) {
+  const finalists = pools.map((p) => ({
+    athleteId: `JUARA-P${p.index}`,
+    clubId: null,
+    startNo: `P${p.index}`,
+    name: `Juara ${p.label}`,
+    clubName: "Antar-Pool"
+  }));
+  const bracket = generateOpenBracket(finalists, tournament);
+  const treeHtml = renderOpenBracketHtml(bracket, clubMap, { compact: true });
 
+  return `
+    <section class="lembar-cetak lembar-a4">
+      <div class="kop-lembar">
+        <div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:.04em">${escapeHtml(tournament.name)}</div>
+          <h3 style="margin:2px 0">${escapeHtml(category.id)} — ${escapeHtml(category.name)}</h3>
+          <small>Babak Lanjutan / Final Antar-Pool (${pools.length} Pool)</small>
+        </div>
+        <div style="text-align:right;font-size:12px">
+          <div><strong>FINAL KELAS</strong></div>
+          <div>Juara Pool: <strong>${pools.length}</strong></div>
+        </div>
+      </div>
+      <div class="tata-lembar">
+        <div class="lembar-bagan-wrap">
+          <div class="lembar-section-title">Pohon Bagan Final Antar-Pool</div>
+          ${treeHtml}
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+export async function exportSheetToPdf({ htmlContent, fileName }) {
   const host = document.createElement("div");
   host.style.position = "fixed";
   host.style.left = "-99999px";
   host.style.top = "0";
-  host.style.width = "1120px";
+  host.style.width = "794px"; // A4 portrait ~96dpi
   host.style.background = "#ffffff";
   host.innerHTML = htmlContent;
   document.body.appendChild(host);
@@ -124,11 +140,11 @@ export async function exportSheetToPdf({ htmlContent, tournament, category }) {
       await window
         .html2pdf()
         .set({
-          margin: [8, 8, 8, 8],
+          margin: [6, 6, 6, 6],
           filename: fileName,
           image: { type: "jpeg", quality: 0.98 },
           html2canvas: { scale: 2, useCORS: true, backgroundColor: "#ffffff" },
-          jsPDF: { unit: "mm", format: "a4", orientation: "landscape" }
+          jsPDF: { unit: "mm", format: "a4", orientation: "portrait" }
         })
         .from(target)
         .save();

@@ -65,6 +65,11 @@
   z-index: 1;
 }
 
+.card-compact {
+  padding: 5px 7px;
+  gap: 4px;
+}
+
 .slot-row {
   height: 30px;
   display: flex;
@@ -77,6 +82,12 @@
   border: 1px solid var(--border);
   font-size: 12px;
   overflow: hidden;
+}
+
+.slot-compact {
+  height: 24px;
+  font-size: 11px;
+  padding: 0 6px;
 }
 
 .slot-row > span:nth-child(2) {
@@ -108,6 +119,15 @@
 .slot-row.bye {
   color: var(--text-muted);
   font-style: italic;
+}
+
+.j3-note {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border: 1px dashed #64748b;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #1e293b;
 }
 
 .festival-grid {
@@ -143,13 +163,25 @@
   border-color: var(--primary);
 }
 
-/* Lembar Preview & Ekspor PDF (Tabel di atas, Bagan di bawah) */
+/* Lembar Preview & Ekspor PDF (A4 Portrait, Tabel di Atas, Bagan di Bawah) */
 .lembar-cetak {
   background: #fff;
   color: #0f172a;
   border: 1.5px solid #0f172a;
-  padding: 16px 18px;
-  border-radius: 6px;
+  padding: 14px 16px;
+  border-radius: 4px;
+}
+
+.lembar-a4 {
+  width: 100%;
+  max-width: 794px;
+  min-height: 1040px;
+  margin: 0 auto 16px;
+  box-sizing: border-box;
+}
+
+.lembar-a4:last-child {
+  margin-bottom: 0;
 }
 
 .kop-lembar {
@@ -162,10 +194,23 @@
   gap: 12px;
 }
 
+.lembar-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.lembar-bagan-wrap {
+  border-top: 1px solid #cbd5e1;
+  padding-top: 10px;
+}
+
 .tata-lembar {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
 }
 
 .tabel-peserta {
@@ -185,12 +230,6 @@
   background: #f1f5f9;
 }
 
-.bagan-bawah-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 8px;
-}
-
 .preview-backdrop {
   position: fixed;
   inset: 0;
@@ -204,8 +243,8 @@
 
 .preview-modal {
   background: var(--surface);
-  width: min(1140px, 96vw);
-  max-height: 90vh;
+  width: min(860px, 96vw);
+  max-height: 92vh;
   overflow: auto;
   border-radius: 10px;
   padding: 16px;
@@ -218,4 +257,8 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
+}
+
+.print-only-mount {
+  display: none;
 }
