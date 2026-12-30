@@ -233,7 +233,7 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
     return `<p style="color:var(--text-muted)">Belum ada peserta di kelas Open ini.</p>`;
   }
 
-  const cardW = compact ? 186 : 246;
+  const cardW = compact ? 186 : 230;
   const cardH = compact ? 66 : 80;
   const gapX = compact ? 32 : 52;
   const stepY = compact ? 80 : 100;
@@ -269,12 +269,11 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
       const renderSlot = (s, cornerClass) => {
         const isEmpty = !s || s.isBye || s.pending;
         if (isEmpty) {
-          return `<div class="slot-row empty-slot ${compact ? "slot-compact" : ""}"><span class="slot-idx ${cornerClass}-empty"></span><span></span><small></small></div>`;
+          return `<div class="slot-row empty-slot ${compact ? "slot-compact" : ""}"><span class="slot-idx ${cornerClass}-empty"></span><span></span></div>`;
         }
-        const club = clubMap.get(s.clubId) || "";
         const clashClass = m.sameClubClash ? "clash" : "";
         const badgeText = s.startNo || "";
-        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(s.name)} — ${escapeHtml(club)}"><span class="slot-idx ${cornerClass}">${escapeHtml(badgeText)}</span><span>${escapeHtml(s.name)}</span><small>${escapeHtml(club)}</small></div>`;
+        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(s.name)}"><span class="slot-idx ${cornerClass}">${escapeHtml(badgeText)}</span><span>${escapeHtml(s.name)}</span></div>`;
       };
 
       const hiddenClass = m.hiddenByeMatch ? "match-card-hidden" : "";

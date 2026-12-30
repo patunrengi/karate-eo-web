@@ -12,6 +12,7 @@ import {
   buildFinalPoolSheetHtml,
   exportSheetToPdf
 } from "./cetakBagan.js";
+import { loadTournamentDatasetFromCsv } from "./csvLoader.js";
 
 const store = new Store();
 
@@ -275,17 +276,20 @@ function renderMain(state) {
     const previewSheetsHtml = sheetItems.map((s) => s.html).join("");
 
     const exportAllSheets = async () => {
-      store.setExportingPdf(true);
+      store.setExportingPdf(true, `1/${sheetItems.length}`);
       try {
         let usedFallback = false;
-        for (const sheet of sheetItems) {
+        for (let i = 0; i < sheetItems.length; i += 1) {
+          const sheet = sheetItems[i];
+          store.setExportingPdf(true, `${i + 1}/${sheetItems.length}`);
+          toast(`Mengunduh ${i + 1}/${sheetItems.length}: ${sheet.fileName}`);
           const res = await exportSheetToPdf({ htmlContent: sheet.html, fileName: sheet.fileName });
           if (res.mode !== "pdf") usedFallback = true;
         }
         toast(
           usedFallback
             ? "Library PDF offline, memakai dialog cetak browser."
-            : `${sheetItems.length} file PDF siap diunduh.`
+            : `${sheetItems.length} file PDF selesai diunduh.`
         );
       } catch {
         toast("Gagal mengekspor PDF.");
@@ -311,7 +315,9 @@ function renderMain(state) {
       bodyHtml = renderFestivalPairingHtml(pairing, clubMap, state.role === "admin");
     }
 
-    const exportLabel = state.exportingPdf ? "Mengunduh PDF..." : "Ekspor PDF";
+    const exportLabel = state.exportingPdf
+      ? `Mengunduh ${state.exportProgress || "..."}`
+      : "Ekspor PDF";
     const isOpen = activeCat.type === "open";
     const modalHtml = state.previewOpen
       ? `
@@ -435,3 +441,12 @@ function render(state) {
 
 store.subscribe(render);
 render(store.state);
+
+loadTournamentDatasetFromCsv(store.state.data, getActiveTournament(store.state))
+  .then((fullData) => {
+    store.setDataset(fullData);
+    toast(`Dataset penuh dimuat: ${fullData.categories.length} kelas, ${fullData.registrations.length} peserta.`);
+  })
+  .catch(() => {
+    // Tetap pakai seed bawaan bila dibuka tanpa server HTTP
+  });

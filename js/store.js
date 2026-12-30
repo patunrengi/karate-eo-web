@@ -1,4 +1,3 @@
-// js/store.js
 import { INITIAL_SEED } from "../data/seed.js";
 
 const STORAGE_KEY = "karate_eo_mock_v2";
@@ -17,17 +16,28 @@ export class Store {
   }
 
   #load() {
+    const base = this.#defaultState();
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return this.#defaultState();
+      if (!raw) return base;
       const parsed = JSON.parse(raw);
       return {
-        ...this.#defaultState(),
-        ...parsed,
-        activeRoute: parsed.activeRoute === "print" ? "brackets" : (parsed.activeRoute || "overview")
+        ...base,
+        role: parsed.role || base.role,
+        activeClubId: parsed.activeClubId || base.activeClubId,
+        activeTournamentId: parsed.activeTournamentId || base.activeTournamentId,
+        activeRoute: parsed.activeRoute === "print" ? "brackets" : (parsed.activeRoute || "overview"),
+        filters: { ...base.filters, ...(parsed.filters || {}) },
+        selectedCategoryId: parsed.selectedCategoryId ?? null,
+        festivalByeOverrides: parsed.festivalByeOverrides || {},
+        bracketSeeds: parsed.bracketSeeds || {},
+        previewOpen: false,
+        exportingPdf: false,
+        exportProgress: "",
+        data: base.data
       };
     } catch {
-      return this.#defaultState();
+      return base;
     }
   }
 
@@ -43,12 +53,23 @@ export class Store {
       bracketSeeds: {},
       previewOpen: false,
       exportingPdf: false,
+      exportProgress: "",
       data: this.#cloneSeed()
     };
   }
 
   #persist() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+    const lightweightState = {
+      role: this.state.role,
+      activeClubId: this.state.activeClubId,
+      activeTournamentId: this.state.activeTournamentId,
+      activeRoute: this.state.activeRoute,
+      filters: this.state.filters,
+      selectedCategoryId: this.state.selectedCategoryId,
+      festivalByeOverrides: this.state.festivalByeOverrides,
+      bracketSeeds: this.state.bracketSeeds
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(lightweightState));
   }
 
   subscribe(fn) {
@@ -58,6 +79,11 @@ export class Store {
 
   emit() {
     this.#persist();
+    this.listeners.forEach((fn) => fn(this.state));
+  }
+
+  setDataset(dataset) {
+    this.state.data = dataset;
     this.listeners.forEach((fn) => fn(this.state));
   }
 
@@ -98,24 +124,6 @@ export class Store {
     this.emit();
   }
 
-  setPrintOptions(patch) {
-    this.state = {
-      ...this.state,
-      ...patch
-    };
-    this.emit();
-  }
-
-  setPreviewOpen(open) {
-    this.state.previewOpen = Boolean(open);
-    this.emit();
-  }
-
-  setExportingPdf(exporting) {
-    this.state.exportingPdf = Boolean(exporting);
-    this.emit();
-  }
-
   setBracketSeed(categoryId, seed) {
     this.state.bracketSeeds = {
       ...this.state.bracketSeeds,
@@ -129,6 +137,25 @@ export class Store {
     delete next[categoryId];
     this.state.bracketSeeds = next;
     this.emit();
+  }
+
+  setPrintOptions(patch) {
+    this.state = {
+      ...this.state,
+      ...patch
+    };
+    this.emit();
+  }
+
+  setPreviewOpen(open) {
+    this.state.previewOpen = Boolean(open);
+    this.emit();
+  }
+
+  setExportingPdf(exporting, progress = "") {
+    this.state.exportingPdf = Boolean(exporting);
+    this.state.exportProgress = exporting ? progress : "";
+    this.listeners.forEach((fn) => fn(this.state));
   }
 
   resetSeed() {
