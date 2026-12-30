@@ -1,168 +1,1910 @@
 Id;Name;Club;Length;Weight;Age;Grade;Gender;Category Id;Category name
-2;Abdul Hafizh Hasriadi;Dojo SD Lanraki 1;;0;6;;M;F01;Pra Usia Dini Kata Perorangan Putra
-5;Muhammad Ammar Zubair;Dojo SD Lanraki 1;;0;7;;M;F01;Pra Usia Dini Kata Perorangan Putra
-4;Muh Fadil Saputra;Dojo SD Lanraki 1;;0;7;;M;F01;Pra Usia Dini Kata Perorangan Putra
-7;Muhammad Luthfi Al Fauzi;Dojo SD Lanraki 1;;0;6;;M;F01;Pra Usia Dini Kata Perorangan Putra
-8;Raffasya Qiyas Suarman;Dojo SD Lanraki 1;;0;7;;M;F01;Pra Usia Dini Kata Perorangan Putra
-6;Muhammad Aydan Arrayyan;Dojo SD Lanraki 1;;0;7;;M;F01;Pra Usia Dini Kata Perorangan Putra
-3;Azriel Alfarizi;Dojo SD Lanraki 1;;0;7;;M;F01;Pra Usia Dini Kata Perorangan Putra
-10;ANDIKA  ABDILLAH TAUFIQ;Dojo PKG;;21;7;;M;F02;Pra Usia Dini Kumite Perorangan -25 Kg Putra
-11;MUHAMMAD  RAKA  ATHALIYA  XAVIER;Dojo PKG;;22;7;;M;F02;Pra Usia Dini Kumite Perorangan -25 Kg Putra
-9;Muhammad gustian syakib ndimuri;Dojo arhanud;;21;7;;M;F02;Pra Usia Dini Kumite Perorangan -25 Kg Putra
-12;MUHAMMAD ADAM AL  FATIH;Dojo PKG;;23;7;;M;F02;Pra Usia Dini Kumite Perorangan -25 Kg Putra
-16;Shanum Sheza Amahyra;Dojo SD Lanraki 1;;0;7;;F;F04;Pra Usia Dini Kata Perorangan Putri
-18;Aiko Mazaya Taufan;Shokaido Sulteng;;17;6;;F;F04;Pra Usia Dini Kata Perorangan Putri
-15;Fransisca Christy Agustinus Johanes Liarian;Dojo SD Lanraki 1;;0;7;;F;F04;Pra Usia Dini Kata Perorangan Putri
-14;Azkiya Mulia Nadeera;Dojo SD Lanraki 1;;0;7;;F;F04;Pra Usia Dini Kata Perorangan Putri
-17;Shakira Alesha Sulaiman;DOJO SMP 35 TELKOMAS;;0;6;;F;F04;Pra Usia Dini Kata Perorangan Putri
-13;Aisyah Humaira Azzahra Al;Dojo SD Lanraki 1;;0;7;;F;F04;Pra Usia Dini Kata Perorangan Putri
-21;RIFAYYA  NALADHIPA AKTSAR;Dojo PKG;;20;9;;F;F06;Pra Usia Dini Kumite Perorangan +20 Kg Putri
-19;ADIBA  DZULHIJJAH. R;Dojo PKG;;25;7;;F;F06;Pra Usia Dini Kumite Perorangan +20 Kg Putri
-20;HANUN  HAFIZAH  MAPPARENTA;Dojo PKG;;20;7;;F;F06;Pra Usia Dini Kumite Perorangan +20 Kg Putri
-22;ABBAD  NAILUN  NABHAN;Dojo PKG;;30;9;;M;F07;Usia Dini Kata Perorangan Putra
-25;Agus Dry Bakti;Dojo SD Lanraki 1;;0;9;;M;F07;Usia Dini Kata Perorangan Putra
-26;Jazeel Restik L;Dojo SD Lanraki 1;;0;9;;M;F07;Usia Dini Kata Perorangan Putra
-24;Abdul Wahid Salim;Dojo SD Lanraki 1;;0;8;;M;F07;Usia Dini Kata Perorangan Putra
-23;AHMAD ALHANAN;Dojo PKG;;0;8;;M;F07;Usia Dini Kata Perorangan Putra
-30;Muh Salaman  Ghifari Yusuf;Dojo Raider;;25;9;;M;F08;Usia Dini Kumite Perorangan -30 Kg Putra
-29;MUHAMMAD  FATHAN HAMZAH;Dojo PKG;;30;8;;M;F08;Usia Dini Kumite Perorangan -30 Kg Putra
-27;AZKA RAFASYAH;Dojo PKG;;21;8;;M;F08;Usia Dini Kumite Perorangan -30 Kg Putra
-28;MUH ABQARY ERLANGGA;Dojo PKG;;28;8;;M;F08;Usia Dini Kumite Perorangan -30 Kg Putra
-32;ABBAD  NAILUN  NABHAN;Dojo PKG;;30;9;;M;F09;Usia Dini Kumite Perorangan +30 Kg Putra
-31;Rialdo al hafizh shamad;Dojo arhanud;;38;8;;M;F09;Usia Dini Kumite Perorangan +30 Kg Putra
-33;Dea Arsyila Danial;Dojo Raider;;0;8;;F;F10;Usia Dini Kata Perorangan Putri
-35;Andi Alula Farsana Ayunindia;Dojo SD Lanraki 1;;0;9;;F;F10;Usia Dini Kata Perorangan Putri
-34;Naira Falihah Asrul;Dojo Raider;;0;9;;F;F10;Usia Dini Kata Perorangan Putri
-36;Febryanti Nur;Dojo SD Lanraki 1;;0;9;;F;F10;Usia Dini Kata Perorangan Putri
-37;MUH. AQIL;Dojo PKG;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-41;Ghazawan Athallah Ahsan;Dojo SD Lanraki 1;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-43;Araaya Aditya Arkarna;DOJO SMP 35 TELKOMAS;;30;10;;M;F13;Pra Pemula Kata Perorangan Putra
-47;Andi Muh. Fathuruzi. M;Dojo Yon Armed 21 Kawali;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-40;Muh Arhyawira Sengaji;Dojo Raider;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-44;Muhammad Afrizal;DOJO SMP 35 TELKOMAS;;20;11;;M;F13;Pra Pemula Kata Perorangan Putra
-48;Muh. Alqadry ramadhan;Dojo Yon Armed 21 Kawali;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-52;Muh faiz Fadil Hasfikar;Syabab Defender Karate Class;;40;11;;M;F13;Pra Pemula Kata Perorangan Putra
-38;MUH.RESKI PUTRA PRATAMA;Dojo PKG;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-42;Muh Ibnu rasyah Jabal Nur;Dojo SD Lanraki 1;;0;10;;M;F13;Pra Pemula Kata Perorangan Putra
-45;Philips Benaya Manggasa;DOJO SMP 35 TELKOMAS;;30;10;;M;F13;Pra Pemula Kata Perorangan Putra
-49;Muhammad Rafa Azka putra;Dojo Yon Armed 21 Kawali;;0;10;;M;F13;Pra Pemula Kata Perorangan Putra
-53;Raihan khiar ardani;Syabab Defender Karate Class;;30;11;;M;F13;Pra Pemula Kata Perorangan Putra
-39;MUHAMMAD NUR RESKY.P;Dojo PKG;;0;11;;M;F13;Pra Pemula Kata Perorangan Putra
-46;Resky saputra;DOJO SMP 35 TELKOMAS;;30;10;;M;F13;Pra Pemula Kata Perorangan Putra
-50;Rifaul maghali;Dojo Yon Armed 21 Kawali;;0;10;;M;F13;Pra Pemula Kata Perorangan Putra
-51;Zidane Al farabi luqman;Dojo Yon Armed 21 Kawali;;0;10;;M;F13;Pra Pemula Kata Perorangan Putra
-54;Ahmad Faizan Achmal;DOJO SMP 35 TELKOMAS;;29;10;;M;F14;Pra Pemula Kumite Perorangan -30 Kg Putra
-55;Kelfin Dafa ramansya;Dojo Yon Armed 21 Kawali;;25;10;;M;F14;Pra Pemula Kumite Perorangan -30 Kg Putra
-57;ACHMAD FACHRIZA ARYAN;Dojo PKG;;40;11;;M;F16;Pra Pemula Kumite Perorangan +30 Kg Putra
-56;Axelle gibraltar khalfani crisann;Dojo arhanud;;41;10;;M;F16;Pra Pemula Kumite Perorangan +30 Kg Putra
-58;ANUGRAH KASIH  RUHUKAIL;Dojo PKG;;30;11;;M;F16;Pra Pemula Kumite Perorangan +30 Kg Putra
-59;NAYOTAMA VERGRIO;Dojo PKG;;30;11;;M;F16;Pra Pemula Kumite Perorangan +30 Kg Putra
-62;Adeeva Afsheen Myesha;Dojo Raider;;0;10;;F;F17;Pra Pemula Kata Perorangan Putri
-66;Fadilla Nur Alika;DOJO SMP 35 TELKOMAS;;0;10;;F;F17;Pra Pemula Kata Perorangan Putri
-60;DINA DZAKIRAH HIDAYAT;Dojo PKG;;0;10;;F;F17;Pra Pemula Kata Perorangan Putri
-64;Dewi An'nisyah Nur Aulia Hasan;Dojo SD Lanraki 1;;0;11;;F;F17;Pra Pemula Kata Perorangan Putri
-61;NAILA HUSNA KARMAN;Dojo PKG;;0;11;;F;F17;Pra Pemula Kata Perorangan Putri
-65;Maulina Kirana Sari;Dojo SD Lanraki 1;;0;10;;F;F17;Pra Pemula Kata Perorangan Putri
-63;Nur Aisyah Arsyila Alam;Dojo Raider;;0;10;;F;F17;Pra Pemula Kata Perorangan Putri
-67;ALIKA NAILA TAUFIQ;Dojo PKG;;30;10;;F;F18;Pra Pemula Kumite Perorangan -30 Kg Putri
-68;NUR AQILA;Dojo PKG;;30;11;;F;F18;Pra Pemula Kumite Perorangan -30 Kg Putri
-69;MUH.ASLAM ALFARIZQI.M;Dojo PKG;;0;13;;M;F21;Pemula Kata Perorangan Putra
-74;Muhammad Azka Alfatih;DOJO SMP 35 TELKOMAS;;20;12;;M;F21;Pemula Kata Perorangan Putra
-73;Rongdoi Cristiano Kapa;Dojo Raider;;57;13;;M;F21;Pemula Kata Perorangan Putra
-75;Muhammad raihan nurfattah;DOJO SMP 35 TELKOMAS;;30;12;;M;F21;Pemula Kata Perorangan Putra
-70;MUH.RIFQI ADITYA ANSAR;Dojo PKG;;0;12;;M;F21;Pemula Kata Perorangan Putra
-71;Ahmad Aditiya Putra Albar;Dojo Raider;;75;13;;M;F21;Pemula Kata Perorangan Putra
-77;Muhammad Lutfih;Dojo Yon Armed 21 Kawali;;0;13;;M;F21;Pemula Kata Perorangan Putra
-72;Muhammad Afwan Risky;Dojo Raider;;0;12;;M;F21;Pemula Kata Perorangan Putra
-76;Rayhan Renaldi Bako;DOJO SMP 35 TELKOMAS;;0;12;;M;F21;Pemula Kata Perorangan Putra
-78;Rongdoi Cristiano Kapa;Dojo Raider;;57;13;;M;F22;Pemula Kumite Perorangan -57 Kg Putra
-79;Andi Fadhil airlangga;Dojo Yon Armed 21 Kawali;;35;12;;M;F22;Pemula Kumite Perorangan -57 Kg Putra
-80;Andi sultan Mahmud riawan;Dojo Yon Armed 21 Kawali;;35;13;;M;F22;Pemula Kumite Perorangan -57 Kg Putra
-86;Syofia Nur Oktaviani;DOJO SMP 35 TELKOMAS;;49;13;;F;F26;Pemula Kata Perorangan Putri
-83;Helena Zefanya;DOJO SMP 35 TELKOMAS;;0;12;;F;F26;Pemula Kata Perorangan Putri
-81;Adeeva Ayudia Inaara;DOJO SMP 35 TELKOMAS;;30;12;;F;F26;Pemula Kata Perorangan Putri
-82;Aisyah Nurul Arini;DOJO SMP 35 TELKOMAS;;30;13;;F;F26;Pemula Kata Perorangan Putri
-85;Nabiela Raiza Zahra;DOJO SMP 35 TELKOMAS;;30;13;;F;F26;Pemula Kata Perorangan Putri
-84;Irawati;DOJO SMP 35 TELKOMAS;;30;13;;F;F26;Pemula Kata Perorangan Putri
-93;khalifa;DOJO SMP 35 TELKOMAS;;0;14;;F;F26;Pemula Kata Perorangan Putri
-88;Aura Vi Dheylyla;DOJO SMP 35 TELKOMAS;;34;13;;F;F27;Pemula Kumite Perorangan -47 Kg Putri
-87;NADIRA AURA PUTRI;Dojo PKG;;35;13;;F;F27;Pemula Kumite Perorangan -47 Kg Putri
-89;Febriani Sesilia Rumwarin;DOJO SMP 35 TELKOMAS;;47;12;;F;F27;Pemula Kumite Perorangan -47 Kg Putri
-90;Syofia Nur Oktaviani;DOJO SMP 35 TELKOMAS;;49;13;;F;F27;Pemula Kumite Perorangan -47 Kg Putri
-91;Ibrahim Elfiqh;Dojo Raider;;0;15;;M;F31;Cadet Kata Perorangan Putra
-92;Ahmad yusuf Iqbal ayus;Dojo Yon Armed 21 Kawali;;0;14;;M;F31;Cadet Kata Perorangan Putra
-94;TALIA KHADIJAH OSHIN;Dojo PKG;;0;7;;F;P04;Pra Usia Dini Kata Perorangan Putri
-95;Eldora Putri Linting Palinggi;DOJO SMP 35 TELKOMAS;;19;7;;F;P04;Pra Usia Dini Kata Perorangan Putri
-97;ARUMI AZZAHRA TAUFAN;Shokaido Sulteng;;19;6;;F;P04;Pra Usia Dini Kata Perorangan Putri
-96;Shakira Alesha Sulaiman;DOJO SMP 35 TELKOMAS;;0;6;;F;P04;Pra Usia Dini Kata Perorangan Putri
-98;Eldora Putri Linting Palinggi;DOJO SMP 35 TELKOMAS;;19;7;;F;P05;Pra Usia Dini Kumite Perorangan -20 Kg Putri
-99;ARUMI AZZAHRA TAUFAN;Shokaido Sulteng;;19;6;;F;P05;Pra Usia Dini Kumite Perorangan -20 Kg Putri
-101;Ahmad Ghazi Ar-Rayi Muhsin;DOJO SMP 35 TELKOMAS;;37;9;;M;P07;Usia Dini Kata Perorangan Putra
-100;Ahmad Zaydan Abqari;Dojo Raider;;0;9;;M;P07;Usia Dini Kata Perorangan Putra
-102;Edwardo Putra Pakan Palinggi;DOJO SMP 35 TELKOMAS;;30;9;;M;P07;Usia Dini Kata Perorangan Putra
-104;Muh Salaman  Ghifari Yusuf;Dojo Raider;;25;9;;M;P08;Usia Dini Kumite Perorangan -30 Kg Putra
-105;Muhammad Raihan;Dojo Yon Armed 21 Kawali;;21;8;;M;P08;Usia Dini Kumite Perorangan -30 Kg Putra
-103;Muh. azzam patahuddin rusdi;Dojo arhanud;;27;7;;M;P08;Usia Dini Kumite Perorangan -30 Kg Putra
-106;Ahmad Ghazi Ar-Rayi Muhsin;DOJO SMP 35 TELKOMAS;;37;9;;M;P09;Usia Dini Kumite Perorangan +30 Kg Putra
-107;Edwardo Putra Pakan Palinggi;DOJO SMP 35 TELKOMAS;;30;9;;M;P09;Usia Dini Kumite Perorangan +30 Kg Putra
-108;Dea Arsyila Danial;Dojo Raider;;0;8;;F;P10;Usia Dini Kata Perorangan Putri
-109;Naira Falihah Asrul;Dojo Raider;;0;9;;F;P10;Usia Dini Kata Perorangan Putri
-110;SAFWAN RISKY ALFATIH;Dojo PKG;;30;11;;M;P13;Pra Pemula Kata Perorangan Putra
-116;Resky saputra;DOJO SMP 35 TELKOMAS;;30;10;;M;P13;Pra Pemula Kata Perorangan Putra
-111;Aldyansyah Triputra Korompot;Dojo Raider;;0;11;;M;P13;Pra Pemula Kata Perorangan Putra
-115;Philips Benaya Manggasa;DOJO SMP 35 TELKOMAS;;30;10;;M;P13;Pra Pemula Kata Perorangan Putra
-114;Muhammad Afrizal;DOJO SMP 35 TELKOMAS;;20;11;;M;P13;Pra Pemula Kata Perorangan Putra
-112;M. Abid Aqil Habibi Malik;Dojo Raider;;30;11;;M;P13;Pra Pemula Kata Perorangan Putra
-113;Araaya Aditya Arkarna;DOJO SMP 35 TELKOMAS;;30;10;;M;P13;Pra Pemula Kata Perorangan Putra
-118;M. Abid Aqil Habibi Malik;Dojo Raider;;30;11;;M;P14;Pra Pemula Kumite Perorangan -30 Kg Putra
-117;SAFWAN RISKY ALFATIH;Dojo PKG;;30;11;;M;P14;Pra Pemula Kumite Perorangan -30 Kg Putra
-119;Ahmad Faizan Achmal;DOJO SMP 35 TELKOMAS;;29;10;;M;P14;Pra Pemula Kumite Perorangan -30 Kg Putra
-122;Adeeva Afsheen Myesha;Dojo Raider;;0;10;;F;P16;Pra Pemula Kata Perorangan Putri
-125;Fadilla Nur Alika;DOJO SMP 35 TELKOMAS;;0;10;;F;P16;Pra Pemula Kata Perorangan Putri
-120;NAILA HUSNA KARMAN;Dojo PKG;;0;11;;F;P16;Pra Pemula Kata Perorangan Putri
-123;Nur Aisyah Arsyila Alam;Dojo Raider;;0;10;;F;P16;Pra Pemula Kata Perorangan Putri
-121;QANITA FAHRIYAH OSHIN;Dojo PKG;;0;11;;F;P16;Pra Pemula Kata Perorangan Putri
-126;Hafiza khaira Ilyas;DOJO SMP 35 TELKOMAS;;30;10;;F;P16;Pra Pemula Kata Perorangan Putri
-124;Nur Keisha Wulandari Superman;Dojo Raider;;30;11;;F;P16;Pra Pemula Kata Perorangan Putri
-128;Hafiza khaira Ilyas;DOJO SMP 35 TELKOMAS;;30;10;;F;P18;Pra Pemula Kumite Perorangan +30 Kg Putri
-127;Nur Keisha Wulandari Superman;Dojo Raider;;30;11;;F;P18;Pra Pemula Kumite Perorangan +30 Kg Putri
-129;Ananta Presetya Korompot;Dojo Raider;;57;13;;M;P19;Pemula Kata Perorangan Putra
-133;Muhammad raihan nurfattah;DOJO SMP 35 TELKOMAS;;30;12;;M;P19;Pemula Kata Perorangan Putra
-134;Rayhan Renaldi Bako;DOJO SMP 35 TELKOMAS;;0;12;;M;P19;Pemula Kata Perorangan Putra
-130;Azka Hisyam Kavindra;Dojo Raider;;57;13;;M;P19;Pemula Kata Perorangan Putra
-132;Muhammad Azka Alfatih;DOJO SMP 35 TELKOMAS;;20;12;;M;P19;Pemula Kata Perorangan Putra
-131;Rongdoi Cristiano Kapa;Dojo Raider;;57;13;;M;P19;Pemula Kata Perorangan Putra
-136;M. Satria ashidiq;DOJO SMP 35 TELKOMAS;;52;13;;M;P20;Pemula Kumite Perorangan -57 Kg Putra
-137;Muhammad raqil Maulana kahar;Dojo Yon Armed 21 Kawali;;27;12;;M;P20;Pemula Kumite Perorangan -57 Kg Putra
-135;Azka Hisyam Kavindra;Dojo Raider;;57;13;;M;P20;Pemula Kumite Perorangan -57 Kg Putra
-138;Ahmad Aditiya Putra Albar;Dojo Raider;;75;13;;M;P21;Pemula Kumite Perorangan +57 Kg Putra
-139;Ananta Presetya Korompot;Dojo Raider;;57;13;;M;P21;Pemula Kumite Perorangan +57 Kg Putra
-144;Nabiela Raiza Zahra;DOJO SMP 35 TELKOMAS;;30;13;;F;P22;Pemula Kata Perorangan Putri
-142;Helena Zefanya;DOJO SMP 35 TELKOMAS;;0;12;;F;P22;Pemula Kata Perorangan Putri
-145;Syofia Nur Oktaviani;DOJO SMP 35 TELKOMAS;;49;13;;F;P22;Pemula Kata Perorangan Putri
-140;Adeeva Ayudia Inaara;DOJO SMP 35 TELKOMAS;;30;12;;F;P22;Pemula Kata Perorangan Putri
-143;Irawati;DOJO SMP 35 TELKOMAS;;30;13;;F;P22;Pemula Kata Perorangan Putri
-141;Aisyah Nurul Arini;DOJO SMP 35 TELKOMAS;;30;13;;F;P22;Pemula Kata Perorangan Putri
-146;Aura Vi Dheylyla;DOJO SMP 35 TELKOMAS;;34;13;;F;P23;Pemula Kumite Perorangan -47 Kg Putri
-148;NUR AQILA MAULIDINA MUS’AB;Shokaido Sulteng;;54;13;;F;P23;Pemula Kumite Perorangan -47 Kg Putri
-147;Febriani Sesilia Rumwarin;DOJO SMP 35 TELKOMAS;;47;12;;F;P23;Pemula Kumite Perorangan -47 Kg Putri
-150;FAYAD FAHRURROZI;Shokaido Sulteng;;69;14;;M;P27;Cadet Kumite Perorangan +63 Kg Putra
-149;Dwi Angga Putra;DOJO SMP 35 TELKOMAS;;40;15;;M;P27;Cadet Kumite Perorangan +63 Kg Putra
-151;MUHAMMAD FARHAN ABDUL SATARI;Shokaido Sulteng;;71;14;;M;P27;Cadet Kumite Perorangan +63 Kg Putra
-153;Aliya Aprilia;DOJO SMP 35 TELKOMAS;;50;15;;F;P28;Cadet Kata Perorangan Putri
-152;KAYLA  MAULIDINA;Dojo PKG;;0;14;;F;P28;Cadet Kata Perorangan Putri
-154;khalifa;DOJO SMP 35 TELKOMAS;;0;14;;F;P28;Cadet Kata Perorangan Putri
-155;Naila Andinna Hippy;DOJO SMP 35 TELKOMAS;;49;15;;F;P28;Cadet Kata Perorangan Putri
-156;Nur Fhadilah Amalia;Dojo Raider;;54;14;;F;P29;Cadet Kumite Perorangan -54 Kg Putri
-157;Naila Andinna Hippy;DOJO SMP 35 TELKOMAS;;49;15;;F;P29;Cadet Kumite Perorangan -54 Kg Putri
-158;Muh Yusuf Agil;Dojo Raider;;0;15;;M;P31;Junior Kata Perorangan Putra
-159;Chritofer Delano;DOJO SMP 35 TELKOMAS;;61;16;;M;P31;Junior Kata Perorangan Putra
-160;Muh Reza Abriyadi Ilyas;DOJO SMP 35 TELKOMAS;;90;16;;M;P31;Junior Kata Perorangan Putra
-161;Chritofer Delano;DOJO SMP 35 TELKOMAS;;61;16;;M;P32;Junior Kumite Perorangan -67 Kg Putra
-162;jeremi Dirgantara;DOJO SMP 35 TELKOMAS;;61;17;;M;P32;Junior Kumite Perorangan -67 Kg Putra
-163;Muh Reza Abriyadi Ilyas;DOJO SMP 35 TELKOMAS;;90;16;;M;P32;Junior Kumite Perorangan -67 Kg Putra
-164;Anggita Sonda Korompot;Dojo Raider;;55;17;;F;P34;Junior Kata Perorangan Putri
-165;Panca Yuliani S;DOJO SMP 35 TELKOMAS;;45;16;;F;P34;Junior Kata Perorangan Putri
-166;Anggita Sonda Korompot;Dojo Raider;;55;17;;F;P35;Junior Kumite Perorangan -55 Kg Putri
-167;Panca Yuliani S;DOJO SMP 35 TELKOMAS;;45;16;;F;P35;Junior Kumite Perorangan -55 Kg Putri
-168;aura nanda nursyafira;DOJO SMP 35 TELKOMAS;;55;17;;F;P35;Junior Kumite Perorangan -55 Kg Putri
+1;Christian Juliano Jeffrey Manda;InkanasSaaSDKatolikMamajang;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+2;Jumaidil awwal s;DojoBushidoLemkari;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+3;RISWAN;BKCSulsel;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+4;MUH. FARHAN SYAHRIR;DojoInkaiPTIP;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+5;MUH. ARIEL QUSHAI;InkaiKodim1408;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+6;Mutiara ekasari santoso;RantingHubdamXIVHSN;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+7;SAPTA JULIA CAHYANI;ShokaidoYonif700/WYC;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+8;ADILAH MAULIDINA PUTRI;SMKTelkomMakassar;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+9;Andi Siti Aishawar.A;BKCSulsel;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+10;ARINI IKBAL;InkanasPolresLuwu;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+11;ATIKA APRILIANTI FAUZIH;BKCSulsel;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+12;ERMEY TRISNIARTI RAHMAN;ShokaidoYonif700/WYC;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+13;FITRI NUR RAMADHANI;SpentiskaTeam;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+14;NUR JINAN ATHIRAH;DojoInkaiBinaPrestasi;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+15;Nur Rezky Anugrah M;InkanasBaraBaraya;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+16;SHELIKA MARDHANY;InkanasSMKMegaRezky;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+17;St. Ulfyana Muin;InkanasSMAN6Makassar;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+18;A. FIKHA DWI GADISYA. F;BKCSulsel;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+19;AMELIA RAMADHANI;ShindokaMadrasahArifah;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+20;KHALIFAH TULJANNAH NURAKLA;InkaiKodim1408;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+21;NUR AZIZAH;InkanasSMKMegaRezky;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+22;NUR AZIZAH UMILA AZIS;InkanasSPNBatua;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+23;Tri Shinta Agriani Pasi;BKCSulsel;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+24;Zuhai Rahmah S;BKCSulsel;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+25;AKBAR;InkanasSMAN15Bone;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+26;AL IMRAN;KKIKabMaros;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+27;ALI JULIANOR;DojoInkaiBinaPrestasi;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+28;ALVA RIVANTO PATANDUNGAN;InkanasDojoPrestasi;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+29;ANDIKA BAKRI;InkanasPolresLuwu;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+30;Haikal Adzril Saputra;InkadoSulsel;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+31;Muhammad Putra Arrayyan;DojoAthirah;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+32;RASYA;InkadoSulsel;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+33;REVANRIANTO BAIKA;WadoSultan;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+34;ZUL FITRA RAMADAN;ShindokaMadrasahArifah;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+35;LUSIA DAYANA SETIAWAN;InkanasDojoPrestasi;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+36;Nayla Rahma;DojoAthirah;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+37;AHMAD IMAM FIRDAUS;DojoInkaiBinaPrestasi;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+38;ARDAN ALQADRI PUANG KUMA;BrimobPoldaSulbar;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+39;Bhilal Eka Putra;DojoAthirah;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+40;M ALIF PRATAMA;InkanasSMAN15Bone;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+41;Michael Benedict;InkadoSulsel;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+42;Muhammad Nabil Al Qushoyyi;AkaKarate;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+43;Reyhan Wira Prasatya;KKISulsel;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+44;Firman Pratama Magatta;WadokaiSulsel;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+45;WILLY ARIS SIGELE;InkadoSulsel;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+46;Ahnaf Ereino Jayapura;InkadoSulsel;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+47;ANDIKA TRI BARAKA;InkaiKodim1408;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+48;RAMADHAN REZKY ISWANTO;InkanasDojoPrestasi;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+49;RIZKY SETYAWAN;DojoInkaiBinaPrestasi;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+50;ABD WAHAB;ShokaidoYonif700/WYC;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+51;HAIDAR RAIHAN IMRAN;InkaiKodim1408;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+52;DIMAS ALBUCHORI;AkaKarate;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+53;MUH RIDHO HIPPY;ShokaidoYonif700/WYC;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+54;MULAWARMAN;GojukaiTakalar;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+55;MUSHAB KHAIDIER;AkaKarate;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+56;WAHYU RAMADHAN SAPUTRA;GojukaiTakalar;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+57;DEBORA RANI P;SpentiskaTeam;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+58;dyandra nagita kayla syaputri;BKCSulsel;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+59;EKA PUTRI KAIRA;SpentiskaTeam;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+60;ERMEY TRISNIARTI RAHMAN;ShokaidoYonif700/WYC;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+61;REGINA MAULINDA MANIKU;DojoInkaiBinaPrestasi;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+62;SARIPATUL HASANAH;DojoInkaiBinaPrestasi;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+63;siti adrianti;BKCSulsel;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+64;VERONICA DIAN PUTRI;ShokaidoYonif700/WYC;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+65;ANDI M. DAFFA ULENG ANUGERAH;RantingBukitKhatulistiwa;;;;;;P12;KADET KATA PERORANGAN PUTRA
+66;AVRINO LABIA;WadoSultan;;;;;;P12;KADET KATA PERORANGAN PUTRA
+67;DIRGA;PorbikawaSulsel;;;;;;P12;KADET KATA PERORANGAN PUTRA
+68;FAHRI;BrimobPoldaSulbar;;;;;;P12;KADET KATA PERORANGAN PUTRA
+69;IKHSAN ARISANDI AUDITIA;DojoInkaiBinaPrestasi;;;;;;P12;KADET KATA PERORANGAN PUTRA
+70;JUMADIL AWAL;AkaKarate;;;;;;P12;KADET KATA PERORANGAN PUTRA
+71;M. Dede Irza Saputra;KKISulsel;;;;;;P12;KADET KATA PERORANGAN PUTRA
+72;MOH. FAUZAN;InkanasGBHPParePare;;;;;;P12;KADET KATA PERORANGAN PUTRA
+73;MUH. HAIKAL AFREAL;InkanasGBHPParePare;;;;;;P12;KADET KATA PERORANGAN PUTRA
+74;Muh.dude syahputra;RantingHubdamXIVHSN;;;;;;P12;KADET KATA PERORANGAN PUTRA
+75;MUHAMMAD BADILLAH;DojoInkaiBinaPrestasi;;;;;;P12;KADET KATA PERORANGAN PUTRA
+76;MULAWARMAN;GojukaiTakalar;;;;;;P12;KADET KATA PERORANGAN PUTRA
+77;PANDU WIRATAMA HARISYAH;BrimobPoldaSulbar;;;;;;P12;KADET KATA PERORANGAN PUTRA
+78;RIYADH JINAN;PorbikawaSulsel;;;;;;P12;KADET KATA PERORANGAN PUTRA
+79;WAHYU RAMADHAN SAPUTRA;GojukaiTakalar;;;;;;P12;KADET KATA PERORANGAN PUTRA
+80;AGHNIYA SALSABIILA SURYADI;InkanasPolresLuwu;;;;;;P13;KADET KATA PERORANGAN PUTRI
+81;ALSYA KHAIRUNNISA;BrimobPoldaSulbar;;;;;;P13;KADET KATA PERORANGAN PUTRI
+82;ANDI DEVINA FARAHNAS PUTRI;InkanasSPNBatua;;;;;;P13;KADET KATA PERORANGAN PUTRI
+83;ANDI KHOFIFAH;DojoInkaiPTIP;;;;;;P13;KADET KATA PERORANGAN PUTRI
+84;ANGGI AMBARWANI;BKCSulsel;;;;;;P13;KADET KATA PERORANGAN PUTRI
+85;Farah Fauziyyah;GojukaiYonkavMendagiri;;;;;;P13;KADET KATA PERORANGAN PUTRI
+86;NADIA;DojoInkaiBinaPrestasi;;;;;;P13;KADET KATA PERORANGAN PUTRI
+87;REGINA MAULINDA MANIKU;DojoInkaiBinaPrestasi;;;;;;P13;KADET KATA PERORANGAN PUTRI
+88;REVY MUTMAINNA;InkanasDojoPrestasi;;;;;;P13;KADET KATA PERORANGAN PUTRI
+89;TIARA ARIANI PUTRI;InkanasDojoPrestasi;;;;;;P13;KADET KATA PERORANGAN PUTRI
+90;INTAN NUR KHATIMA;InkaiKodim1408;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+91;ALWANI FILZAH DWIFANDA;SDNKompleksIKIP1Sulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+92;AMANDA HIJJRIYAH AL MAIDAH;BKCSulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+93;ANGGITA SONDA KOROMPOT;ShokaidoYonif700/WYC;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+94;Aulia Azzahra Nur Wahid;BKCSulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+95;AZIZAH ZASKIA MAULIDYA;InkanasDojoPrestasi;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+96;Cantika Putri;KKISulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+97;Claudia Anastasya Pugesehang;BKCKodim1310BitungProvSulut;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+98;INAYAH PUTRI ANASTASYAH;WadoSultan;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+99;INTAN AYU PRATIWI;DojoInkaiBinaPrestasi;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+100;MUTMAINNAH;PorbikawaSulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+101;NAHDATUL FAUZIYAH;DojoInkaiBinaPrestasi;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+102;NAYLA;PorbikawaSulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+103;NURASYIFA;SpentiskaTeam;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+104;Nurfadillah Ramadhani Hasan;GojukaiYonkavMendagiri;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+105;NurNia Rahmadani .M;DojoBushidoLemkari;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+106;Puteri Alifia Febriyanti;GojukaiYonkavMendagiri;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+107;SALZABILA RHOMADHANI;InkanasDojoPrestasi;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+108;SHOFYYAH TULL QHOIS;GabdikaShitoRyuKabEnrekang;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+109;siti muslimah;RantingHubdamXIVHSN;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+110;Sry ayu lestari;BKCSulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+111;Zefanya Putri Aurelia Kasengke;BKCKodim1310BitungProvSulut;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+112;AHKMAD SYARIFUDIN;DojoInkaiBinaPrestasi;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+113;ALDIS OKTAVIANUS;InkanasSaaSDKatolikMamajang;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+114;Andiqa Faizul Haq;InkadoSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+115;ASNAN ALI;InkanasGBHPParePare;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+116;Daffa Nur Rahmad;InkadoSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+117;DIRGA;PorbikawaSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+118;FURQAN;InkanasDojoPrestasi;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+119;GAILY BEPIN PASAU;InkanasDojoPrestasi;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+120;ibu attahillah;RantingHubdamXIVHSN;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+121;JASON KAYLEN PARIMBA;BKCSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+122;M. Nur iksan;KKISulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+123;M. REANDRA ADI SYAHPUTRA;DojoInkaiPTIP;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+124;M.FADHIL RAMADHAN;AkaKarate;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+125;MUH AGUNG;SpentiskaTeam;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+126;MUH RAYHAN;PorbikawaSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+127;MUH. FISABILILLAH;PorbikawaSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+128;Muh. Ibnu Alif;TimElevenKickAcademy;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+129;MUH. RIDHO HIPPY;ShokaidoYonif700/WYC;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+130;MUH. SYAHRULLAH RAMADHAN;DojoInkaiPTIP;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+131;Muh.Tegar wibowo santoso;RantingHubdamXIVHSN;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+132;MUHAMMAD AL ADIYAT SETIADI;PorbikawaSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+133;NASRIL FADHIL ILHAM;DojoKariango;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+134;NOVAL ALGIFAHRI;ShindokaMadrasahArifah;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+135;PANDU WIRATAMA HARISYAH;BrimobPoldaSulbar;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+136;RAUL MAULANA J;ShokaidoYonif700/WYC;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+137;RICKO CHANDRA SUDARWIS;InkanasDojoPrestasi;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+138;Robson;InkadoSulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+139;Sigit Purnomo;GojukaiYonkavMendagiri;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+140;SYIHAM FADHUL ARIF;DojoBushidoLemkari;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+141;AGHNIYA SALSABIILA SURYADI;InkanasPolresLuwu;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+142;ANDI CAHAYA MAULIDIA PRATIWI;InkanasSPNBatua;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+143;Aura nanda nursyafira;RantingHubdamXIVHSN;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+144;Dhiya Almira Esta;InkanasInpresMinasaupa1;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+145;Fatimah azzahra;RantingHubdamXIVHSN;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+146;ARDAVAN SARACEN PUTRA PATTOLA;InkaiKodim1408;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+147;AZAZYA AZKA RACHMAT;InkaiKodim1408;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+148;KEYLA VALERIA IRWAN;BKCSulsel;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+149;KEZIA MARGARETH KARORONG;InkanasDojoPrestasi;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+150;MUTMAINNA NUR ASHILA;InkanasKIKXARF;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+151;NABILAH ZAHRAH;SpentiskaTeam;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+152;Naysila Putri;InkanasSMAN6Makassar;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+153;Nur siti fadilla;RantingHubdamXIVHSN;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+154;NUR ZAHRA RAMADHANI;ShindokaMadrasahArifah;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+155;NURIZKI AMALIAH;BrimobPoldaSulbar;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+156;Putri Alyaa Zahra;BKCSulsel;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+157;REVY MUTMAINNA;InkanasDojoPrestasi;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+158;SUCI SYAFIKAH;InkanasSMKMegaRezky;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+159;Veronika;BKCKodim1310BitungProvSulut;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+160;Yvaine Grestelina Ezrom;WadokaiSulsel;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+161;DIRLY MALIK BACHTIAR TOBIL;InkanasSPNBatua;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+162;Muh Adit irfana;BKCSulsel;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+163;MUH ZYHAB RAMADHAN;DojoKariango;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+164;NAUFAL NIZAR DARMAWAN;BrimobPoldaSulbar;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+165;RAZANO MUHAMMAD BUMI;SDNKompleksIKIP1Sulsel;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+166;RIYADH JINAN;PorbikawaSulsel;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+167;MUH. NUR HIDAYAT JABIR;InkaiKodim1408;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+168;NAJWA ASSYIFA ASDAR;InkanasDojoPrestasi;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+169;NUR ZAHRA;DojoInkaiBinaPrestasi;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+170;Andi abyan rehan h;RantingHubdamXIVHSN;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+171;FATIMAH AZZAHRA;InkaiKodim1408;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+172;Vino Hadi Winata Urifan;InkanasInpresMinasaupa1;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+173;Muh.Dude Syaputra;RantingHubdamXIVHSN;;;;;;P22;KADET KUMITE PERORANGAN -70 KG PUTRA
+174;FATHIRAH NUR MEYLANA;ShindokaMadrasahArifah;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+175;HAFIZAH NUR ILAHI;InkanasDojoPrestasi;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+176;Abdul Jabbar;InkadoSulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+177;FADLAN;BKCSulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+178;Farel Indriawan;InkadoSulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+179;FARWANZA M LEO;WadoSultan;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+180;FIKRI UBAIDILLAH;SpentiskaTeam;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+181;Gaura Mohan;WadokaiSulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+182;Muh nabil al tino;BKCSulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+183;MUHAMMAD ABIAS KALIL;GabdikaShitoRyuKabEnrekang;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+184;AMMAR MUKARRAM;BrimobPoldaSulbar;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+185;ANDI PARAWANSAH;DojoInkaiPTIP;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+186;ADAM DANENRA FADHIL;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+187;BADAI UTARA BATOTANETE;ShokaidoYonif700/WYC;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+188;FAUZY IBNU AL GAZALY;DojoInkaiBinaPrestasi;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+189;KHAIDIR ABDILLAH;InkanasSPNBatua;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+190;LAGA ALFATRA P PAGILING;ShokaidoYonif700/WYC;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+191;MAHFUD HIDAYAT AHMAD;DojoInkaiPTIP;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+192;MEHRZAD AL FATIH MAHEEN;InkanasSPNBatua;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+193;MUH AQIL PRATAMA IBRAHIM;BKCSulsel;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+194;Muh Ghazi Al Ghifari;BKCSulsel;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+195;Muh Royyan;InkadoSulsel;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+196;MUH. AZZAM ALFATIH;ShokaidoYonif700/WYC;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+197;BINTANG BASWHARA RADITYA;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+198;MUH.FADHIL AL HABIB RIDWAN;DojoInkaiPTIP;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+199;MUHAMMAD WAHID;DojoInkaiBinaPrestasi;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+200;Vallen Fauzan Giats W;BKCSulsel;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+201;ZIDAN ALIEF RAHMANSYAH SAPARUDDIN;BKCSulsel;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+202;HAFIZH FAUZAN;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+203;Adhe Novianty;InkadoSulsel;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+204;AMIRA AFIFA;InkanasSPNBatua;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+205;ANDI BATARI MAHDAYYAH RAMADHANI;DojoInkaiPTIP;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+206;ASHILA QURRATA SYIFA;DojoInkaiPTIP;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+207;Azarine Queena Alifia Ma'ruf;InkadoSulsel;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+208;AZIFAH NUR ALYA;DojoInkaiBinaPrestasi;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+209;EVELYN NATASHA MANDA;InkanasSaaSDKatolikMamajang;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+210;MAYRANI PUTRI LITANIAL;RantingBukitKhatulistiwa;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+211;Shavika nisa khairani;BKCSulsel;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+212;VALIKHA SHAYLA CORNELES;InkanasGBHPParePare;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+213;ADHETRYRATU REZKY MAESHAL;InkanasSPNBatua;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+214;ALISHA;SDNKompleksIKIP1Sulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+215;AMALIA MALIKA AZZAHRA;GojukaiPuriTamanSari;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+216;ANDI BATARI MAHDAYYAH RAMADHANI;DojoInkaiPTIP;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+217;andi nur azizah;AskiSulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+218;Anggita Regina;BKCSulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+219;ASHILA QURRATA SYIFA;DojoInkaiPTIP;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+220;Azarine Queena Alifia Ma'ruf;InkadoSulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+221;BALQIS UFAIRAH;InkanasGBHPParePare;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+222;Deanova Marmara Rumpampono;KKISulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+223;FIRDAYANTI SYARIF;GojukaiPuriTamanSari;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+224;ISLAMIYAH ASRI;KKIKabMaros;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+225;KAMILA NUR AZIZAH A. ASVIE;RantingBukitKhatulistiwa;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+226;KEYZIA GABRIEL SANDA PADANG;InkadoSulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+227;MARIA ANASTASYA WUNAS;InkadoSulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+228;MELVIRA SHAFIAH FRISHA;InkanasBaraBaraya;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+229;NABILA AZZAHRA;InkanasDojoPrestasi;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+230;NAILA ANDINNA HIPPY;ShokaidoYonif700/WYC;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+231;Naylah Wardani Muslim;KKISulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+232;Nur Aulia Rahma;BlackPantherDojoSudiang;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+233;Nur Aura Faqriani R;KKISulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+234;QUEEN MALIKA RAHMAT NUR;SDInpresKaruwisi2;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+235;SITI NUR AZIZAH;KKIKabMaros;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+236;SITI NURAZIZAH;KKIKabMaros;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+237;ZAHRA SAPIRA;GojukaiPuriTamanSari;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+238;MUHAFIZ ZUNNUR;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+239;ADIL AQSA;InkaiGowa;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+240;Adrian Trisnajaya Putra Arif;KKISulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+241;AHMAD YOGA;InkaiGowa;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+242;AHMAD YUDHA ATHALLAH;InkaiGowa;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+243;AL-FAQHI;InkanasPolresLuwu;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+244;ALFIN;InkanasSPNBatua;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+245;ALIF MARIO MAULANA;InkanasDojoPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+246;Andi A Furqan triansyah. F;BKCSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+247;Andi Arfandy Putra ANugrah;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+248;ANDI MUH. RIZKY ABADRI;SDNKompleksIKIP1Sulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+249;ANDI PANGERAN ADHIKARA;InkanasGBHPParePare;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+250;ANDI PARAWANSAH;DojoInkaiPTIP;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+251;Aqil Putra Dianra;GojukaiYonkavMendagiri;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+252;ARAFA FARASKA;InkanasDojoPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+253;ARKA DHIRA PRATAMA;InkanasSPNBatua;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+254;AUFA GIFARI CORNELES;InkanasGBHPParePare;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+255;FATTAN;InkanasDojoPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+256;Gilbert Cristopher A.Pasau;WadokaiSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+257;HASDAR WIJAYA PRATAMA;InkanasKIKXARF;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+258;IBNU AHYAR;InkanasKIKXARF;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+259;JIBRIL AL-FATIH SYAWAL SAID;InkanasSPNBatua;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+260;M. FAHRI ARMADANI;DojoInkaiBinaPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+261;M. FARIS AL FAROKY M;DojoInkaiBinaPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+262;M. NIBRASATHAYA ABGARI;DojoInkaiPTIP;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+263;M. Sahrul SM;InkanasBaraBaraya;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+264;MOURISSON MATASIK;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+265;Muh Al Fhatir Fadlur Rohman;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+266;MUH ALIEF AKBAR GUNAWAN;PorbikawaSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+267;Muh Arkan Alfarezy;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+268;MUH DZIKHNI;InkanasDojoPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+269;RIZQULLAH RAMADHAN RUSMANA;InkaiKodim1408;;;;;;P27;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+270;Muh. Dzaki Al Fais;DojoBushidoLemkari;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+271;MUH. GHALIB;InkanasPolresLuwu;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+272;Muh. Nur Taufiqurahman;BlackPantherDojoSudiang;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+273;Muh. Revan Ardiansyah;KKISulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+274;MUH.FADHIL AL HABIB RIDWAN;DojoInkaiPTIP;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+275;Muh.Rizky ibrahim Al Qadri;RantingHubdamXIVHSN;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+276;ARDAVAN SARACHEN;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+277;Muhammad ibrahim opick;RantingHubdamXIVHSN;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+278;MUHAMMAD ILMAN FAYYADH;InkanasGBHPParePare;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+279;MUHAMMAD KHALIFAH;InkanasKIKXARF;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+280;Muhammad Naswar Alfadillah;KKISulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+281;MUHAMMAD RESTOE BOEMI;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+282;MUHAMMMAD HISYAM FAWWAS;KKIKabMaros;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+283;Nabil Hadyan Zachary Zubair;KKISulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+284;SATRIA SASTRA NOORS;PorbikawaSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+285;Stefanus Gefaldo;InkadoSulsel;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+286;ULWAN MAULANA J;ShokaidoYonif700/WYC;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+287;ZAIDAN REZKI ARDHANA;GabdikaShitoRyuKabEnrekang;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+288;ZYAHFATURY ZAKAFFANY RUSANDY;InkanasSPNBatua;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+289;ANDI IFFANI ALYATUNNISAH;WadoSultan;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+290;ATHIRA KHAIRUNNISA IBRAHIM;WadoSultan;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+291;AZZAHRA CANTIKA PRAMUNINGTYAS;InkaiGowa;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+292;AZAZYA AZKA RACHMAT;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+293;KAYLAZZAHRA ODELIA HERMAWAN;KKIKabMaros;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+294;KEYSA;InkanasDojoPrestasi;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+295;Nadine Michaela Liku;GojukaiYonkavMendagiri;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+296;NAURAH MUZAINATUL A;DojoInkaiBinaPrestasi;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+297;Nur Aliya Putri Aldi;KKISulsel;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+298;Nur Fatima zahra;InkanasDojoPrestasi;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+299;Siti Ainun Adelia;GojukaiYonkavMendagiri;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+300;Army Anang Al-Ashr;InkanasInpresMinasaupa1;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+301;DAFFA RIZKY RAMADHAN;SDNKompleksIKIP1Sulsel;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+302;MUHAMMAD ALIF AL FALAH;InkanasGBHPParePare;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+303;ZULFAN;InkanasDojoPrestasi;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+304;BINTANG BASWHARA RADITYA;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+305;HAFIZH FAUZAN;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+306;MUH. ARYA ASSAFA;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+307;ANDI NURUL ANDITA ARFAN;SDNKompleksIKIP1Sulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+308;AUDREY CALLYSTA RAHMANIAH PUTRI;SDNKompleksIKIP1Sulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+309;MAULIANA NUR SYALSABILA;DojoInkaiBinaPrestasi;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+310;Nur Syafiah Febri Yanty;InkadoSulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+311;NURHINAYA R.;InkanasSMKMegaRezky;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+312;REYNATA MEISYA P;InkanasDojoPrestasi;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+313;ZASKIAH AMEYLIA AYYUB MANWAN;SDNKompleksIKIP1Sulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+314;Abidzar Al Fatih Ramadhan;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+315;Aldo;InkadoSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+316;ANUGRAH PRATAMA;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+317;Aqib;InkadoSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+318;AISY NAJYA PUTERI AKBAR;InkaiKodim1408;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+319;IRFI AURELI SHALSABILA;InkaiKodim1408;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+320;AZKA HISYAM KAVINDRA;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+321;BADAI UTARA BATOTANETE;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+322;AHMAD AINUR AQIL;InkaiKodim1408;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+323;BRYAN;AkaKarate;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+324;FAUZI IBNU AL GAZALY;DojoInkaiBinaPrestasi;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+325;FRANSISCO REINER;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+326;GIOVANO AVRILIO;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+327;IAN AIMANUN BUSTAM;InkaiKodim1408;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+328;HAZWAN WIRA MARZUKI;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+329;KENNARD SABHARA SULFAN;AkaKarate;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+330;LAGA ALFATRA PETRA PAGILING;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+331;LIONEL DAVE F;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+332;MICHAEL BRYAN P;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+333;Muh Aqil Pratama Ibrahim;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+334;MUH FADIL;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+335;Muh ghazi al ghifari;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+336;IQHWAN PRATAMA RAMADHAN;InkaiKodim1408;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+337;MUHAMMAD TAUFIQ;DojoInkaiBinaPrestasi;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+338;MUHAMMAD WAHID;DojoInkaiBinaPrestasi;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+339;NATHANAEL L. RICHE;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+340;Royyan;InkadoSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+341;SWEET NOACH;InkanasSaaSDKatolikMamajang;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+342;Vallen Fausan Giats W;BKCSulsel;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+343;M. RIFFAT ATTHABRANI;InkaiKodim1408;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+344;AFIKA AZZAHRA;InkanasDojoPrestasi;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+345;AFIRAH ALKHAIZRANAH;GojukaiTakalar;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+346;Aliya Aprilia;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+347;Ariqa Fatina Amiruddin;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+348;Aurelia Alzena Zahrah;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+349;Azaria Syaquila;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+350;Dzevara Putri Nasaru;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+351;FARAH KHAIRA LUBNA;ShokaidoYonif700/WYC;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+352;KAYLA MAULIDINA;ShokaidoYonif700/WYC;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+353;Naylah Sarah Satirah;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+354;NUR ASYIFA KAHAR;GojukaiTakalar;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+355;Nur Kainah Aksa;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+356;SYIFA SABRINA;GojukaiTakalar;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+357;TALITA ZAHRA;InkanasDojoPrestasi;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+358;A. MUH. FARHAN IBRAHIM;InkanasSPNBatua;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+359;ANANTA PRASETYA KOROMPOT;ShokaidoYonif700/WYC;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+360;Andi Ahmad Fadhlan Mappapuji;LemkariSMA11Makassar;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+361;ANDI ALTHAF RAMADHAN ARDI;LKCInkanasBulukumba;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+362;Andi Aqib Aufah Khautsar;InkadoSulsel;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+363;AZKA ADELARD;InkanasDojoPrestasi;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+364;BRYAN;AkaKarate;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+365;FAKHRY SAHAR;RantingBukitKhatulistiwa;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+366;Gabriel Obet kabanga';BKCSulsel;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+367;JIYAD ASSAJID;GojukaiTakalar;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+368;KEVIN EDWARD SEROH;RantingBukitKhatulistiwa;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+369;MALINO ABDILLAH;DojoInkaiBinaPrestasi;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+370;MUH SAFWAN FIRDAUS;PorbikawaSulsel;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+371;MUH TOYYIB;PorbikawaSulsel;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+372;MUH. SYAWAL RAHMADHAN;DojoInkaiPTIP;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+373;MUHAMMAD TAUFIQ;DojoInkaiBinaPrestasi;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+374;NAILAL FARIH BIMO SETO;DojoInkaiBinaPrestasi;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+375;RIDHO SYAHKIR AHMAD;DojoInkaiPTIP;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+376;AFIRAH ALKHAIZRANAH;GojukaiTakalar;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+377;SHAFIN MUHAMMAD GHIFARI;InkaiKodim1408;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+378;ALISYA SAJAGAD;SDNKompleksIKIP1Sulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+379;Aliya Aprilia;InkadoSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+380;ALIYAH NURMAWADDAH AKMAL;InkanasSPNBatua;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+381;ALTHIFA ZELIANDRA;RantingBukitKhatulistiwa;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+382;ARCADIA PUAN JELITA;RantingBukitKhatulistiwa;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+383;Ariqa Fatina Amiruddin;InkadoSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+384;DZAKIRA TALITA ZAHRA;AkaKarate;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+385;Dzevara Putri Nasaru;InkadoSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+386;KINANI IRDINA IRAWAN;DojoInkaiBinaPrestasi;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+387;Neysa Putri Yusransyah;InkadoSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+388;NUR ASYIFA KAHAR;GojukaiTakalar;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+389;NUR FAADHILAH ZAIN;InkanasSPNBatua;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+390;Nur Rezki Aprilia. S.;BKCSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+391;A. ASILAH NISA;SDNKompleksIKIP1Sulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+392;A. Firni Aprilia Azzahra. AS;KKISulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+393;ADZRA KAYONA MUTMAINAH;InkanasSPNBatua;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+394;AINUN SYAIDAH USMAYANI;DojoBushidoLemkari;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+395;ALMYRA GHASSANI;PorbikawaSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+396;ANINDHITA KHEYZA SYAHRA;InkanasKIKXARF;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+397;Aqila Rezky Ramadhani;InkanasBaraBaraya;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+398;Azaria Syaquilla Alifia Ma'rruf;InkadoSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+399;AZIFAH ADHWA HAMKA;InkanasPolresLuwu;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+400;Bethania Lourdes Rano;GojukaiYonkavMendagiri;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+401;BURAIRAH BALQIS FAIHA;InkanasKIKXARF;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+402;Hanum Habibilah;BlackPantherDojoSudiang;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+403;ANDI ANINDIDTA ANIQ;InkaiKodim1408;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+404;NUR ANNISA;InkaiGowa;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+405;Nur Atifa Zahira Taufik;KKISulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+406;NUR ZAHRA;PorbikawaSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+407;Nurul Adhelia Putri;BKCSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+408;RARA KHIRANA NOORS;PorbikawaSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+409;SHAKIRA DJUMRAH;KKIKabMaros;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+410;Sitti Zahra Mutiara Syawal;BlackPantherDojoSudiang;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+411;Tika;InkadoSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+412;UMMU KALTSUM;RantingBukitKhatulistiwa;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+413;Zefanya Rana Rasid;InkadoSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+414;WILDAN NOVATO SUSANTO;InkaiKodim1408;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+415;Abid Syam Pra Naja;AkaKarate;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+416;AHMAD ALWANSYAH;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+417;AHMAD FAUZAN;ShindokaMadrasahArifah;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+418;ALDIEN KHALIFAH ADRIANT;RantingBukitKhatulistiwa;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+419;Alexander Lionel M.N Elwaren;WadokaiSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+420;ALWIN MUFID AL AKBAR;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+421;Andi Ahmad Fadhlan Mappapuji;LemkariSMA11Makassar;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+422;ANDI ALGIFARI SUKRI;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+423;Andi Aqib Aufah Khautsar;InkadoSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+424;Fauzan Kamil;InkadoSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+425;FENERABILIS BERLIANO;GojukaiPuriTamanSari;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+426;FRODINE HUBERT MARFEL PASENDENG;GojukaiPuriTamanSari;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+427;GIOVANO AVRILIO;InkanasSaaSDKatolikMamajang;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+428;SHAFWAN MUHAMMAD ISKAM;InkaiKodim1408;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+429;RYAN NOVERY JUONO;InkaiKodim1408;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+430;Kevin cristian arifin putra indra;KKISulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+431;LAODE ABDILLAH;InkanasDojoPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+432;M AFIQ PRATAMA THAQDIM;GabdikaShitoRyuKabEnrekang;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+433;MUH FAJAR ASWAN B;ShindokaMadrasahArifah;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+434;MUH FAREES IBAAD;InkanasDojoPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+435;Muh imam jaya Fadli;InkanasBaraBaraya;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+436;Muh Raffi Efendi;InkadoSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+437;MUH SAFWAN FIRDAUS;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+438;MUH TOYYIB;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+439;Muh. Al Furqan Fauzhan;InkanasBaraBaraya;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+440;Muh. Daffa Al Baqy;DojoBushidoLemkari;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+441;Muh. Dzakwan Al Khadhi;DojoBushidoLemkari;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+442;MUH. FAEYZA R. JANUAR;SDNKompleksIKIP1Sulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+443;MUHAMMAD FAJRIN;InkanasGBHPParePare;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+444;MUHAMMAD FATIR DANIAL;KKIKabMaros;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+445;Muhammad Nabhan Randika Masdiono;KKISulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+446;Muhammad Nhivandy Pratama Sugiarto;GojukaiYonkavMendagiri;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+447;Muhammad Rezky Naufal Yunus. AR;KKISulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+448;NUR KHALIS NAUFAL;DojoInkaiBinaPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+449;PHILIP DENAL KALLANG;BrightStarGojukaiKarate;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+450;RAZEMY MUHAMMAD HADZIQ;SDNKompleksIKIP1Sulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+451;RIDHO SYAHKIR AHMAD;DojoInkaiPTIP;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+452;RM. RIDHO RAHMATULLAH;RantingBukitKhatulistiwa;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+453;Syahrul Kalam Muntadzar;BKCSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+454;WILDAN;InkanasDojoPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+455;AFIFAH DHIA SYARAFANA;KKIKabMaros;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+456;AISYAH NATASYA SYARIFUDDIN;KKIKabMaros;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+457;AQILAAH NURJAHRA;InkanasSMKMegaRezky;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+458;ARCADIA PUAN JELITA;RantingBukitKhatulistiwa;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+459;AULIA IRDINA ZHAFIRA;InkadoSulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+460;Beatrice A.T Brant;RantingHubdamXIVHSN;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+461;BERLIAN;InkanasDojoPrestasi;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+462;Disa;InkadoSulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+463;HIKMAH AZ ZAHRA;DojoInkaiBinaPrestasi;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+464;KHAIRA AQILA KHUZAYAMAH IMRAN;InkanasDojoPrestasi;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+465;KHANZA AZZAHRA;KKIKabMaros;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+466;NAJWA NABILA SAAD;ShokaidoYonif700/WYC;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+467;NARIRANG KHUMAIRAH;KKIKabMaros;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+468;NAURA NADHIFA ASDAR;InkanasDojoPrestasi;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+469;Naya;InkadoSulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+470;NUR APRIL WINDA SARI;DojoInkaiBinaPrestasi;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+471;NUR KHILAFAH ISLAMIAH;InkanasKIKXARF;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+472;Shyifa Aulia;InkanasInpresMinasaupa1;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+473;AZKA ADELARD;InkanasDojoPrestasi;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+474;Azzam Sahur;InkadoSulsel;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+475;Gabriel Obet kabanga';BKCSulsel;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+476;KEVIN EDWARD SEROH;RantingBukitKhatulistiwa;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+477;Muh. Fomal Haut;LemkariSMA11Makassar;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+478;MUHAMMAD AFGAN ALFARAZI;KKIKabMaros;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+479;Muhammad Azzam Kawaru;GojukaiYonkavMendagiri;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+480;Nur Ikhsan;GojukaiYonkavMendagiri;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+481;Andi Bilal Amirul Mukminin;GojukaiYonkavMendagiri;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+482;M. ABID AQIL HABIBI MALIK;ShokaidoYonif700/WYC;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+483;Muh Khatir Ma'arif;BKCSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+484;MUH.GHAYYAS MA'ARIF;BKCSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+485;MUHAMMAD SULTAN ABDILAH;ShokaidoYonif700/WYC;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+486;Muhammad Zikrullah Yanuar;GojukaiYonkavMendagiri;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+487;Rafka Iqbaal Alfarizky;InkadoSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+488;Zulfadly Fayyad;InkadoSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+489;HISYAM AL KAUTSAR;BKCSulsel;;;;;;P44;PRA USIA DINI KATA PERORANGAN PUTRA
+490;FAIKA QHINARA PUTRI RIDWAN;DojoInkaiPTIP;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+491;SYAIKHAH ANAQAH ILHAM;DojoInkaiPTIP;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+492;ALMIRAH KHANSA RAFANI;InkaiGowa;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+493;FAIKA QHINARA PUTRI RIDWAN;DojoInkaiPTIP;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+494;Ahmad Afa Athailla;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+495;ANDI BARANIA FIRMAN;KKIKabMaros;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+496;ANDI MUH. RIFFAT ARIF AMIN;InkanasKIKXARF;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+497;FARHAN ABADAN;InkanasDojoPrestasi;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+498;FAUZAN DIANDRA AFHAR;PorbikawaSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+499;MIKHA PALIMBUNGA;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+500;Muh Paradipta;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+501;MUH. ARRUMY AL GAZALI;BrimobPoldaSulbar;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+502;MUHAMMAD AKBAR MUKTI;RantingBukitKhatulistiwa;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+503;MUHAMMAD AZKA PUTRA WAHIDIN;InkaiGowa;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+504;NANDRA RIZKO CAHYONO;GojukaiPuriTamanSari;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+505;Noval;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+506;ZEIN ALGHAZALI ARRAJAB;InkanasSMKMegaRezky;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+507;KAYLA ALMIRA MARITZAH;InkadoSulsel;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+508;QEERAN ANDINY ZALVA;InkadoSulsel;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+509;RAIZA BITARA NARAYA;InkanasKIKXARF;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+510;ZAFIRAH AFIZAH SYARIF;GojukaiPuriTamanSari;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+511;DODY ARDIANSYAH;ShokaidoArhanud;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+512;SLAMET JAKA SURYAWINATA;ShokaidoArhanud;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+513;ASWARUDDIN;ShokaidoYonif700/WYC;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+514;DERMAWAN;ShokaidoYonif700/WYC;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+515;GERARDUS SIARMASA;DojoKariango;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+516;M DANDI;DojoInkaiBinaPrestasi;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+517;M. IKBAL;WadoSultan;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+518;MUH SUKRI;InkadoPrestasiYonif725;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+519;NUR ICHSAN;ShokaidoArhanud;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+520;AGUNG TIRTO JAYA;InkadoPrestasiYonif725;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+521;AKBAR SALEHUDDIN;ShokaidoYonif700/WYC;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+522;ARIF FADLAN;DojoKariango;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+523;EDY KURNIAWAN;DojoKariango;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+524;HERWIN WIRA PUTRA. H;BrimobPoldaSulbar;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+525;LA ODE ZAHIR;InkadoPrestasiYonif725;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+526;RIAN SUSANTO P;BrimobPoldaSulbar;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+527;SARDIAN;InkadoPrestasiYonif725;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+528;WANDY ARIANSYAH;InkanasSMKMegaRezky;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+529;WIRA YUDHA BRATAMA;ShokaidoArhanud;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+530;AKBAR;InkadoPrestasiYonif725;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+531;ALDI PRABOWO TRIATMAJA;BrimobPoldaSulbar;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+532;HARDIAN SUDIN;ShokaidoArhanud;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+533;HEDWIK M. GEMBOK;DojoKariango;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+534;JEDI TANDE ADA'O;BrimobPoldaSulbar;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+535;KISMAN;ShokaidoYonif700/WYC;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+536;MUH CANDRA;ShokaidoYonif700/WYC;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+537;REYNHARD;WadoSultan;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+538;SAEFUL;ShokaidoArhanud;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+539;WAHYUDI.K;ShokaidoYonif700/WYC;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+540;WIRANTO.A;ShokaidoYonif700/WYC;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+541;ABDUL KHALAM;ShokaidoYonif700/WYC;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+542;Akbar Ramadhani;RantingHubdamXIVHSN;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+543;DOMINIKUS BRIA;KodamHSN;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+544;Erianto Tandiring;RantingHubdamXIVHSN;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+545;MU'JIZAT;BrimobPoldaSulbar;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+546;MUH YOGI PRASETYA;InkadoPrestasiYonif725;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+547;RICKY HARTONO;InkadoPrestasiYonif725;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+548;RISAL;ShokaidoYonif700/WYC;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+549;S. SURAZ;ShokaidoArhanud;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+550;WILIAM PRINANDES;InkadoPrestasiYonif725;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+551;YUSUF DWI WIRAYUDHA;InkanasSPNBatua;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+552;ZAINUL MAJDI;KKIKabMaros;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+553;ADE SANDIKA YUDHA;DojoKariango;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+554;ADYTIA;ShokaidoYonif700/WYC;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+555;BAYU PRAWIRA SUSENO;InkadoPrestasiYonif725;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+556;ILHAM;BrimobPoldaSulbar;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+557;Muh.Misbah prayoga;RantingHubdamXIVHSN;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+558;MUHAMMAD AZWAR;InkadoPrestasiYonif725;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+559;MUH. ADHARY;DojoKariango;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+560;YOEL ARMANDO;WadoSultan;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+561;A. SULTAN AULIYA ALAMSYAH;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+562;ANSAR;ShokaidoYonif700/WYC;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+563;ARYA RAHMAN;ShokaidoYonif700/WYC;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+564;ELDI MUHARRAM;KodamHSN;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+565;GIBRAN ATTHARIQ;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+566;MU'JIZAT;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+567;MUHAMMAD ARYA NURHIDAYAT;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+568;ZULKIFLI;KodamHSN;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+569;FADLAN AFIF MAHMUD;SpentiskaTeam;;;;;;P55;U21 KATA PERORANGAN PUTRA
+570;FARIDHOTUL ADITAMA;ShokaidoArhanud;;;;;;P55;U21 KATA PERORANGAN PUTRA
+571;HARDIANSYAH HARIS;BrimobPoldaSulbar;;;;;;P55;U21 KATA PERORANGAN PUTRA
+572;Annisa aurora arima;RantingHubdamXIVHSN;;;;;;P56;U21 KATA PERORANGAN PUTRI
+573;Shifa Marcella Pamo;RantingHubdamXIVHSN;;;;;;P56;U21 KATA PERORANGAN PUTRI
+574;MASAYU AJENG NATASHA SURONO;InkanasSPNBatua;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+575;NURUL HASANAH;ShindokaMadrasahArifah;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+576;SAHWATUL WASILAH;InkaiGowa;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+577;WULAN;InkanasDojoPrestasi;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+578;ABDUL rahman Posona;DojoBushidoLemkari;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+579;afdal rizaldy Kefamenanu;DojoBushidoLemkari;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+580;HARDIANSYAH HARIS;BrimobPoldaSulbar;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+581;ILHAM;ShindokaMadrasahArifah;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+582;LALU MUHAMMAD NUR ABDI;LKCInkanasBulukumba;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+583;MUHAMAD EKA SATRIA ARAMAN;InkanasSPNBatua;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+584;RAHMAT;ShokaidoArhanud;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+585;Rendi pratama;BKCSulsel;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+586;NURUL ARINDYA;InkanasDojoPrestasi;;;;;;P59;U21 KUMITE PERORANGAN -55 KG PUTRI
+587;ARJUNA IRGY ARBI PUTRA;ShokaidoArhanud;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+588;Dwianto dicky;RantingHubdamXIVHSN;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+589;Muhammad Rivaldi Gunawan;KKISulsel;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+590;Rahmat Hidayat;RantingHubdamXIVHSN;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+591;AMANDA PUTRI;SDNKompleksIKIP1Sulsel;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+592;Khadijah Kurniawati;InkadoSulsel;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+593;ARLAN;ShokaidoYonif700/WYC;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+594;FIRMAN;InkadoPrestasiYonif725;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+595;MUH. ARYA NURHIDAYAT;BrimobPoldaSulbar;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+596;RAHMAT SAPUTRA ALAM;BrimobPoldaSulbar;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+597;Aas Saputra;PesantrenMadaniGowa;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+598;LA ODE MUHAMMAD IKSAN;ShokaidoArhanud;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+599;MUHAMMAD RIFAN;DojoInkaiBinaPrestasi;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+600;A. ADITYA RIFQI;DojoInkaiPTIP;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+601;A. AHMAD IKHSAN MUSTAHAR;RantingBukitKhatulistiwa;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+602;AHMAD HAFIY RAMADHAN;DojoInkaiBinaPrestasi;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+603;ALFATH RIFAT RUSTAM;PorbikawaSulsel;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+604;Arwan Sanjanan;InkadoSulsel;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+605;FERDIAN SAHAR;RantingBukitKhatulistiwa;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+606;HAFIS IBNU ZAKI;InkaiGowa;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+607;MOCH BILAL GIBRAN;DojoInkaiBinaPrestasi;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+608;Muh. Lintar Ankarani Adnan;InkadoSulsel;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+609;MUHAMMAD MIRZA AHZA;LKCInkanasBulukumba;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+610;MUHAMMAD RIZKY IRAWAN;DojoInkaiBinaPrestasi;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+611;Adelia Keisha Pra Naja;AkaKarate;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+612;AISYAH ALTAFUNNISA;BrimobPoldaSulbar;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+613;ALMIRA TUNGGA DEWI;DojoInkaiPTIP;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+614;AQILA YUMNA ZAHIYA;DojoInkaiBinaPrestasi;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+615;ARIQA NUR LATHIFA;BrightStarGojukaiKarate;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+616;FAIRINA BILQIS RAMADHANI. A;DojoInkaiPTIP;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+617;HAFIZA KHAIRA ILYAS;ShokaidoYonif700/WYC;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+618;MARWAH HUMAIRAH;DojoInkaiBinaPrestasi;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+619;Naila Andini;InkadoSulsel;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+620;Naurah Nurhalisa Amir;GojukaiYonkavMendagiri;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+621;NUR KEISHA WULANDARI SUPERMAN;ShokaidoYonif700/WYC;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+622;AISYAH;PorbikawaSulsel;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+623;ALIFAH IZZATUNNISA;InkanasGBHPParePare;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+624;ARIQA NUR LATHIFAH;BrightStarGojukaiKarate;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+625;Audrey Theresia Nathania Yonas;GojukaiYonkavMendagiri;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+626;FAIRINA BALQIS RAMADHANI;DojoInkaiPTIP;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+627;LALITA ALEXIS;InkanasSaaSDKatolikMamajang;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+628;NAJWA AKIFA RAMADHANI;InkanasDojoPrestasi;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+629;Naurah Altafunnisa;KKISulsel;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+630;NUR HILYATUL AULIYAH;InkanasDojoPrestasi;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+631;NUR KHALIFAH MARSAID;InkanasGBHPParePare;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+632;Ranindita Zhafratunnisa;KKISulsel;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+633;SYAKILA;GojukaiPuriTamanSari;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+634;WA ODE NUR AUFA NAFISAH;ShindokaMadrasahArifah;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+635;A. ADITYA RIFQI;DojoInkaiPTIP;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+636;A. JIBRAN NEGARA KRETAGAMA;RantingBukitKhatulistiwa;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+637;Achmad Aqeel Mufti;WadokaiSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+638;Ahmad Azzam Antares;InkadoSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+639;Ahmad Zaidan Musaid;BKCSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+640;ALDYANSYAH TRIPUTRA KOROMPOT;ShokaidoYonif700/WYC;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+641;ALTHAF NADEVA NAIM;GojukaiPuriTamanSari;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+642;ANDI ZAINUDDIN BASO;InkanasDojoPrestasi;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+643;AZKA RADITYA WIJAYA;InkaiGowa;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+644;AZKA ZIKRI;InkaiGowa;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+645;DAFFA DZAKIR KHAFADI;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+646;DEREEN TIMOTHY GINTING;SDNKompleksIKIP1Sulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+647;EVAN MATTHEUW LEKRANSY;InkanasDojoPrestasi;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+648;FAEZYA ILYAS;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+649;FARID ANGGITA DANUMULYO;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+650;GLORY NAFI FAYYAD;KKIKabMaros;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+651;HAFIS IBNU ZAKI;InkaiGowa;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+652;JERRIKO WELDAN RA'BUNG;SDNKompleksIKIP1Sulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+653;M ALIF AL FATIH ASHAF;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+654;MAIKEL L. MANES;InkanasSaaSDKatolikMamajang;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+655;Mathew Ivander Liku;GojukaiYonkavMendagiri;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+656;MUH ASRAF AL GAFARI;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+657;MUH AUFA RASYAD AL HARITS JARWADI;GojukaiPuriTamanSari;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+658;MUH RIZQI HIDAYAT;InkanasDojoPrestasi;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+659;Muh Rumi Mappadeceng;InkadoSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+660;Muh. Adnan Sahabuddin;KKISulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+661;MUH. ALTHAF FIKRI;InkanasDojoPrestasi;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+662;MUH. HENRA RAFIEANDRA;GabdikaShitoRyuKabEnrekang;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+663;MUHAMMAD FAREL SAFAR;SDInpresKaruwisi2;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+664;MUHAMMAD HASRIL SYAHPUTRA;InkanasKIKXARF;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+665;MUHAMMAD ZAYYAN AL QINTHAR;RantingBukitKhatulistiwa;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+666;RIFQIE NADIM UKAIL;InkanasSPNBatua;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+667;WILDAN ABULKHAIR HASFAR;ShindokaMadrasahArifah;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+668;EARLYTA DZAKIYAH MELIANA;ShindokaMadrasahArifah;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+669;FIDELIA E. CALLYSTA;InkanasGBHPParePare;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+670;MUSTIKA NUR SUFYANA;DojoInkaiBinaPrestasi;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+671;Naila Andini;InkadoSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+672;Naurah Nurhalisa Amir;GojukaiYonkavMendagiri;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+673;NUR KEISHA WULANDARI SUPERMAN;ShokaidoYonif700/WYC;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+674;Sakila Lestari Yusuf;InkadoSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+675;Siti Zhafira. s.;BKCSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+676;Andi Muh Faqie Ramadhan;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+677;Dias;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+678;FAIREL;InkanasDojoPrestasi;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+679;Hafidz Ramadhan;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+680;Muh Al Ayyubi;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+681;MUH DAFFA IBNU HAFIDZ;PorbikawaSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+682;MUH. ALIF;SDNKompleksIKIP1Sulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+683;MUH. AQEELA TSANY;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+684;MUH. FARIS GIBRAN ARFAN;InkaiGowa;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+685;MUHAMMAD AZKHA ABDILLAH. S;RantingBukitKhatulistiwa;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+686;MUHAMMAD SULTAN ABDILAH;ShokaidoYonif700/WYC;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+687;MUHAMMAD IRHAM ABDILLAH;BrightStarGojukaiKarate;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+688;Dimas albuchori;AkaKarate;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+689;HAIDAR RAIHAN IMRAN;InkaiKodim1408;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+690;SAHDATUN MAULANA;DojoInkaiBinaPrestasi;;;;;;P01;JUNIOR KATA PERORANGAN PUTRA
+691;ILDHA YUSUF;BrightStarGojukaiKarate;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+692;DEWI AFRIZKA ZUBARIANTI;BrimobPoldaSulbar;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+693;ANDI NUR AFNI AYUNI;ShokaidoYonif700/WYC;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+694;SARIPATUL HASANAH;DojoInkaiBinaPrestasi;;;;;;P02;JUNIOR KATA PERORANGAN PUTRI
+695;LIYANA;DojoInkaiBinaPrestasi;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+696;NUR BINTANG MAGFIRA;KKIKabMaros;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+697;Andi Felisha Pratiwi;KKISulsel;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+698;AZMA TALIDA YUSUF;InkanasSMKMegaRezky;;;;;;P03;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+699;Sabrina Putri Aurelia;KKISulsel;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+700;SINTIA AMRAN;ShindokaMadrasahArifah;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+701;Nafilah Inayah pasha;RantingHubdamXIVHSN;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+702;Nurhijrawati;AskiSulsel;;;;;;P04;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+703;M IKHSAN SUFYANA;DojoInkaiBinaPrestasi;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+704;ALFI;InkanasDojoPrestasi;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+705;A. SYUKRAN SYAHRIR;InkaiKodim1408;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+706;FAUZAN;DojoInkaiBinaPrestasi;;;;;;P05;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+707;KAILA;InkanasDojoPrestasi;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+708;SITTI SHALSHA BILA ALAM;InkanasGBHPParePare;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+709;DEWI PUSPA ANGGRAENI;InkanasSPNBatua;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+710;RISKA AMALIAH;RantingHubdamXIVHSN;;;;;;P06;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+711;Muh. Raihan Ramadhan;KKISulsel;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+712;MUH. FAJRI ALAM;InkanasGBHPParePare;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+713;MUH NUR ADNAN FAUZAN;KKIKabMaros;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+714;NABIL;InkanasDojoPrestasi;;;;;;P07;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+715;FAKHRIYYAH HAMID;InkanasDojoPrestasi;;;;;;P68;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+716;SYIFA NASYAH AZZAHRAH;TeamAlFida;;;;;;P68;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+717;Nur Fadilla;KKISulsel;;;;;;P68;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+718;SAPTA JULIA CAHYANI;ShokaidoYonif700/WYC;;;;;;P68;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+719;JUNDI;InkanasDojoPrestasi;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+720;MUH PIKRAN;DojoBushidoLemkari;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+721;ANDRE PALULLUNGAN;BrimobPoldaSulbar;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+722;ARIF FATAHILLAH;InkanasGBHPParePare;;;;;;P08;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+723;Muhammad Padi Fauzan Syam;KKISulsel;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+724;MUHAMMAD WAHYUDIN ALFADRI;InkaiKodim1408;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+725;MUH ARHAM RAHMAN;BrimobPoldaSulbar;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+726;RAGA PUTRA;DojoInkaiBinaPrestasi;;;;;;P09;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+727;Muh Firman Bintang;LemkariSMA11Makassar;;;;;;P69;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+728;TEGAR DWI PUTRA;BrimobPoldaSulbar;;;;;;P69;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+729;MUH FARHAM ISLAMI;BrimobPoldaSulbar;;;;;;P69;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+730;SHIDDIQ NUR SETO;RantingHubdamXIVHSN;;;;;;P69;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+731;AkaKarate;AkaKarate;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+732;InkaiKodim1408;InkaiKodim1408;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+733;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+734;GojukaiTakalar;GojukaiTakalar;;;;;;P10;KADET - JUNIOR KATA BEREGU PUTRA
+735;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+736;DojoInkaiBinaPrestasi;DojoInkaiBinaPrestasi;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+737;SpentiskaTeam;SpentiskaTeam;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+738;BKCSulsel;BKCSulsel;;;;;;P11;KADET - JUNIOR KATA BEREGU PUTRI
+739;MUH.REZKY WAHYU SURGALIF SYAHPUTRA;AkaKarate;;;;;;P12;KADET KATA PERORANGAN PUTRA
+740;MUH. AIDIL DIRGHAM;InkaiKodim1408;;;;;;P12;KADET KATA PERORANGAN PUTRA
+741;M. REANDRA ADI SYAHPUTA;DojoInkaiPTIP;;;;;;P12;KADET KATA PERORANGAN PUTRA
+742;MUH.ABBYSALI AMIRUDDIN;AkaKarate;;;;;;P12;KADET KATA PERORANGAN PUTRA
+743;Fajirah Cahyaningrum Hamzah;KKISulsel;;;;;;P13;KADET KATA PERORANGAN PUTRI
+744;KYLA KIRANI;LKCInkanasBulukumba;;;;;;P13;KADET KATA PERORANGAN PUTRI
+745;JESICA OLIVIA S;InkaiKodim1408;;;;;;P13;KADET KATA PERORANGAN PUTRI
+746;VERONICA DIAN PUTRI;ShokaidoYonif700/WYC;;;;;;P13;KADET KATA PERORANGAN PUTRI
+747;Fajirah Cahyaningrum Hamzah;KKISulsel;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+748;KANIA RAHAMANI SALIM;DojoInkaiPTIP;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+749;ANDI ZAHWA AULIA PUTRI;InkaiKodim1408;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+750;TARUNI PINANDITA;InkaiKodim1408;;;;;;P15;KADET KUMITE PERORANGAN -47 KG PUTRI
+751;MOH. FAUZAN;InkanasGBHPParePare;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+752;MUH. AIDIL DIRGHAM;InkaiKodim1408;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+753;M. Dede Irza Saputra;KKISulsel;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+754;RAFLY FAREL NABA;InkanasSPNBatua;;;;;;P16;KADET KUMITE PERORANGAN -52 KG PUTRA
+755;JESICA OLIVIA S;InkaiKodim1408;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+756;MUCHLIZA AULIYA RUSLI;KKIKabMaros;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+757;Kayla Cristin Julainne Putri Indra;KKISulsel;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+758;NABILA SEMUAL;BrimobPoldaSulbar;;;;;;P14;KADET KUMITE PERORANGAN -54 KG PUTRI
+759;M. NAUFAL FARREL AQIL;DojoInkaiBinaPrestasi;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+760;Muhammad Gadhavi Tuasikal;GojukaiYonkavMendagiri;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+761;Khaleb;InkadoSulsel;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+762;MUH. FARHAN;InkadoSulsel;;;;;;P18;KADET KUMITE PERORANGAN -57 KG PUTRA
+763;Ainun Nadya Utina;KKISulsel;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+764;SALSABILA APRILIA;InkaiKodim1408;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+765;DESWITA SAHARANI;InkaiKodim1408;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+766;ANUGRAH AYI ASHILAH;InkanasSMKMegaRezky;;;;;;P19;KADET KUMITE PERORANGAN -61 KG PUTRI
+767;A. FAKRHY APTANTA;InkanasGBHPParePare;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+768;M.RAJA KHAUF PUTERA IWAN;SDNKompleksIKIP1Sulsel;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+769;MUH. FUAD RUMI PUTERA;InkaiKodim1408;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+770;ANDIKA PONGKALA;WadoSultan;;;;;;P20;KADET KUMITE PERORANGAN -63 KG PUTRA
+771;ERICK MORALLES;DojoKariango;;;;;;P22;KADET KUMITE PERORANGAN -70 KG PUTRA
+772;Ahmadinejad;AskiSulsel;;;;;;P22;KADET KUMITE PERORANGAN -70 KG PUTRA
+773;MUH. HASAN ALAM JAYA;InkanasKIKXARF;;;;;;P22;KADET KUMITE PERORANGAN -70 KG PUTRA
+774;MUHAMMAD IZYAN FAIRUZ IZDIHAR;SDNKompleksIKIP1Sulsel;;;;;;P22;KADET KUMITE PERORANGAN -70 KG PUTRA
+775;ARZETI SUCIANTI;InkanasDojoPrestasi;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+776;IMRATUL AULIA;BKCSulsel;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+777;ARFILYA PAMBABU;BrimobPoldaSulbar;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+778;NUR AULIYAH JAYIFA;ShokaidoYonif700/WYC;;;;;;P23;KADET KUMITE PERORANGAN +61 KG PUTRI
+779;AHMAD ZAKIR RAHMAN;ShokaidoYonif700/WYC;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+780;dzaky hafiz Dirham meliala;AkaKarate;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+781;MUH MAULANA BINTANG;ShindokaMadrasahArifah;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+782;Najwan Firjatullah;KKISulsel;;;;;;P24;KADET KUMITE PERORANGAN +70 KG PUTRA
+783;MUHAFIZ ZUNNUR;InkaiKodim1408;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+784;MUHAMMAD PUTRA RAMADHAN A.;GojukaiTakalar;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+785;MUH. RIZKY PRATAMA;RantingBukitKhatulistiwa;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+786;MUH.FAHRAN IZZATUL IBAD S.PK;BrimobPoldaSulbar;;;;;;P17;PEMULA KATA PERORANGAN PUTRA
+787;TEVY SAVAYA;InkaiKodim1408;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+788;ZAYYAN KA KHAYYIRAH;InkanasSPNBatua;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+789;AQILA;InkanasDojoPrestasi;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+790;RAIZA FATHI FEIZA;BrimobPoldaSulbar;;;;;;P21;PEMULA KATA PERORANGAN PUTRI
+791;Pricilla Angelina Putri Inkiriwang;KKISulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+792;Alya Athifa;KKISulsel;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+793;Nisrina Rafila Syadza;GojukaiYonkavMendagiri;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+794;SITI NURHALIZAH;KKIKabMaros;;;;;;P26;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+795;MUH. AYDIN DIRGHAM;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+796;FADLAN ARMI;InkanasGBHPParePare;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+797;MUH. ARYA ASSAFA;InkaiKodim1408;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+798;FAUZY IBNU AL GAZALY;DojoInkaiBinaPrestasi;;;;;;P25;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+799;FATIMAH AZZAHRA;InkaiKodim1408;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+800;RAIZA FATHI FEIZA;BrimobPoldaSulbar;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+801;Nurannisa Rahim;InkadoSulsel;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+802;VALIKHA SHAYLA CORNELES;InkanasGBHPParePare;;;;;;P29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+803;CHRISTOFER DELANO TIASHANRY LOMBOGIA;ShokaidoYonif700/WYC;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+804;MUH. NUR HIDAYAT JABIR;InkaiKodim1408;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+805;MUH PUTRA FIRMANSYAH;BrimobPoldaSulbar;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+806;MUH.FAHRAN IZZATUL IBAD;BrimobPoldaSulbar;;;;;;P30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+807;TEVY SAVAYA;InkaiKodim1408;;;;;;P70;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+808;Saskia Nurfadillah Patra;InkadoSulsel;;;;;;P70;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+809;ADE HAFIZAH PUTRI INFALIK;InkaiKodim1408;;;;;;P70;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+810;Salwa salsabila;RantingHubdamXIVHSN;;;;;;P70;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+811;MUH.NK FADLAN ODE;ShokaidoYonif700/WYC;;;;;;P71;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+812;Safwan EL Ghifari Sahar;InkadoSulsel;;;;;;P71;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+813;Difta ilafi Dirham Meliala;AkaKarate;;;;;;P27;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+814;Muawiyah;InkadoSulsel;;;;;;P27;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+815;LEONEL EXCELLO;InkanasSaaSDKatolikMamajang;;;;;;P27;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+816;PUTRA;BrimobPoldaSulbar;;;;;;P27;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+817;ST. SAFIRA AL MAIRA;InkanasGBHPParePare;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+818;Wasughni Az Zahra;KKISulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+819;CANTIKA KIRANA PUTRI;InkanasDojoPrestasi;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+820;Vanya Maria Shelomita Sitohang;KKISulsel;;;;;;P31;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+821;M.HAFIDS R.A;InkaiGowa;;;;;;P72;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+822;Gilank Hardianta Sadiq;GojukaiYonkavMendagiri;;;;;;P72;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+823;MUH REZA ABRIYADI ILYAS;ShokaidoYonif700/WYC;;;;;;P72;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+824;William Davin Lumba;KKISulsel;;;;;;P72;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+825;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+826;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+827;InkaiKodim1408;InkaiKodim1408;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+828;AkaKarate;AkaKarate;;;;;;P28;PRA PEMULA - PEMULA KATA BEREGU PUTRA
+829;InkadoSulsel;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+830;InkanasDojoPrestasi;InkanasDojoPrestasi;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+831;InkadoSulsel;InkadoSulsel;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+832;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P35;PRA PEMULA - PEMULA KATA BEREGU PUTRI
+833;MUH.ASHKA AMIRUDDIN;AkaKarate;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+834;KEINDRA FARREL LOLOBUA;BrightStarGojukaiKarate;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+835;KENNARD SABHARA SULFAN;AkaKarate;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+836;M.DZAKI NAFIS ARAFAT;InkaiGowa;;;;;;P36;PRA PEMULA KATA PERORANGAN PUTRA
+837;Azaria Syaquilla Alifia Ma'rruf;InkadoSulsel;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+838;NUR ANNISA;InkaiGowa;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+839;KAYLA MAULIDINA;ShokaidoYonif700/WYC;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+840;SYAFA AFIFAH;TeamAlFida;;;;;;P32;PRA PEMULA KATA PERORANGAN PUTRI
+841;Azizah Medina Az Zahra;InkadoSulsel;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+842;ANDI NUR AYATUL HUSNAH SYAHRIR;InkaiKodim1408;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+843;INDIRA MAHARANI;InkanasDojoPrestasi;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+844;PUTRI ARYANTI KUMAR;InkanasGBHPParePare;;;;;;P33;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+845;M.DINAN NAILUL FAIZ;KKIKabMaros;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+846;NIZAR;InkanasDojoPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+847;AGUNG MESSIAS GAMALIEL;InkanasDojoPrestasi;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+848;MUH. RAFA ALFARISI;PorbikawaSulsel;;;;;;P34;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+849;REZKY DWI RAMADHANI RUSLI;KKIKabMaros;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+850;Hannah Nailatul Izzah;KKISulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+851;Meysha Aisyah Sasmita;KKISulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+852;Sitti Aqiilah Qaisarah Sultan;KKISulsel;;;;;;P42;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+853;M.DZAKI NAFIS ARAFAT;InkaiGowa;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+854;MUHAMMADA DZAKI ZAIDAN;KKIKabMaros;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+855;MUH RAYYAN SYAHPUTRA BUNTORO;InkadoSulsel;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+856;SAFWAN BILAL AL MAHDY;InkanasSPNBatua;;;;;;P37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+857;GojukaiYonkavMendagiri;GojukaiYonkavMendagiri;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+858;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+859;InkadoSulsel;InkadoSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+860;BKCSulsel;BKCSulsel;;;;;;P43;PRA USIA DINI - USIA DINI KATA BEREGU PUTRA
+861;MUHAMMAD AKBAR MUKTI;RantingBukitKhatulistiwa;;;;;;P44;PRA USIA DINI KATA PERORANGAN PUTRA
+862;ALDENANRA ZIANTA;RantingBukitKhatulistiwa;;;;;;P44;PRA USIA DINI KATA PERORANGAN PUTRA
+863;ABYAN MUSAYYIB;BrimobPoldaSulbar;;;;;;P44;PRA USIA DINI KATA PERORANGAN PUTRA
+864;MUHAMMAD AZKA PUTRA WAHIDIN;InkaiGowa;;;;;;P44;PRA USIA DINI KATA PERORANGAN PUTRA
+865;ALMIRAH KHANSA RAFANI;InkaiGowa;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+866;Aira shafwatunnisa hasran;AskiSulsel;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+867;Nadya Fatimah Azzahra;InkadoSulsel;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+868;NAJWA RAMADHANA AFRIJAL;GojukaiTakalar;;;;;;P38;PRA USIA DINI KATA PERORANGAN PUTRI
+869;Azizah Mikaila Azkadina;InkadoSulsel;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+870;AISYAH INARA ARDI;InkadoSulsel;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+871;Aprilly Arsila Sadiq;GojukaiYonkavMendagiri;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+872;GIORGINA CAROLINE;InkanasSaaSDKatolikMamajang;;;;;;P45;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+873;MUHAMMAD BILAL WAHYU;KKIKabMaros;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+874;George Malik Alfahrezy;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+875;ABDULLAH FAHMI HARMIN;ShindokaMadrasahArifah;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+876;MUH. RAFASYA BUNTORO;InkadoSulsel;;;;;;P39;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+877;Nadya Fatimah Azzahra;InkadoSulsel;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+878;SYAIKHAH ANAQAH ILHAM;DojoInkaiPTIP;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+879;Aira shafwatunnisa hasran;AskiSulsel;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+880;AURA DEVONA PONGKALA;WadoSultan;;;;;;P46;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+881;Agam;InkadoSulsel;;;;;;P73;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+882;RAFA QAID ARKANA;GabdikaShitoRyuKabEnrekang;;;;;;P73;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+883;A.SULTAN AULIA ALAMSYAH;BrimobPoldaSulbar;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+884;HERMAWANSYAH;RantingBukitKhatulistiwa;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+885;KHAIRIL ANWAR;KodamHSN;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+886;REYN DAMOPOLI;InkadoPrestasiYonif725;;;;;;P47;SENIOR KATA PERORANGAN PUTRA
+887;UMMU KALTSUM;ShokaidoYonif700/WYC;;;;;;P74;SENIOR KATA PERORANGAN PUTRI
+888;ANASTASYA TANNABASA;BrimobPoldaSulbar;;;;;;P74;SENIOR KATA PERORANGAN PUTRI
+889;Amelia Putri Ishak;InkadoSulsel;;;;;;P74;SENIOR KATA PERORANGAN PUTRI
+890;Nismawati Yasman;InkanasInpresMinasaupa1;;;;;;P75;SENIOR KUMITE PERORANGAN -50 KG PUTRI
+891;UMMU KALTSUM;ShokaidoYonif700/WYC;;;;;;P75;SENIOR KUMITE PERORANGAN -50 KG PUTRI
+892;Sitti Hajraitul Aini;InkadoSulsel;;;;;;P75;SENIOR KUMITE PERORANGAN -50 KG PUTRI
+893;HAMDIR;KodamHSN;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+894;MUH. DILAN;KodamHSN;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+895;FARHAN ALBILAL;ShokaidoYonif700/WYC;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+896;M. Indrawan;KKISulsel;;;;;;P48;SENIOR KUMITE PERORANGAN -55 KG PUTRA
+897;AMIRA WULANDARI;DojoInkaiPTIP;;;;;;P76;SENIOR KUMITE PERORANGAN -55 KG PUTRI
+898;ALIFIA KHAERUNNISA;ShokaidoYonif700/WYC;;;;;;P76;SENIOR KUMITE PERORANGAN -55 KG PUTRI
+899;Eka Vanesa Erviana;InkanasSMAN6Makassar;;;;;;P76;SENIOR KUMITE PERORANGAN -55 KG PUTRI
+900;FEBRI GATOT PRAJITO;KodamHSN;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+901;ANDI MUH ANGGA;KodamHSN;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+902;akbar rewa;InkadoSulsel;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+903;MOCH. REZKY SYAIFUL;InkanasGBHPParePare;;;;;;P49;SENIOR KUMITE PERORANGAN -60 KG PUTRA
+904;Salsabila Aulia Putri;ShokaidoYonif700/WYC;;;;;;P77;SENIOR KUMITE PERORANGAN -61 KG PUTRI
+905;MEKKA MADINAH;InkanasDojoPrestasi;;;;;;P77;SENIOR KUMITE PERORANGAN -61 KG PUTRI
+906;Amelia Putri Ishak;InkadoSulsel;;;;;;P77;SENIOR KUMITE PERORANGAN -61 KG PUTRI
+907;MUH NUR FITRANI;KodamHSN;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+908;Olden B Karoho;KodamHSN;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+909;FERIS;BrimobPoldaSulbar;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+910;GUAN MANDAGI;DojoKariango;;;;;;P50;SENIOR KUMITE PERORANGAN -67 KG PUTRA
+911;RAFIL;DojoKariango;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+912;INDRA PALALLUNG;KodamHSN;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+913;JAMALUDDIN FADLI;DojoInkaiBinaPrestasi;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+914;JEMI TIAUW;DojoKariango;;;;;;P51;SENIOR KUMITE PERORANGAN -75 KG PUTRA
+915;RASDIN BUTON;DojoKariango;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+916;Edmondo;DojoBushidoLemkari;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+917;ISRA;InkadoPrestasiYonif725;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+918;PRAJOKO JUJAM SASONGO;KodamHSN;;;;;;P52;SENIOR KUMITE PERORANGAN -84 KG PUTRA
+919;ZAHRA AINUN ARIYANTO;KKIKabMaros;;;;;;P78;SENIOR KUMITE PERORANGAN +68 KG PUTRI
+920;NUR FAINDAH TAUFAN;BrimobPoldaSulbar;;;;;;P78;SENIOR KUMITE PERORANGAN +68 KG PUTRI
+921;PAHMI KASIM;KodamHSN;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+922;M. FAHRI WIJAYA;DojoInkaiPTIP;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+923;ISMAN FIRMANSYAH;BrimobPoldaSulbar;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+924;MUHANDIS;ShokaidoYonif700/WYC;;;;;;P53;SENIOR KUMITE PERORANGAN +84 KG PUTRA
+925;KodamHSN;KodamHSN;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+926;ShokaidoYonif700/WYC;ShokaidoYonif700/WYC;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+927;BrimobPoldaSulbar;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+928;BrimobPoldaSulbar;BrimobPoldaSulbar;;;;;;P54;U21 - SENIOR KATA BEREGU PUTRA
+929;FERRY LAODRI;BKCSulsel;;;;;;P55;U21 KATA PERORANGAN PUTRA
+930;GIBRAN ATTHARIQ;BrimobPoldaSulbar;;;;;;P55;U21 KATA PERORANGAN PUTRA
+931;MUH ALDYANSYAH;DojoBushidoLemkari;;;;;;P55;U21 KATA PERORANGAN PUTRA
+932;Muh Farid;InkadoSulsel;;;;;;P55;U21 KATA PERORANGAN PUTRA
+933;BUNGA APRILIA;RantingBukitKhatulistiwa;;;;;;P56;U21 KATA PERORANGAN PUTRI
+934;ANDI FILIA TABINA;InkanasGBHPParePare;;;;;;P56;U21 KATA PERORANGAN PUTRI
+935;Anggi;InkadoSulsel;;;;;;P56;U21 KATA PERORANGAN PUTRI
+936;ANISA ANGRIANI;BrimobPoldaSulbar;;;;;;P56;U21 KATA PERORANGAN PUTRI
+937;AZMI NUR ISRA;InkanasDojoPrestasi;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+938;RIRIN;DojoInkaiBinaPrestasi;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+939;ALYA OLIVIA;DojoInkaiBinaPrestasi;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+940;Roro Widiyatmi DJ;RantingHubdamXIVHSN;;;;;;P57;U21 KUMITE PERORANGAN -50 KG PUTRI
+941;Andi Fajrul Pratama;KKISulsel;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+942;GIBRAN ATTHARIQ;BrimobPoldaSulbar;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+943;Akbar Diazt Ahmad;LemkariSMA11Makassar;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+944;Muh Yazir A;InkadoSulsel;;;;;;P58;U21 KUMITE PERORANGAN -55 KG PUTRA
+945;NUR ANNISA SYAHRUDDIN;InkanasDojoPrestasi;;;;;;P59;U21 KUMITE PERORANGAN -55 KG PUTRI
+946;Dirganyanti;InkadoSulsel;;;;;;P59;U21 KUMITE PERORANGAN -55 KG PUTRI
+947;AZZAHRATUL MAULIDIARAHMA;DojoInkaiBinaPrestasi;;;;;;P59;U21 KUMITE PERORANGAN -55 KG PUTRI
+948;Rizka Dwi Puspitasari;InkanasSMAN6Makassar;;;;;;P59;U21 KUMITE PERORANGAN -55 KG PUTRI
+949;MUH. AQHADI EKA SAPUTRA;InkaiKodim1408;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+950;Muh Farid;InkadoSulsel;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+951;L.M FADEL ANIA;ShokaidoYonif700/WYC;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+952;Nur Abdillah Asmar;ShokaidoYonif700/WYC;;;;;;P60;U21 KUMITE PERORANGAN -60 KG PUTRA
+953;Risky Tri Andini;KKISulsel;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+954;MEIRANDA CHELSELIA RAHMADANI.S;ShokaidoYonif700/WYC;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+955;ASTI ASMIRA PUTRI;KKIKabMaros;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+956;Shifa Marcella Pamo;RantingHubdamXIVHSN;;;;;;P61;U21 KUMITE PERORANGAN -61 KG PUTRI
+957;Muh Teguh Ariady;InkadoSulsel;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+958;DIMAS SURYA PRATAMA;KKIKabMaros;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+959;Hendra hidayad;RantingHubdamXIVHSN;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+960;MUH ALAY NUR SALAM;InkadoPrestasiYonif725;;;;;;P62;U21 KUMITE PERORANGAN -67 KG PUTRA
+961;Zayana abriani ilyas;ShokaidoYonif700/WYC;;;;;;P79;U21 KUMITE PERORANGAN -68 KG PUTRI
+962;Mishel Fiyanty P;InkadoSulsel;;;;;;P79;U21 KUMITE PERORANGAN -68 KG PUTRI
+963;Eudia Adelyn;InkadoSulsel;;;;;;P79;U21 KUMITE PERORANGAN -68 KG PUTRI
+964;Salsabila Nur Qalbi;AkaKarate;;;;;;P79;U21 KUMITE PERORANGAN -68 KG PUTRI
+965;Lingga;InkadoSulsel;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+966;M. ANDI ALFIAN SHOTAOKAN;InkanasGBHPParePare;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+967;AKMAL PUTRA NASTI;BrimobPoldaSulbar;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+968;RAFLY;InkanasSaaSDKatolikMamajang;;;;;;P63;U21 KUMITE PERORANGAN -75 KG PUTRA
+969;MUH. SYAHRUL;InkanasGBHPParePare;;;;;;P80;U21 KUMITE PERORANGAN +84 KG PUTRA
+970;FADLAN AFIF MAHMUD;SpentiskaTeam;;;;;;P80;U21 KUMITE PERORANGAN +84 KG PUTRA
+971;M.ASRI;InkanasDojoPrestasi;;;;;;P80;U21 KUMITE PERORANGAN +84 KG PUTRA
+972;Arif Ilham Abbasy Mone;AkaKarate;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+973;Rafka Iqbal Alfarizky;InkadoSulsel;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+974;AZKA RADITYA WIJAYA;InkaiGowa;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+975;M. ABID AQIL HABIBI MALIK;ShokaidoYonif700/WYC;;;;;;P40;USIA DINI KATA PERORANGAN PUTRA
+976;Syakinah Nur Aisyah Patra;InkadoSulsel;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+977;AQUINSHA IRISH SCHAVAN QUR'ANA ASY'ARI;InkaiKodim1408;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+978;ANDI KHIANDRA RAMADHANI ARDI;LKCInkanasBulukumba;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+979;Naura Latisha Sahar;InkadoSulsel;;;;;;P64;USIA DINI KATA PERORANGAN PUTRI
+980;NURUL HIDAYAH;InkanasKIKXARF;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+981;AISYAH AYUDIA AKINA;InkanasKIKXARF;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+982;Levina Azizah Wattimena;InkadoSulsel;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+983;NUR YUANNIZA AZKYAH;ShindokaMadrasahArifah;;;;;;P65;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+984;ALDEVAN;InkanasDojoPrestasi;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+985;Arif Ilham Abbasy Mone;AkaKarate;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+986;SHAFWAN MUHAMMAD ISKAM;InkaiKodim1408;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+987;MUH BILAAL HIDAYAH;PorbikawaSulsel;;;;;;P41;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+988;Aliyah Insyira;InkadoSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+989;Syafira Fatihah Insyirah;InkadoSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+990;MESYA AL MAIRAH;InkaiGowa;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+991;SITI NUR JANNAH;InkadoSulsel;;;;;;P66;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+992;Akeno ken armandi;AkaKarate;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+993;MUH ALIF PRATAMA R;ShindokaMadrasahArifah;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+994;FAEZYA PUTRA PRATAMA;PorbikawaSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+995;Muh. Faqi Reski;InkadoSulsel;;;;;;P67;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+996;MUHAHHMAD ALDO KUSUMA;BKCSulsel;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+997;RISWAN;BKCSulsel;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+998;MUH. SAYKAL NUR PRATAMA;GojukaiTakalar;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+999;Muh. Nursyawal Arafah;PesantrenMadaniGowa;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+1000;ACHMAD QAAFI MULYAN MISBAH;SMKTelkomMakassar;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+1001;Firman Pratama Magatta;WadokaiSulsel;;;;;;F01;JUNIOR KATA PERORANGAN PUTRA
+1002;APRILIA IRSAN;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1003;SITI ARDIANTI;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1004;NURLAN SAFITRI;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1005;DWI ARIYANTI;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1006;SYAKILA;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1007;ATIKA APRILIANTI FAUZIH;BKCSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1008;NUR ALYAH ANWAR;GojukaiTakalar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1009;Intan Basri;InkanasSMAN6Makassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1010;Ade Irma Septiani;InkanasSMAN6Makassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1011;Nur Amaliah;InkanasSMAN6Makassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1012;Nadiah Nurul Inayah;InkanasSMAN6Makassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1013;ADILAH MAULIDINA PUTRI;SMKTelkomMakassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1014;RAHAYU RAMADHANI;SMKTelkomMakassar;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1015;INDAH PUSPITA SARI;SpentiskaTeam;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1016;NURFADILLAH AMAR;SpentiskaTeam;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1017;Bravy Putri;InkadoSulsel;;;;;;F02;JUNIOR KATA PERORANGAN PUTRI
+1018;Muh Abrar Andava Munsyir;DojoAthirah;;;;;;F03;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+1019;Satya Apriliansyah;InkanasSMAN6Makassar;;;;;;F03;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+1020;Syihabbuddin Markhaban;LemkariSMA11Makassar;;;;;;F03;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+1021;AFRANT DINEJAD;SDNKompleksIKIP1Sulsel;;;;;;F03;JUNIOR KUMITE PERORANGAN +76 KG PUTRA
+1022;HASNURASMI SRI NOVIANA;AkaKarate;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1023;FIONA TRI AULIA;BKCSulsel;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1024;NURHALISA ARIYANTI;BKCSulsel;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1025;Zuhai Rahmah S;BKCSulsel;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1026;Andi Siti Aishawar.A;BKCSulsel;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1027;Andi Nur Abidah Ramadhani;InkanasInpresMinasaupa1;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1028;AZMA TALIDA YUSUF;InkanasSMKMegaRezky;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1029;Nurul Hamrawati Pradana Mugni;LemkariSMA11Makassar;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1030;WA ODE SUKMAWATI -48KG;ShindokaMadrasahArifah;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1031;NADILLA PUTRI IDRUS;ShokaidoRaider;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1032;KINAYA GRACIELA;ShokaidoRaider;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1033;ANNISA PUTRI AURELIA;WadoSultan;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1034;ALFIYYAH PARAMITHA PRAESKA;WadoSultan;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1035;AULIA RAMADHANI MALIK;GabdikaShitoRyuKabEnrekang;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1036;Rizky Ananda;DojoBushidoLemkari;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1037;Yunita wulandari;DojoBushidoLemkari;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1038;Nur Aisyah Hasrah Saputri;DojoBushidoLemkari;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1039;Nabila sri Rahayu;DojoBushidoLemkari;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1040;Raia Renata;DojoBushidoLemkari;;;;;;F04;JUNIOR KUMITE PERORANGAN -48 KG PUTRI
+1041;NABILA TACHIR;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1042;ANDI NUR ADILA SYALSABILA;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1043;JUMRIANI AGUS;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1044;ULFIAH;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1045;Annisa Fitri Ramadhani;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1046;A. FIKHA DWI GADISYA. F;BKCSulsel;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1047;Andi Nur Hafizah;LemkariSMA11Makassar;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1048;AMELIA RAMADHANI -53KG;ShindokaMadrasahArifah;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1049;SINTIA AMRAN -53KG;ShindokaMadrasahArifah;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1050;SYAQILA KIREINA ABDIGA;SMKTelkomMakassar;;;;;;F05;JUNIOR KUMITE PERORANGAN -53 KG PUTRI
+1051;Muh. Dimas Ferdiansyah;BKCSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1052;RISWAN;BKCSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1053;MUHAHHMAD ALDO KUSUMA;BKCSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1054;INDRA RUKMANA SAPUTRA;BKCSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1055;Muh anugrah;BKCSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1056;AL-QADRI TOJENG;GojukaiTakalar;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1057;AKBAR;InkanasSMAN15Bone;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1058;MUH. AKRAM;InkanasSPNBatua;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1059;Muh. Afdal Algamama;PesantrenMadaniGowa;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1060;ANDREAS SURYA PRAKARSA;RantingBukitKhatulistiwa;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1061;ZUL FITRA RAMADAN -55KG;ShindokaMadrasahArifah;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1062;ALFREDO DWI SANDEA;SMKTelkomMakassar;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1063;Haikal Adzril Saputra;InkadoSulsel;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1064;AGUNG HARIUTAMA FATMONA KAWADANG;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1065;muhammad fathurrahman;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1066;Andi djalal jaelani;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1067;Andi muhammad zhafran arafah;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1068;Muh.Fathur Rahman;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1069;Ahmad Fahdilan;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1070;Jemi Rafri Palaiata;DojoBushidoLemkari;;;;;;F06;JUNIOR KUMITE PERORANGAN -55 KG PUTRA
+1071;NUR ALILAH;BKCSulsel;;;;;;F07;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+1072;RISKA;InkanasDojoPrestasi;;;;;;F07;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+1073;DEWI PUSPA ANGGRAENI;InkanasSPNBatua;;;;;;F07;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+1074;Yusita Maharani p;LemkariSMA11Makassar;;;;;;F07;JUNIOR KUMITE PERORANGAN -59 KG PUTRI
+1075;M ALIF PRATAMA;InkanasSMAN15Bone;;;;;;F08;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+1076;muhammad andi arya;DojoBushidoLemkari;;;;;;F08;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+1077;mulia pambudi divansyah gaffang;DojoBushidoLemkari;;;;;;F08;JUNIOR KUMITE PERORANGAN -61 KG PUTRA
+1078;Velicia Lady Marthin;InkanasInpresMinasaupa1;;;;;;F09;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+1079;Indrya indah Dwi jelita;LemkariSMA11Makassar;;;;;;F09;JUNIOR KUMITE PERORANGAN -66 KG PUTRI
+1080;MUH. ALIF SYAHRAN;KKIKabMaros;;;;;;F10;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+1081;ICHANUDIN HARISANDI S;SMKTelkomMakassar;;;;;;F10;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+1082;Bumi;DojoBushidoLemkari;;;;;;F10;JUNIOR KUMITE PERORANGAN -68 KG PUTRA
+1083;Andi Acmad Fachrul;LemkariSMA11Makassar;;;;;;F11;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+1084;ANDRA ILHAM TRIADI MIJAYA;SMKTelkomMakassar;;;;;;F11;JUNIOR KUMITE PERORANGAN -76 KG PUTRA
+1085;Miftahul Fauzan;BKCSulsel;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1086;Muh. Mardiansyah R.;BKCSulsel;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1087;WAHYU RAMADHAN SAPUTRA;GojukaiTakalar;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1088;MULAWARMAN;GojukaiTakalar;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1089;ANDI MUH. HARI SUHUD SAUD;InkanasKIKXARF;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1090;Fadil Ramadhan Saleh;PesantrenMadaniGowa;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1091;FAIZUR REYHAN;WadoSultan;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1092;Gaura Mohan;WadokaiSulsel;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1093;ahmad arsyan sofyan;DojoBushidoLemkari;;;;;;F12;KADET KATA PERORANGAN PUTRA
+1094;Anjeli Assyifa Erli;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1095;ANGGI AMBARWANI;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1096;Aliyah Subekti;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1097;DYANDRA NAGITA KAYLA SYAPUTRI;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1098;Nabila Mountana;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1099;Aura Aisyah;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1100;KEYLA VALERIA IRWAN;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1101;Aulia Azzahra Nur Wahid;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1102;Sry ayu lestari;BKCSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1103;Claudia Pugesehang;BKCKodim1310BitungProvSulut;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1104;Sri mulyani;BKCKodim1310BitungProvSulut;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1105;NUR ATIQAH ANWAR;GojukaiTakalar;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1106;ANNA MULIA ARIF;InkanasKIKXARF;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1107;Inayah Salsabila;InkanasSMAN6Makassar;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1108;Siti Nur Asysyams Qamar;RantingHubdamXIVHSN;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1109;Rizkya Rilly Abdillah;RantingHubdamXIVHSN;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1110;Olivine Naira Ichsan;RantingHubdamXIVHSN;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1111;Alia mustika;RantingHubdamXIVHSN;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1112;INAYAH PUTRI ANASTASYA;WadoSultan;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1113;DZAKIYAH FARAH NURUL IZZAH;WadoSultan;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1114;Yvaine Grestelina Ezrom;WadokaiSulsel;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1115;Puteri Alifia Febriyanti;GojukaiYonkavMendagiri;;;;;;F13;KADET KATA PERORANGAN PUTRI
+1116;AGABRIELLA DINI DETHAN;BKCSulsel;;;;;;F14;KADET KUMITE PERORANGAN +61 KG PUTRI
+1117;IMRATUL AULIA;BKCSulsel;;;;;;F14;KADET KUMITE PERORANGAN +61 KG PUTRI
+1118;THEA LOWELL OKTOMIRA;InkanasSMKMegaRezky;;;;;;F14;KADET KUMITE PERORANGAN +61 KG PUTRI
+1119;FATHIRAH NUR MEYLANA +61KG;ShindokaMadrasahArifah;;;;;;F14;KADET KUMITE PERORANGAN +61 KG PUTRI
+1120;Abd Jabbar;InkadoSulsel;;;;;;F14;KADET KUMITE PERORANGAN +61 KG PUTRI
+1121;FADLAN;BKCSulsel;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1122;Muh nabil al tino;BKCSulsel;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1123;Muhammad Jamal Saleh;InkanasSMAN6Makassar;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1124;MUHAMMAD IZYAN FAIRUZ IZDIHAR;SDNKompleksIKIP1Sulsel;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1125;MUH AQIL SYAFIQ -70KG;ShindokaMadrasahArifah;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1126;rohbert rojer saputra meyfani;DojoBushidoLemkari;;;;;;F15;KADET KUMITE PERORANGAN +70 KG PUTRA
+1127;SABRINA;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1128;Niqta Natavia Nani Syam;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1129;Zasqia Yamani;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1130;KHAERUNNISA;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1131;Elvira Tria Amanda;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1132;Aulia Azzahra Nur Wahid;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1133;AMANDA HIJJRIYAH AL MAIDAH;BKCSulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1134;Zefanya Putri Aurelia Kasengke;BKCKodim1310BitungProvSulut;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1135;SUCI RAMADANI;InkanasDojoPrestasi;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1136;RESKI AMELIA;InkanasDojoPrestasi;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1137;Sulis Rihadatuoul Aisya;InkanasSMAN6Makassar;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1138;Hamsinar G;InkanasSMAN6Makassar;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1139;SITI HUMAIRAH SUKIMIN;InkanasSMKMegaRezky;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1140;Priayudua Lestari R;LemkariSMA11Makassar;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1141;Priscyla christy vanessa patandean;RantingHubdamXIVHSN;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1142;ZEFANYA THERESIA TUMIMOMOR;SDNKompleksIKIP1Sulsel;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1143;ANGGRAENY DWIHARDIANTY D;SMKTelkomMakassar;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1144;SHOFYYAH TULL QHOIS;GabdikaShitoRyuKabEnrekang;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1145;Aqwinda martha atamau;DojoBushidoLemkari;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1146;Nurul Amalia;DojoBushidoLemkari;;;;;;F16;KADET KUMITE PERORANGAN -47 KG PUTRI
+1147;ABD GAFFAR LUTHFI;BKCSulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1148;M. Rizky Aunur Rahman Rudi;BKCSulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1149;JASON KAYLEN PARIMBA;BKCSulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1150;ANDI FATHUR RAHMAN;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1151;HABIL PUTRA MUHAMMADSIR;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1152;M. REHAN ASRULLAH;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1153;HAERUL HASAN;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1154;AHMAD KHADAFI;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1155;MUH. NUR AKBAR;DojoSMPN40;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1156;DENIS;InkanasDojoPrestasi;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1157;REYNHARD OKTAVIANUS P;InkanasDojoPrestasi;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1158;ASNAN ALI;InkanasGBHPParePare;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1159;MUHAMMAD HAERUL;InkanasKIKXARF;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1160;Denis Irwanto;InkanasSMAN6Makassar;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1161;MUKMIN MAULANA AGDI;InkanasSPNBatua;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1162;MUH. AL FARIDZI RUSANDY;InkanasSPNBatua;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1163;Ahmad Fatih Surur;LemkariSMA11Makassar;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1164;Muayuddin Baqibillah;LemkariSMA11Makassar;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1165;Muh. Bagas Dwi Putra;PesantrenMadaniGowa;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1166;MUHAMMAD ATAYA RIZQULLAH;SDNKompleksIKIP1Sulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1167;ANDI NABIL NUR RAUHILLAH;SDNKompleksIKIP1Sulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1168;ANDIKA NURFADLI -52KG;ShindokaMadrasahArifah;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1169;NOVAL ALGIFAHRI -52KG;ShindokaMadrasahArifah;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1170;ABIDZAR SHAFWAN SYABIL -57KG;ShindokaMadrasahArifah;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1171;ARIF SATRIA AGUNG IDRUS;ShokaidoRaider;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1172;IKEDA NOVRIANTO;ShokaidoRaider;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1173;ALIEF SYAHLEFI;SMKTelkomMakassar;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1174;ANDI VAIQ;SpentiskaTeam;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1175;Muh. Adli Syaputra;TimElevenKickAcademy;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1176;AVRINO LABIA;WadoSultan;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1177;Muh. Mikail Haidar;InkadoSulsel;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1178;MUHAMMAD FAYKI REZA RAHMAN;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1179;SYIHAM FADHUL ARIF;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1180;RASYID RAMADAN;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1181;AFIF MADANI;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1182;A.M RIFQY RASYID ARNAN;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1183;SYIHAM FADHUL ARIF;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1184;ahmad arsyan sofyan;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1185;m.irfan ulil abshar;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1186;muh.fadil pratama;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1187;khaeryl;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1188;Azura Muh.ashadi;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1189;Munadhil fauz;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1190;fhridy octaviano pratama;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1191;faiz muammar;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1192;Muh Akbar Ali;DojoBushidoLemkari;;;;;;F17;KADET KUMITE PERORANGAN -52 KG PUTRA
+1193;SUSANTI SUSILO;BKCSulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1194;KEYLA VALERIA IRWAN;BKCSulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1195;Putri Alyaa Zahra;BKCSulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1196;Firsyah mf;BKCSulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1197;NEYSA RAHMADAN DARMAWANSYA;BKCSulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1198;Veronika;BKCKodim1310BitungProvSulut;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1199;MAYA CITRA LESTARI;DojoInkaiBinaPrestasi;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1200;Nadyah Syahputri;InkanasInpresMinasaupa1;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1201;DHIYA ALMIRA ESTA;InkanasInpresMinasaupa1;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1202;ANDI FILZHA NUR AMALINA;InkanasSPNBatua;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1203;Nur kasih Aulia;LemkariSMA11Makassar;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1204;DZATIL MA'ARIF MANGANNI;SDNKompleksIKIP1Sulsel;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1205;NUR ZAHRA RAMADHANI -54KG;ShindokaMadrasahArifah;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1206;ALIYYA NABILA ZAHRA;ShokaidoRaider;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1207;MERZA ARSHENDY;InkadoPrestasiYonif725;;;;;;F18;KADET KUMITE PERORANGAN -54 KG PUTRI
+1208;Muh Adit irfana;BKCSulsel;;;;;;F19;KADET KUMITE PERORANGAN -57 KG PUTRA
+1209;Muh. Mardiansyah R.;BKCSulsel;;;;;;F19;KADET KUMITE PERORANGAN -57 KG PUTRA
+1210;LALU GIAN NURFALAH;InkanasSMKMegaRezky;;;;;;F19;KADET KUMITE PERORANGAN -57 KG PUTRA
+1211;MUH. FARHAN;InkadoSulsel;;;;;;F19;KADET KUMITE PERORANGAN -57 KG PUTRA
+1212;Zainurrafiq Al Fatsyah;DojoBushidoLemkari;;;;;;F19;KADET KUMITE PERORANGAN -57 KG PUTRA
+1213;Nailah Humairah Yusuf;BKCSulsel;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1214;RIFKAH PUSFITA SARI;BKCSulsel;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1215;EKLEYZIA IMANUELA EL BAAN;DojoSMPN40;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1216;ANISSA FANYA MUTIARA PUTRI;InkanasDojoPrestasi;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1217;Siti Rahma;InkanasSMAN6Makassar;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1218;HAFIZAH ADELIA ALMIRA PUTRI;WadoSultan;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1219;nurhikmah;AskiSulsel;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1220;Ramadhani usmar;DojoBushidoLemkari;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1221;Mentari putri Sanggor;DojoBushidoLemkari;;;;;;F20;KADET KUMITE PERORANGAN -61 KG PUTRI
+1222;RENDI ANDHIKA;BKCSulsel;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1223;Muh.fachri sudirman;BKCSulsel;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1224;VINO HADI WINATA URIFAN;InkanasInpresMinasaupa1;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1225;Arco Deardo rumpa;LemkariSMA11Makassar;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1226;M.RAJA KHAUF PUTERA IWAN;SDNKompleksIKIP1Sulsel;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1227;RISTANG AL FERDIAN SYAH -63KG;ShindokaMadrasahArifah;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1228;Muh. adam mubarok m;DojoBushidoLemkari;;;;;;F21;KADET KUMITE PERORANGAN -63 KG PUTRA
+1229;ALDEN HISYAM;InkanasSMKMegaRezky;;;;;;F22;KADET KUMITE PERORANGAN -70 KG PUTRA
+1230;M. FADIL SA'ADI ZAHID;InkanasSMKMegaRezky;;;;;;F22;KADET KUMITE PERORANGAN -70 KG PUTRA
+1231;DZAKI ZHAFRAN -70KG;ShindokaMadrasahArifah;;;;;;F22;KADET KUMITE PERORANGAN -70 KG PUTRA
+1232;Alif Kurnia Nur;TimElevenKickAcademy;;;;;;F22;KADET KUMITE PERORANGAN -70 KG PUTRA
+1233;ahmadinejad;AskiSulsel;;;;;;F22;KADET KUMITE PERORANGAN -70 KG PUTRA
+1234;MUH FADIL;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1235;ZIDAN ALIEF RAHMANSYAH SAPARUDDIN;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1236;MUH AQIL PRATAMA IBRAHIM;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1237;Vallen Fauzan Giats W;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1238;Muh Ghazi Al Ghifari;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1239;Naila al syafira;BKCSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1240;MUH. WAHID;DojoInkaiBinaPrestasi;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1241;MUHAMMAD FITRA ANATTA;GojukaiTakalar;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1242;CASKA IBNU DZUN NUN;GojukaiTakalar;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1243;MUHAMMAD PUTRA RAMADHAN A.;GojukaiTakalar;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1244;JUNAEDI RAHMAN;GojukaiTakalar;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1245;RIDWAN AFDHAL ALFADIL;GojukaiTakalar;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1246;Ibnu Mubarak;PesantrenMadaniGowa;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1247;Febrianto;PesantrenMadaniGowa;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1248;A. Muhammad Hanif Muslim;PesantrenMadaniGowa;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1249;NAUFAL FARID PRATAMA;TeamAlFida;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1250;KEANU FADHIL JABBAR;WadoSultan;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1251;asyam naufal;AskiSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1252;MUH ARVIN JUNED RAHMAN;InkadoPrestasiYonif725;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1253;Muh Royyan;InkadoSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1254;Muh. Rezki Ramadhani .P;InkadoSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1255;Gilbert Cristopher A.Pasau;WadokaiSulsel;;;;;;F23;PEMULA KATA PERORANGAN PUTRA
+1256;REZKI NUR AMALIA PUTRI;BKCSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1257;Anggita Regina;BKCSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1258;Shavika nisa khairani;BKCSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1259;Atifa nayla salzabila;BKCSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1260;st dinda maya dewi;BKCSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1261;Grafilia Chelsea Tumbuan;BKCKodim1310BitungProvSulut;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1262;MUHAMMAD ZAHIN AUFA G;DojoInkaiBinaPrestasi;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1263;PUTRI KHALIFAH AL INSYIRAH;GojukaiTakalar;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1264;Alya Julianti AP;InkaiKodim1408;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1265;KAYLA ARIQOH SYAIFANA;InkanasDojoPrestasi;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1266;REYNATA MEISYA P;InkanasDojoPrestasi;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1267;ZALFAA PUTRI PRATIWI;InkanasKIKXARF;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1268;ADHETRYRATU REZKY MAESHAL;InkanasSPNBatua;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1269;Nur Aura Faqriani R;KKISulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1270;Nur Aliya Putri Aldi;KKISulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1271;Nazwa kayla kirani;RantingHubdamXIVHSN;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1272;ANDI IFFANI ALYATUNNISA;WadoSultan;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1273;LUTFIAH ZAHRAH FIRDAUS;WadoSultan;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1274;NURUL IZAH AZIZAH;WadoSultan;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1275;SISKA PEBRIANSYAH;WadoSultan;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1276;NUR ASYIFAH RAMADHANI;GabdikaShitoRyuKabEnrekang;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1277;nurul haerunnisa;AskiSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1278;Firdayanti Syarif;GojukaiPuriTamanSari;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1279;MARIA ANASTASYA WUNAS;InkadoSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1280;Salsabila Alika;InkadoSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1281;KEYZIA GABRIEL SANDA PADANG;InkadoSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1282;Saskia Nurfadillah Patra;InkadoSulsel;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1283;SESILLIA PRADWITA RIPPIN;ShokaidoArhanud;;;;;;F24;PEMULA KATA PERORANGAN PUTRI
+1284;Grafilia Chelsea Tumbuan;BKCKodim1310BitungProvSulut;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1285;NURHINAYA R.;InkanasSMKMegaRezky;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1286;William Davin Lumba;KKISulsel;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1287;ZASKIAH AMEYLIA AYYUB MANWAN;SDNKompleksIKIP1Sulsel;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1288;NASWA RAHMA KHOFIFAH +52KG;ShindokaMadrasahArifah;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1289;Ayatul Husna Kurnia Nur;TimElevenKickAcademy;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1290;nurul haerunnisa;AskiSulsel;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1291;Nur Syafiah Febri Yanty;InkadoSulsel;;;;;;F25;PEMULA KUMITE PERORANGAN +52 KG PUTRI
+1292;DAFFA AR RASYID;InkanasDojoPrestasi;;;;;;F26;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+1293;Muammar Emir Syarif;TimElevenKickAcademy;;;;;;F26;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+1294;asyam naufal;AskiSulsel;;;;;;F26;PEMULA KUMITE PERORANGAN +63 KG PUTRA
+1295;SITI NURHALISA;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1296;CITRA OCTAVIANA. R.;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1297;DAMITA HUMAIRAA SYAPUTRI;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1298;Fatimah Azahra Al Kahfi;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1299;Elisa Sahabuddin;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1300;Fatima Az-Zahra Al Kahfi;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1301;Munawarah;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1302;NUR AINI AMIRA;BKCSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1303;BALQIS UFAIRAH;InkanasGBHPParePare;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1304;FADHILAH MUADZAH;InkanasKIKXARF;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1305;HEIDY ANASTASYA;InkanasSaaSDKatolikMamajang;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1306;Naylah Wardani Muslim;KKISulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1307;NAILAH ADHALIYA IRWAN;RantingBukitKhatulistiwa;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1308;Ainun sry Asyafa;RantingHubdamXIVHSN;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1309;ASHILA NUR ALIYAH BAHARUDDIN;SDNKompleksIKIP1Sulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1310;KHALISA NUR HAFISA -42KG;ShindokaMadrasahArifah;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1311;ZAKIYAH HILMI MUNIRAH -42KG;ShindokaMadrasahArifah;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1312;SITI NUR QOFIFAH;SpentiskaTeam;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1313;A.Faraisha Syawalia;TimElevenKickAcademy;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1314;Putri Aulia Az-Zahrah;TimElevenKickAcademy;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1315;LUTFIAH ZAHRAH FIRDAUS;WadoSultan;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1316;andiï¿½nurï¿½azizah;AskiSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1317;Zahra sapira;GojukaiPuriTamanSari;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1318;Firdayanti Syarif;GojukaiPuriTamanSari;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1319;Nadya Alisya;InkadoSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1320;Syafa Putry Amalia Muslimah;InkadoSulsel;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1321;Nisrina Rafilah Syadza;GojukaiYonkavMendagiri;;;;;;F27;PEMULA KUMITE PERORANGAN -42 KG PUTRI
+1322;JUNIOR PUTRA FOURDINATA;BKCSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1323;M. Fikri naitul rahman rudi;BKCSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1324;Andi A Furqan triansyah. F;BKCSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1325;Adnan Heryanto;BlackPantherDojoSudiang;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1326;Muh. Nur Taufiqurahman;BlackPantherDojoSudiang;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1327;KHAIRIL FIKRI BAZILA;DojoInkaiBinaPrestasi;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1328;ICHLASUL AMAL SYAM;DojoSMPN40;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1329;MUHAMMAD FITRA ANATTA;GojukaiTakalar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1330;JUNAEDI RAHMAN;GojukaiTakalar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1331;MUHAMMAD PUTRA RAMADHAN A.;GojukaiTakalar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1332;RAFAAT;InkanasDojoPrestasi;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1333;ARAFA FARASKA;InkanasDojoPrestasi;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1334;MUH ALIF HASYAM;InkanasDojoPrestasi;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1335;ANDI PANGERAN ADHIKARA;InkanasGBHPParePare;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1336;MUHAMMAD ILMAN FAYYADH;InkanasGBHPParePare;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1337;Muhammad Afaf Muhysnur;InkanasSMAN6Makassar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1338;Muh. Asrhan Albaeta;InkanasSMAN6Makassar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1339;STEFANO JHOSUA;InkanasSMKMegaRezky;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1340;ZAFRAN AMIRUDDIN;InkanasSPNBatua;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1341;MUH. ASYRAF;InkanasSPNBatua;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1342;Fadhil Anugrah Yusila;PesantrenMadaniGowa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1343;Muh. Zarcy Alzamaskhary;PesantrenMadaniGowa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1344;Lingga Fairuz Sayyid;PesantrenMadaniGowa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1345;Muh. Faiz Khalish;PesantrenMadaniGowa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1346;Aflah Dzaki Syalwi;PesantrenMadaniGowa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1347;MUH. ADITYA;RantingBukitKhatulistiwa;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1348;Muh. Mahdi Al muntadzar;RantingHubdamXIVHSN;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1349;Muhammad Qois al fikri;RantingHubdamXIVHSN;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1350;michael valentino desta;RantingHubdamXIVHSN;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1351;muh rezky ramadhan;RantingHubdamXIVHSN;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1352;JOVI JOANATASYA KURNIAWAN;SDNKompleksIKIP1Sulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1353;EGARLO DEANDULAN;SDNKompleksIKIP1Sulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1354;AAN LESMANA NASRUN -47KG;ShindokaMadrasahArifah;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1355;NAUFAL FARID PRATAMA;TeamAlFida;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1356;MUH. ALFAJARIDZI DWITAMA PRAESKA;WadoSultan;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1357;ALENZT SEPTYAN TANGGO;WadoSultan;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1358;ADHIKA NARARYA DWI PUTRA;WadoSultan;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1359;ZAIDAN REZKI ARDHANA;GabdikaShitoRyuKabEnrekang;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1360;muh arfah;AskiSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1361;MUH ARVIN JUNED RAHMAN;InkadoPrestasiYonif725;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1362;MUHAMMAD RESTOE BOEMI;InkadoSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1363;MOURISSON MATASIK;InkadoSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1364;Gibran;InkadoSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1365;Muh Arkan Alfahrezy;InkadoSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1366;Andi Afandy Putra Anugrah;InkadoSulsel;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1367;Ammar Mukarram;BrimobPoldaSulbar;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1368;SATRIA FARRAS EFENDY;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1369;MUSLIMIN ISMAIL;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1370;ANDI AHMAD SYAIWAN;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1371;Rahmat naufal;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1372;airlangga arya p;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1373;Ibnu muazzam;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1374;Fachry arasy r;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1375;Andi muhyiddin;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1376;rizky fauzan ahsan;DojoBushidoLemkari;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1377;Aqil Putra Dianra;GojukaiYonkavMendagiri;;;;;;F28;PEMULA KUMITE PERORANGAN -47 KG PUTRA
+1378;St Nurul Andini;BKCSulsel;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1379;ANDI ALYA MUKHBITA AZIZI;BKCSulsel;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1380;NUR AZIZAH SAHFANI IRFAN;BKCSulsel;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1381;ATIKA APRILIANTI FAUZIH;BKCSulsel;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1382;Nayla Mutmainnah;InkanasInpresMinasaupa1;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1383;WIDI SYALOM MITA;InkanasSaaSDKatolikMamajang;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1384;ZULFA FALIHAH HUSNA AZZAHRA;InkanasSPNBatua;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1385;AISYAH SYAMSINAR;InkanasSPNBatua;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1386;Siti Fatimah Azzahra;PesantrenMadaniGowa;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1387;NURFAWZIYYAH RAMADANI JUNAID;SpentiskaTeam;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1388;Nathalia;TimElevenKickAcademy;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1389;ATHIRA KHAIRUNNISA IBRAHIM;WadoSultan;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1390;NURUL IZAH AZIZAH;WadoSultan;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1391;Nurannisa Rahim;InkadoSulsel;;;;;;F29;PEMULA KUMITE PERORANGAN -47 KG PUTRI
+1392;ARMY ANANG AL-ASHR;InkanasInpresMinasaupa1;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1393;ABIL ILHAM. S;KKIKabMaros;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1394;RAFAEL PUTRA ARDINAN PRATAMA;SDNKompleksIKIP1Sulsel;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1395;Muhammad Ishaq;InkadoSulsel;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1396;Safwan EL Ghifari Sahar;InkadoSulsel;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1397;DZAKY UBAIDILLAH;PorbikawaSulsel;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1398;NAKRAM ZAINUN MUTAQIM;DojoBushidoLemkari;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1399;FAEYZA ALIM;DojoBushidoLemkari;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1400;FAHRUR PRATAMA ARIFIN;DojoBushidoLemkari;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1401;Muh. kaisan k;DojoBushidoLemkari;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1402;Muh. rafiq yuanjita;DojoBushidoLemkari;;;;;;F30;PEMULA KUMITE PERORANGAN -52 KG PUTRA
+1403;ZULFA ATSHYLA KANZA;BKCSulsel;;;;;;F31;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+1404;AFIFAH SHABIRAH;InkanasSMKMegaRezky;;;;;;F31;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+1405;AFIFA NURUL DZAQIYAH;InkanasSPNBatua;;;;;;F31;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+1406;AZIZAH SAFITRI WIDYA HANDAYANI;RantingBukitKhatulistiwa;;;;;;F31;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+1407;RARA SUCI MAHARANI;RantingBukitKhatulistiwa;;;;;;F31;PEMULA KUMITE PERORANGAN -52 KG PUTRI
+1408;Muhammad Fiqhi;BKCSulsel;;;;;;F32;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+1409;Andika Reza Saputra;InkanasSMAN6Makassar;;;;;;F32;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+1410;NARARYA ANDIRA PRADITYA;ShokaidoRaider;;;;;;F32;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+1411;MUHAMMAD RAFA BULICQIS;WadoSultan;;;;;;F32;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+1412;MUHAMMAD NARARYA ZAVIER;WadoSultan;;;;;;F32;PEMULA KUMITE PERORANGAN -57 KG PUTRA
+1413;MICHAEL SULLE RADUESTAN;InkanasSPNBatua;;;;;;F33;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+1414;Muawiyah;InkadoSulsel;;;;;;F33;PEMULA KUMITE PERORANGAN -63 KG PUTRA
+1415;ANDI ALAMSYAH DANIAL;BKCSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1416;Abidzar Al Fatih Ramadhan;BKCSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1417;Gabriel Obet kabanga';BKCSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1418;Syahrul Kalam Muntadzar;BKCSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1419;Jimmy Valentino Mandagi K. Nikijuluw;BKCKodim1310BitungProvSulut;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1420;MALINO ABDILLAH;DojoInkaiBinaPrestasi;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1421;MUH. RADIT ALFIAN NUR;DojoInkaiPTIP;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1422;FIKRAN ARYANSA;GojukaiTakalar;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1423;IAN AIMANUN BUSTAM;InkaiKodim1408;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1424;ZULFAHMI RAHMAN;InkanasKIKXARF;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1425;NATHANAEL L. RICHIE;InkanasSaaSDKatolikMamajang;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1426;LIONEL DAVE F;InkanasSaaSDKatolikMamajang;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1427;Muhammad Aufar Bakri;InkanasSMAN6Makassar;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1428;MUHAMMAD IDIL TABRANSYAH ARKAB;InkanasSPNBatua;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1429;Muhammad Nabhan Randika Masdiono;KKISulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1430;ANDI ALTHAF RAMADHAN ARDI;LKCInkanasBulukumba;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1431;Ade indra Prasetya;PesantrenMadaniGowa;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1432;RM. RIDHO RAHMATULLAH;RantingBukitKhatulistiwa;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1433;M. MARWAN AR RAZAQ;RantingBukitKhatulistiwa;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1434;BILAL;RantingBukitKhatulistiwa;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1435;MUHAMMAD ATHAYA ZAKI;RantingBukitKhatulistiwa;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1436;ZAHRAN KHAFI JAMAL;TeamAlFida;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1437;FAUZAL MUBHARAK;GabdikaShitoRyuKabEnrekang;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1438;muhammad Fadil;AskiSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1439;muh. Triansyah;AskiSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1440;ahmad faris;AskiSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1441;Fenerabilis Berliano Mankota;GojukaiPuriTamanSari;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1442;Andi Aqib Aufah Khairan;InkadoSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1443;Muhammad Airlangga Radhitya;InkadoSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1444;MUH. RAFA AL AKHTAR;PorbikawaSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1445;Alexander Lionel.M.N Elwaren;WadokaiSulsel;;;;;;F34;PRA PEMULA KATA PERORANGAN PUTRA
+1446;Nurul Adhelia Putri;BKCSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1447;Najla Dina Faiqa;BKCSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1448;MUHAMMAD AZKIA ZIKRI;DojoInkaiBinaPrestasi;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1449;KINANI IRDINA IRAWAN;DojoInkaiBinaPrestasi;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1450;NUR ANNISA;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1451;NAILA QINAYA AZZAHRA SALAM;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1452;WA ODE SITI RAODAH LISAW;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1453;AFIRAH ALKHAIZRANAH;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1454;NUR ASYIFA KAHAR;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1455;SYIFA SABRINA;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1456;WA ODE NURUL HUSNA LISAW;GojukaiTakalar;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1457;IFTITAH RATU ISKAL;InkaiKodim1408;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1458;KHANZA SHAQUILLA AZZAHRA;InkaiKodim1408;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1459;Sitti Aqiilah Qaisarah Sultan;KKISulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1460;A. Firni Aprilia Azzahra. AS;KKISulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1461;Hannah Nailatul Izzah;KKISulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1462;Nur Atifa Zahira Taufik;KKISulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1463;Mirza Aqila rifan;PesantrenMadaniGowa;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1464;Adhelya Suci Maharani;PesantrenMadaniGowa;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1465;FAUSTINA SURYANI;ShokaidoRaider;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1466;ANDI ZAHRA PUTRI;ShokaidoRaider;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1467;NURALISHA NAYYARA;TeamAlFida;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1468;ATIKA ZAHRA F;WadoSultan;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1469;SAFA MARWAH;WadoSultan;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1470;zaskia Anayah Putri;AskiSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1471;akifah;AskiSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1472;khansa;AskiSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1473;Dzevara Putri Nasaru;InkadoSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1474;AUDREY KINAYA PATINGGI;InkadoSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1475;Neysa Putri Yusransyah;InkadoSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1476;Arisna Diputri;InkadoSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1477;Nazeefah;InkadoSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1478;ALMYRA GHASSANI;PorbikawaSulsel;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1479;CHALIFA CHAIRUNNISA;ShokaidoArhanud;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1480;Q-NAYRA AY JZIAH ZM;ShokaidoArhanud;;;;;;F35;PRA PEMULA KATA PERORANGAN PUTRI
+1481;PADMANAYA KAYLA JENAR;BKCSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1482;HASMITA RAMDHANI;BKCSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1483;Ghina Raudhatul Jannah;BKCSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1484;Nur Rezki Aprilia. S.;BKCSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1485;DZAKIRA TALITA ZAHRA;DojoInkaiBinaPrestasi;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1486;SITI ALMIRA PUTRI;DojoInkaiBinaPrestasi;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1487;PUTRI;InkanasDojoPrestasi;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1488;KHAIRA AQILA KHUZAYAMAH IMRAN;InkanasDojoPrestasi;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1489;NAURA NADHIFA ASDAR;InkanasDojoPrestasi;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1490;SHYIFA AULIA;InkanasInpresMinasaupa1;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1491;NAHDA AQIILAH JUMATANG;InkanasKIKXARF;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1492;SYAURA FATINAH KASRA;InkanasPolresLuwu;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1493;RAHMA NASIR;InkanasPolresLuwu;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1494;NURFAENI;InkanasPolresLuwu;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1495;CHIRSTINA DESRYANA;InkanasSaaSDKatolikMamajang;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1496;GRACIELA MARIENA;InkanasSaaSDKatolikMamajang;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1497;ANDIVA DUANA RATU;InkanasSaaSDKatolikMamajang;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1498;IDA AYU QUINAYA;InkanasSaaSDKatolikMamajang;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1499;AQILAAH NURJAHRA DAIM;InkanasSMKMegaRezky;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1500;Meysha Aisyah Sasmita;KKISulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1501;NUR NAFIAH;RantingBukitKhatulistiwa;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1502;NUR MAJIDAH MALIK;RantingBukitKhatulistiwa;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1503;KIRANA PUTRI HERITHA;SDInpresKaruwisi2;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1504;AQILLA SAVANIA KURNIAWAN;SDNKompleksIKIP1Sulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1505;AQIFAH ZHAURA ASYHA SALEH;SDNKompleksIKIP1Sulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1506;ALSIFA NAILA SALVAHRY;SDNKompleksIKIP1Sulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1507;NURFHADILLAH AMALIA;ShokaidoRaider;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1508;NAJWA NABILA SAAD;ShokaidoRaider;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1509;A. Balqis Assyfa Rahmat;TimElevenKickAcademy;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1510;Siti Rabiyatul Adawiyah;TimElevenKickAcademy;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1511;Elveenia Excelcis Catelyne;TimElevenKickAcademy;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1512;A.Indira Kasih;TimElevenKickAcademy;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1513;khansa;AskiSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1514;AULIA IRDINA ZHAFIRA;InkadoSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1515;Naya;InkadoSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1516;NUR ELSA NABILA;PorbikawaSulsel;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1517;EKKLESIA DAMA;ShokaidoArhanud;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1518;INAYAH KHAIRUNNISA PK;BrimobPoldaSulbar;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1519;ESSENZA ZAHIRAH ARYA;BrightStarGojukaiKarate;;;;;;F36;PRA PEMULA KUMITE PERORANGAN +30 KG PUTRI
+1520;Jimmy Valentino Mandagi K. Nikijuluw;BKCKodim1310BitungProvSulut;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1521;RAFIQ;InkanasDojoPrestasi;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1522;HANIF;InkanasDojoPrestasi;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1523;LUKMAN HAKIM RUMODAR;InkanasKIKXARF;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1524;Abrahan Hasan Basri;InkanasSMAN6Makassar;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1525;ANDI ALFARIZ MIRZA FADIL;InkanasSPNBatua;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1526;SAFWAN BILAL AL MAHDY;InkanasSPNBatua;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1527;MUH. ALIF ICUK SUGIARTO R.;SDInpresKaruwisi2;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1528;FAEYZA ALTAF QOYYUM;TeamAlFida;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1529;MUHAMMAD AL FAQIH;TeamAlFida;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1530;Muhammad Athaallah Cartenz Haris;TimElevenKickAcademy;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1531;MUHAMMAD ALVIN RADITYA;WadoSultan;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1532;FAUZAL MUBHARAK;GabdikaShitoRyuKabEnrekang;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1533;Resky;AskiSulsel;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1534;muh riansyah;AskiSulsel;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1535;MUH RAYYAN SYAHPUTRA BUNTORO;InkadoSulsel;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1536;Azzam Sahur;InkadoSulsel;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1537;MUH RAFA AL AKHTAR;PorbikawaSulsel;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1538;ALVARO GAVRIEL MANDIA;ShokaidoArhanud;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1539;SMART GALA TANGDIALLA;BrightStarGojukaiKarate;;;;;;F37;PRA PEMULA KUMITE PERORANGAN +35 KG PUTRA
+1540;NUR ATIKA NAUFA;BKCSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1541;Andi Fadyaa Murniati. F;BKCSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1542;Az-Zahra Ainun Maulidyah;InkanasInpresMinasaupa1;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1543;SYIFA AZZAHRA;InkanasKIKXARF;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1544;Adiba Sakinah;InkanasKIKXARF;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1545;FADIAH FATANIAH;InkanasPolresLuwu;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1546;MASAYU AJENG ANINDHTA SURONO;InkanasSPNBatua;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1547;ADZRA KAYONA MUTMAINAH;InkanasSPNBatua;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1548;Syahira Mutiara Rosyadi;KKISulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1549;DAEYIN INDAH MARIA;RantingBukitKhatulistiwa;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1550;Nur Afifa;TimElevenKickAcademy;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1551;PUTERI AMELIA REZKI;WadoSultan;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1552;Akifah;AskiSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1553;Zefanya Rana Rasyid;InkadoSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1554;Tika;InkadoSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1555;ALMYRA GHASSANI;PorbikawaSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1556;NUR ZAHRA;PorbikawaSulsel;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1557;MARIA STEFANIA GENGU;ShokaidoArhanud;;;;;;F38;PRA PEMULA KUMITE PERORANGAN -30 KG PUTRI
+1558;Abid Syam Pra Naja;AkaKarate;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1559;Muh,yusril mudzakkir;BKCSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1560;MUHAMMAD Arkana. Faith Atallah;BKCSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1561;MUH.MIFTAHUL KHAIR;BKCSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1562;ACHSANUL REZKI SYAM;DojoSMPN40;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1563;AFDHIL MAPPATOBA RANGGONG;DojoSMPN40;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1564;FIKRAN ARYANSA;GojukaiTakalar;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1565;JIYAD ASSAJID;GojukaiTakalar;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1566;RIFKI;InkanasDojoPrestasi;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1567;FAUZAN;InkanasDojoPrestasi;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1568;MUHAMMAD GHIFARI;InkanasDojoPrestasi;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1569;MUH FAREES IBAAD;InkanasDojoPrestasi;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1570;AHMAD NASYIHIN;InkanasDojoPrestasi;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1571;MUHAMMAD RAFLI BIMA SAKTI;InkanasKIKXARF;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1572;MUH. KHADAFFA ADHIM;InkanasKIKXARF;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1573;Muh.Arfian Hibatullah;InkanasKIKXARF;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1574;RAYNARD LOUIS;InkanasSaaSDKatolikMamajang;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1575;YEHUDA IMANUEL;InkanasSaaSDKatolikMamajang;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1576;PRINCELLO NOVEN;InkanasSaaSDKatolikMamajang;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1577;Dahbit Khadafi;InkanasSMAN6Makassar;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1578;Nuralamsyah;InkanasSMAN6Makassar;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1579;YUDHA ADHITYA BHAYANGKARA;InkanasSPNBatua;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1580;Ksatria Ali Husain;KKISulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1581;Kevin cristian arifin putra indra;KKISulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1582;muh.sultan alfatih hidayat;KodamHSN;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1583;MUH. RIZKY JIN YE;RantingBukitKhatulistiwa;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1584;MUH. FAEYZA R. JANUAR;SDNKompleksIKIP1Sulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1585;MUHAMMAD RAFIE ALTAMIS;SDNKompleksIKIP1Sulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1586;MUH FAJAR ASWAN -35KG;ShindokaMadrasahArifah;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1587;RIFQI ARDHANI RISMAN -35KG;ShindokaMadrasahArifah;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1588;MUH AKMAL AHSAN -35KG;ShindokaMadrasahArifah;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1589;ZAHRAN KHAFI JAMAL;TeamAlFida;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1590;SAYYED MUH. RAYHAN ASFAR;TeamAlFida;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1591;Farras Al Faiq Faturrachman;TimElevenKickAcademy;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1592;Muhammad Yusran Aditiar;TimElevenKickAcademy;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1593;M. AFIQ PRATAMA THAQDIM;GabdikaShitoRyuKabEnrekang;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1594;Khalfani Albyaksa;GojukaiPuriTamanSari;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1595;Frodine Hubert Marfel Pasendeng;GojukaiPuriTamanSari;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1596;Fenerabilis Berliano Mankota;GojukaiPuriTamanSari;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1597;Fauzan Kamil R;InkadoSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1598;Akrofatul Mukminin;InkadoSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1599;MUH WAHYU;PorbikawaSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1600;AHMAD ALWANSYAH;PorbikawaSulsel;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1601;TRISTAN LEATEMIA;BrimobPoldaSulbar;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1602;MARCELLO SEAN CONSUELLO;BrightStarGojukaiKarate;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1603;Naufal Ghiyats Kasrian;GojukaiYonkavMendagiri;;;;;;F39;PRA PEMULA KUMITE PERORANGAN -35 KG PUTRA
+1604;HISYAM AL KAUTSAR;BKCSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1605;En farraz athariz nazar;BKCSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1606;Muhamaad Al Farabi Khaerul;BKCSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1607;MUHAMMAD AL ISRAQ;GojukaiTakalar;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1608;ABIDZAR ZAFRAN ILHAM;InkanasDojoPrestasi;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1609;ANDI MUH. RIFFAT ARIF AMIN;InkanasKIKXARF;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1610;ACHMAD FACHRIL ALBY DZIKRI;InkanasKIKXARF;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1611;MUHAMMAD SAKTI ABQORI;LKCInkanasBulukumba;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1612;Muhammad Afqahul Ilmi;PesantrenMadaniGowa;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1613;MUHAMMAD DAFANDRA PANRITA;WadoSultan;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1614;MUH. ARKA RAFASYAH WIRAWAN;WadoSultan;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1615;Muh Paradipta;InkadoSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1616;Ahmad Afa Athailla;InkadoSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1617;HAFIDZ;PorbikawaSulsel;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1618;AXELLE GIBRALTAR K.C.;ShokaidoArhanud;;;;;;F40;PRA USIA DINI KATA PERORANGAN PUTRA
+1619;NASYWA QIRANI;DojoInkaiPTIP;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1620;NAJWA RAMADHANA AFRIJAL;GojukaiTakalar;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1621;Almahyra Arsyla Hidayat;PesantrenMadaniGowa;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1622;MUHAMMAD DIRGHAM ASHADI;WadoSultan;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1623;NURUL HUDA AZ ZAHRA;WadoSultan;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1624;Aira shafwatunnisa hasran;AskiSulsel;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1625;chirstine olivia;AskiSulsel;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1626;andi nur humaira;AskiSulsel;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1627;Zafirah Afizah Syarif;GojukaiPuriTamanSari;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1628;Nadya Fatimah A;InkadoSulsel;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1629;Sofia Sitti Alesha;InkadoSulsel;;;;;;F41;PRA USIA DINI KATA PERORANGAN PUTRI
+1630;Zafirah Afizah Syarif;GojukaiPuriTamanSari;;;;;;F42;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+1631;QEERAN ANDINY ZALVA;InkadoSulsel;;;;;;F42;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+1632;KAYLA ALMIRA MARITZAH;InkadoSulsel;;;;;;F42;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+1633;Ilfa Aqila Fikhriyyah Sanir;InkadoSulsel;;;;;;F42;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+1634;ST. AULIA IZZA TUNNISA SUWARDI;ShokaidoArhanud;;;;;;F42;PRA USIA DINI KUMITE PERORANGAN +20 KG PUTRI
+1635;ARKAN KHALIFA GUNAWAN;DojoSMPN40;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1636;Muhammad Farul Rozi;InkanasInpresMinasaupa1;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1637;RAFA QAID ARKANA;GabdikaShitoRyuKabEnrekang;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1638;NAUFAL DZUL HANAN;GabdikaShitoRyuKabEnrekang;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1639;Agam;InkadoSulsel;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1640;JERICHO KENAN RUPANG;BrightStarGojukaiKarate;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1641;ALTAIR MUSTAFA ARYA;BrightStarGojukaiKarate;;;;;;F43;PRA USIA DINI KUMITE PERORANGAN +25 KG PUTRA
+1642;SITI KHADIJAH AMRAN;KKIKabMaros;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1643;Aqifah Farzana Ayunindy;KKISulsel;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1644;Alika Zahra Ratifa;KKISulsel;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1645;INAS GHALIYAH HASFAR -20KG;ShindokaMadrasahArifah;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1646;Queen Malika Syaban;TimElevenKickAcademy;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1647;AISYAH INARA ARDI;InkadoSulsel;;;;;;F44;PRA USIA DINI KUMITE PERORANGAN -20 KG PUTRI
+1648;AKRAM AZ ZHAFRAN;AkaKarate;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1649;YERAN UBAID;BKCSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1650;ZAMIL SAIDAN KHALID;DojoInkaiBinaPrestasi;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1651;FIERZA AL FARIZI MAHABATAN;DojoInkaiBinaPrestasi;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1652;SULTAN ABRISAM HARYONO;GojukaiTakalar;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1653;SAYYID VIRENDRA ABD RAHMAN ASSAQQAF;InkanasDojoPrestasi;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1654;ABIDZAR ZAFRAN ILHAM;InkanasDojoPrestasi;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1655;MUHAMMAD DZAKA DZUHRAN;InkanasGBHPParePare;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1656;Muh. Asraf Ghani;InkanasInpresMinasaupa1;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1657;Abidzar;InkanasInpresMinasaupa1;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1658;MUHAMMAD LUTHFI ADZAKI;InkanasKIKXARF;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1659;ZEIN ALGHAZALI ARRAJAB;InkanasSMKMegaRezky;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1660;ABID AQILA ZAIN;InkanasSPNBatua;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1661;RIFQI ARFANDI SYAM;KKIKabMaros;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1662;Muhammad Arfan Raffasyah Aljabal;KKISulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1663;MUHAMMAD SAKTI ABQORI;LKCInkanasBulukumba;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1664;MUHAMMAD DZAKY;RantingBukitKhatulistiwa;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1665;ABDULLAH FAHMI HARMIN -25KG;ShindokaMadrasahArifah;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1666;AZZAM SHADIQ -25KG;ShindokaMadrasahArifah;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1667;Aidan Syahmi Asman;TimElevenKickAcademy;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1668;Ken J. B Pasapangan;TimElevenKickAcademy;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1669;Muh.Hafiz Saenal;TimElevenKickAcademy;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1670;MUHAMMAD DAFANDRA PANRITA;WadoSultan;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1671;Nandra Rizko Cahyono;GojukaiPuriTamanSari;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1672;Albi Farzan A;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1673;Muh. Pateddungi A;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1674;MUH. RAFASYA BUNTORO;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1675;MIKHA PALIMBUNGA;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1676;Fattan;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1677;Noval;InkadoSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1678;MUH. RIYADH YAQHDAN;PorbikawaSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1679;MUH. AZZAM ALIKAL MULKI;PorbikawaSulsel;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1680;MUH. ALIF AFHAM HAMZAH;ShokaidoArhanud;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1681;MUH. ARRUMY AL GAZALI;BrimobPoldaSulbar;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1682;MUH.GALIH PAMUNGKAS.PK;BrimobPoldaSulbar;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1683;Abyan Musayyib;BrimobPoldaSulbar;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1684;JEKI ADRIEL LOLOBUA;BrightStarGojukaiKarate;;;;;;F45;PRA USIA DINI KUMITE PERORANGAN -25 KG PUTRA
+1685;MUHAMMAD ZIDAN;BKCSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1686;HAZWAN WIRA MARZUKI;BKCSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1687;MUH KHATIR MA'ARIF;BKCSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1688;Ahmad Zaidan Musaid;BKCSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1689;Muh Ghayyas Ma'rif;BKCSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1690;MUHAMMAD RIZKY IRAWAN;DojoInkaiBinaPrestasi;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1691;MUHAMMAD ERLANGGA PRASETYA SALAM;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1692;MUHAMMAD DANEESH PRASAJA;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1693;JALAL NUR;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1694;MUH GHIFARI AL WAHID;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1695;DAFFA AL HAFIDZ AMAR;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1696;AKBAR MAULANA SAFRI;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1697;AIMAR SYATHIR ABQARY;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1698;LA ODE RAFIF RAMADHAN LISAW;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1699;MUHAMMAD FATHAN;GojukaiTakalar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1700;MUH. ISHAK RUSDI;InkaiKodim1408;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1701;AWAL FEBRIANSYAH;InkaiKodim1408;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1702;MUH. ARYAM;InkanasKIKXARF;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1703;Fauzan Izzul Islam;InkanasSMAN6Makassar;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1704;MUH. ADSHAN FAHMI;InkanasSPNBatua;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1705;Muh. Adnan Sahabuddin;KKISulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1706;Muh. Fauzan Adi Putra;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1707;Ahmad Nabhan Al Fatih;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1708;Muhammad Agiel Pratama;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1709;Alsyzani Alfarezqi Hidayat;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1710;Alkahfi Zaidan Zulkarnain;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1711;Muhammad Aditya el Romansyah;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1712;Arsakha Virendra;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1713;Faruq Al Mubarak;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1714;Darmawan Setiadi;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1715;Muhammad Dzaky al Fath;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1716;Muhammad Haidar Almairy Tsaqib;PesantrenMadaniGowa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1717;AHMAD YUSAR ZAIDAN;RantingBukitKhatulistiwa;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1718;AHMAD DZAKIR AL KHAFADI;TeamAlFida;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1719;MUH. FIQRI FIRMAN;WadoSultan;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1720;ABDUL HADI AL FATIH;WadoSultan;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1721;abdul kahhar;AskiSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1722;Zulfadly Fayyad;InkadoSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1723;ALFATH RIFAT RUSTAM;PorbikawaSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1724;Achmad Aqeel Mufti;WadokaiSulsel;;;;;;F46;USIA DINI KATA PERORANGAN PUTRA
+1725;Adelia Keisha Pra Naja;AkaKarate;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1726;AISYAH REFANIA;BKCSulsel;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1727;Siti Zhafira. s.;BKCSulsel;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1728;Siti Aisyah ariqahï¿½haryono;GojukaiTakalar;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1729;ANDI AINUN MAHYA TRI KHUMAIRA;GojukaiTakalar;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1730;SITI RAIHANA YASIRA ASDAR;GojukaiTakalar;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1731;NURUL QALBY;InkaiKodim1408;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1732;AISYAH DWI ADELIA;InkanasKIKXARF;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1733;Aira Khairani Adelia Setiawan;PesantrenMadaniGowa;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1734;Mifta Afiah Rifhan;PesantrenMadaniGowa;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1735;PUTRI KARTINI KHAIRUNNISA SUJARWADI;RantingBukitKhatulistiwa;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1736;Meirastia paskalia samar;RantingHubdamXIVHSN;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1737;AINUN SAPUTRI AZIS;TeamAlFida;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1738;FAIZA SALSABILA NURUL IZZAH;WadoSultan;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1739;LATIFAH JIHAN FIRDAUS;WadoSultan;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1740;Naila Andini;InkadoSulsel;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1741;Naura Latisha Sahar;InkadoSulsel;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1742;Syakinah Nur Aisyah Patra;InkadoSulsel;;;;;;F47;USIA DINI KATA PERORANGAN PUTRI
+1743;UMMU SYAFIQAH IBRAHIM;BKCSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1744;FIDELIA E. CALLYSTA;InkanasGBHPParePare;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1745;Dzakira Khairah Ummah;InkanasInpresMinasaupa1;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1746;Kayla Imaniar Daeng puji;InkanasKIKXARF;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1747;GABRIEL MARIA;InkanasSaaSDKatolikMamajang;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1748;SEVINA PRINCESS LIAUW;InkanasSMKMegaRezky;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1749;Raidah Sabrina Anwar;KKISulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1750;Felicia Aqila Lizzy Tuwo;KKISulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1751;ANDI KHIANDRA RAMADHANI ARDI;LKCInkanasBulukumba;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1752;NUR SYADINAH SAFRI;SDInpresKaruwisi2;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1753;INDI RAHAYU FEBRIANI;SDNKompleksIKIP1Sulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1754;EARLYTA DZAKIYAH MELIANA +25KG;ShindokaMadrasahArifah;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1755;HAFIZA KHAIRA ILYAS;ShokaidoRaider;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1756;NUR KEISHA WULANDARI SUPERMAN;ShokaidoRaider;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1757;GISEL MELORA QUIN LAGONDA;ShokaidoRaider;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1758;Azzahra Ramadhani;TimElevenKickAcademy;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1759;Rizka Dwiyanti.N;TimElevenKickAcademy;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1760;HUSNAINA WIRABUANA;WadoSultan;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1761;Rasya nur rafifah;AskiSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1762;Aninditha raisa putri;AskiSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1763;Tyara Azzahra;GojukaiPuriTamanSari;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1764;Sakila Lestari Yusuf;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1765;Aliyah Insyirah D;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1766;SITI NUR JANNAH;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1767;Naila Andini;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1768;Fairly Alesya;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1769;Syafira Fatihah Insyirah;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1770;Bellavania Cleo Kombong;InkadoSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1771;ANHA SHANHIA;PorbikawaSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1772;HALWA;PorbikawaSulsel;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1773;AQILA AZZAHRA;ShokaidoArhanud;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1774;OLIVIA TESALONICA MANGONDAN;ShokaidoArhanud;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1775;HAFIZA KOYSILA;ShokaidoArhanud;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1776;ADELIA NURFADILLAH HAMZAH;ShokaidoArhanud;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1777;SYAKILA QURRATUL AIN;ShokaidoArhanud;;;;;;F48;USIA DINI KUMITE PERORANGAN +25 KG PUTRI
+1778;DAFFIN DELANO;BKCSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1779;GILBERD ALVARO;BKCSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1780;AIMAR SYATHIR ABQARY;GojukaiTakalar;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1781;IKHSAN;InkanasDojoPrestasi;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1782;FAIREL;InkanasDojoPrestasi;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1783;KEVIN THEO ALVARO;InkanasDojoPrestasi;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1784;SWEET JETHRO;InkanasSaaSDKatolikMamajang;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1785;ARON FIO OKTAFIANUS;InkanasSaaSDKatolikMamajang;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1786;M. FAIZ REZKY HABIBIE;InkanasSMKMegaRezky;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1787;MUHAMMAD NEVAN AHZA PRAWIRA;InkanasSPNBatua;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1788;Abdul Ghani Sakhi Assyawali Sultan;KKISulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1789;Muh. Alvin Alfajrin J;KKISulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1790;MUHAMMAD AZKHA ABDILLAH. S;RantingBukitKhatulistiwa;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1791;AFNAN RESKILA SEPTIANOS;RantingBukitKhatulistiwa;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1792;MUH ALIF PRATAMA -30KG;ShindokaMadrasahArifah;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1793;Akbar Habibie Putra Hamzah;TimElevenKickAcademy;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1794;Muh. Zhafran El Khairi;TimElevenKickAcademy;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1795;M. Ragil Hidayat;TimElevenKickAcademy;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1796;Syahril Ramdhan;TimElevenKickAcademy;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1797;Nur Arkana Maulana;GojukaiPuriTamanSari;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1798;Muh Al Ayyubi;InkadoSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1799;MUH. AQEELA TSANY;InkadoSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1800;Muh Faqi Reski;InkadoSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1801;Andi Muh Faqie Ramadhan;InkadoSulsel;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1802;GAVIN DARRIEL MANDIA;ShokaidoArhanud;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1803;ANDI MUH. IRWAN SYAH;BrimobPoldaSulbar;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1804;ADELIO FELICIO RANDHA;BrightStarGojukaiKarate;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1805;Alifiandra Athaya Pratama;GojukaiYonkavMendagiri;;;;;;F49;USIA DINI KUMITE PERORANGAN +30 KG PUTRA
+1806;NUR HILYATUL AULIYAH;InkanasDojoPrestasi;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1807;NUR KHALIFAH MARSAID;InkanasGBHPParePare;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1808;XHEILA KURNIANTO;InkanasSaaSDKatolikMamajang;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1809;ANGELA LOVELY;InkanasSaaSDKatolikMamajang;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1810;ADEEVA SHAKILA;InkanasSaaSDKatolikMamajang;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1811;Aisya Asyifa Arsyad;KKISulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1812;Ranindita Zhafratunniswa;KKISulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1813;Naurah Alfatunnisa;KKISulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1814;Refah Aurelia Princes Purwono;PesantrenMadaniGowa;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1815;ANNIRA FADIYA ULYA;RantingBukitKhatulistiwa;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1816;WAODE NUR AUFA NAFISAH -25KG;ShindokaMadrasahArifah;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1817;NURATIQAH NAHDA UFAIRAH;TeamAlFida;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1818;Myesha Athillaah Callysta;TimElevenKickAcademy;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1819;Nurhayati Syam;TimElevenKickAcademy;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1820;SHILFYYAH RAMADHANI;GabdikaShitoRyuKabEnrekang;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1821;Syakila;GojukaiPuriTamanSari;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1822;Tengku Syahra;InkadoSulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1823;Levina Azizah Wattimena;InkadoSulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1824;ADZKIA;PorbikawaSulsel;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1825;ALIKA ALFIAN PUTRI;ShokaidoArhanud;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1826;JOVITA DAMA;ShokaidoArhanud;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1827;Aisyah Altafunnisa;BrimobPoldaSulbar;;;;;;F50;USIA DINI KUMITE PERORANGAN -25 KG PUTRI
+1828;MUHAMMAD ADE FITRAH;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1829;MUH KHATIR MA'ARIF;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1830;MUH. TEGUH IBNU SOLEH;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1831;Muh Ghayyas Ma'rif;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1832;ADRIAN RADITYA RINRA;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1833;Najwan;BKCSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1834;AXEL AL MUSAWA;DojoInkaiBinaPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1835;MUH. ANNAFI;DojoInkaiPTIP;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1836;JALAL NUR;GojukaiTakalar;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1837;DAFFA AL HAFIDZ AMAR;GojukaiTakalar;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1838;MUHAMMAD FATHAN;GojukaiTakalar;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1839;MUH RAFKA;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1840;FAREL PRATAMA HATTA;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1841;ABDUL HALIM. S;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1842;MUH ABID ARRAFIF;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1843;MUH RIZQI HIDAYAT;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1844;MUH ADZKA RAHMAN;InkanasDojoPrestasi;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1845;Muhammad Awal Syahputra Asyrul;InkanasInpresMinasaupa1;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1846;Baso Wahyu Alamzah;InkanasInpresMinasaupa1;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1847;MAHER ALFATIH;InkanasKIKXARF;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1848;MUH. KHADAFFI ADHIM;InkanasKIKXARF;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1849;Dhafa Adhimas Nuriawan;InkanasKIKXARF;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1850;Muhammad Aushaf Muhysnur;InkanasSMAN6Makassar;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1851;Dzikra Alfayyad;InkanasSMAN6Makassar;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1852;RAIHAN FAUZI;InkanasSPNBatua;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1853;MUHAMMAD YUDHA SABHARA;InkanasSPNBatua;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1854;BUMI RAFIL ISLAM;KKIKabMaros;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1855;RAZIQ ATAYA HERMAWAN;KKIKabMaros;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1856;Muh. Azka Alfarizi;KKISulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1857;Muhammad Alif Alfarizi;KKISulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1858;Muhammad Keyzan Syarif;KKISulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1859;Muh. Akbar Ubaidillah;KKISulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1860;Kiano Gavriel Putri Inkiriwang;KKISulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1861;Alifiandra Bilal Aditya;KodamHSN;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1862;A. AHMAD IKHSAN MUSTAHAR;RantingBukitKhatulistiwa;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1863;MUH. RAFIF JIN YANG;RantingBukitKhatulistiwa;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1864;DAFFA PRATAMA ACHMAD;RantingBukitKhatulistiwa;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1865;AZKA ARRAFIF;RantingBukitKhatulistiwa;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1866;NARENDRA ELFATH;SDInpresKaruwisi2;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1867;MUHAMMAD SYAHRUL SAFAR;SDInpresKaruwisi2;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1868;WILDAN ABULKHAIR -30KG;ShindokaMadrasahArifah;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1869;DHANU RENDRA ABRISAM PRAWIRA;ShokaidoRaider;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1870;MUH ARIFIN;TeamAlFida;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1871;ARDIANSYAH FEBRIANTO DWI SYAPUTRA;TeamAlFida;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1872;Arkan Rasya Ramadhan;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1873;Nur Al Ghazali;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1874;Muh.Arsal Hakam;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1875;Ahmad Arjuna Syafiq;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1876;Muhammad Syahran Aditiar;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1877;Muh. Al Qadri;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1878;Muh. Aqhil Algivari;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1879;Muh. Karim Fatir Hartoni;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1880;Muh.Riski Rialdi;TimElevenKickAcademy;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1881;MUH. FIQRI FIRMAN;WadoSultan;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1882;AHMAD DZAKY F;WadoSultan;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1883;YAHYA AUDRY CRISTIAN LAJU;WadoSultan;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1884;BRAHMANA SAPUTRA PRATAMA;WadoSultan;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1885;M. ALKHALIF HAFIDZZIKRI AL IMRAN;WadoSultan;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1886;MUH. HENRA RAFIEANRA;GabdikaShitoRyuKabEnrekang;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1887;MUH. FAHRI MAKKASAU;GabdikaShitoRyuKabEnrekang;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1888;JIBRAN AL FATAHRIZQI;GabdikaShitoRyuKabEnrekang;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1889;MUH. ALTAF ASRUL;GabdikaShitoRyuKabEnrekang;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1890;ALIANDO PUTRA IRWANTO;GabdikaShitoRyuKabEnrekang;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1891;Andi muh afiq;AskiSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1892;Muh. Aufa Rasyad Al Harits Jarwadi;GojukaiPuriTamanSari;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1893;Althaf Nadeva Naim;GojukaiPuriTamanSari;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1894;Abel Jhoufan Palada;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1895;Muh Rumi Mappadeceng;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1896;Ahmad Azzam Antares;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1897;Albar;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1898;Muhammad Dhul Jalal;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1899;Afnan;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1900;Daffa;InkadoSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1901;ALFATH RIFAT RUSTAM;PorbikawaSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1902;DWI PUTRA PRADITYA;PorbikawaSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1903;FAJAR ANDIKA PRATAMA;PorbikawaSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1904;MUH BILAAL HIDAYAH;PorbikawaSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1905;WARDIANSYAH AMIR;PorbikawaSulsel;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1906;GODWIN KENNETH JR;BrightStarGojukaiKarate;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1907;M. KHAIRUNNAJAH GADING;BrightStarGojukaiKarate;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1908;MARCELLO GALATANG DIALLA;BrightStarGojukaiKarate;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
+1909;RILAU PATRIATAMA;BrightStarGojukaiKarate;;;;;;F51;USIA DINI KUMITE PERORANGAN -30 KG PUTRA
