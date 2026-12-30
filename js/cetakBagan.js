@@ -30,9 +30,10 @@ export function buildExportSheetHtml({
   clubMap,
   poolLabel = "",
   totalPools = 1,
-  poolIndex = 1
+  poolIndex = 1,
+  seed = 0
 }) {
-  const bracket = generateOpenBracket(entries, tournament);
+  const bracket = generateOpenBracket(entries, tournament, seed);
   const treeHtml = renderOpenBracketHtml(bracket, clubMap, { compact: true });
   const subLabel = totalPools > 1 ? ` • ${poolLabel} (${poolIndex}/${totalPools})` : "";
 

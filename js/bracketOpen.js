@@ -12,12 +12,30 @@ function escapeHtml(str = "") {
     .replaceAll('"', "&quot;");
 }
 
+function createRng(seed) {
+  let s = Number(seed) >>> 0;
+  return () => {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    return s / 4294967296;
+  };
+}
+
+function shuffleWithSeed(items, seed) {
+  const arr = [...items];
+  if (!seed) return arr;
+  const rng = createRng(seed);
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 /**
  * Bagi peserta ke pool kelipatan 8 yang diseimbangkan.
  * Contoh: 10 -> [5, 5], 17 -> [6, 6, 5], <= 8 -> [N].
- * Distribusi round-robin per kontingen untuk mengurangi bentrok awal.
  */
-export function splitIntoBalancedPools(entries, maxPerPool = 8) {
+export function splitIntoBalancedPools(entries, maxPerPool = 8, seed = 0) {
   if (!entries.length) return [];
   const poolCount = Math.max(1, Math.ceil(entries.length / maxPerPool));
   const pools = Array.from({ length: poolCount }, (_, idx) => ({
@@ -33,10 +51,11 @@ export function splitIntoBalancedPools(entries, maxPerPool = 8) {
     byClub.get(key).push(e);
   });
 
-  const sortedGroups = [...byClub.values()].sort((a, b) => b.length - a.length);
-  const flat = sortedGroups.flat();
+  const sortedGroups = [...byClub.values()]
+    .map((g) => shuffleWithSeed(g, seed))
+    .sort((a, b) => b.length - a.length);
 
-  // Sebar merata mengikuti urutan kapasitas seimbang
+  const flat = sortedGroups.flat();
   flat.forEach((entry, i) => {
     pools[i % poolCount].entries.push(entry);
   });
@@ -45,16 +64,41 @@ export function splitIntoBalancedPools(entries, maxPerPool = 8) {
 }
 
 /**
- * Prioritas pisah half (upper half vs lower half) agar atlet satu kontingen
- * baru berpotensi bertemu di Final.
+ * Urutkan atlet di dalam satu half dengan interleaving antar-kontingen
+ * agar atlet dari kontingen yang sama tidak saling bertetangga di Babak 1.
  */
-function placeWithHalfSeparation(entries, size) {
+function interleaveByClub(list) {
+  const byClub = new Map();
+  list.forEach((e) => {
+    const key = e.clubId || `solo-${e.athleteId}`;
+    if (!byClub.has(key)) byClub.set(key, []);
+    byClub.get(key).push(e);
+  });
+
+  const buckets = [...byClub.values()].sort((a, b) => b.length - a.length);
+  const result = [];
+  let added = true;
+
+  while (added) {
+    added = false;
+    for (const bucket of buckets) {
+      if (bucket.length > 0) {
+        result.push(bucket.shift());
+        added = true;
+      }
+    }
+  }
+  return result;
+}
+
+/**
+ * Prioritas pisah half (upper half vs lower half) + BYE standar (tanpa super seeding).
+ */
+function placeWithHalfSeparation(entries, size, seed = 0) {
   const slots = Array(size).fill(null);
   const byeCount = Math.max(0, size - entries.length);
-
-  // Urutan slot BYE standar (tanpa super seeding):
-  // bawah lower half, atas upper half, atas lower half, bawah upper half, dst.
   const half = size / 2;
+
   const byeOrder = [];
   let lo = size - 1;
   let hi = 0;
@@ -85,7 +129,7 @@ function placeWithHalfSeparation(entries, size) {
     else lowerOpen.push(i);
   }
 
-  // Kelompokkan per kontingen, taruh selang-seling upper vs lower
+  // Kelompokkan per kontingen dan distribusikan seimbang ke upper vs lower half
   const byClub = new Map();
   entries.forEach((e) => {
     const key = e.clubId || `solo-${e.athleteId}`;
@@ -93,32 +137,51 @@ function placeWithHalfSeparation(entries, size) {
     byClub.get(key).push(e);
   });
 
-  const buckets = [...byClub.values()].sort((a, b) => b.length - a.length);
-  let putUpper = true;
+  const groups = [...byClub.values()]
+    .map((g) => shuffleWithSeed(g, seed))
+    .sort((a, b) => b.length - a.length);
 
-  buckets.forEach((group) => {
+  const upperList = [];
+  const lowerList = [];
+
+  groups.forEach((group) => {
     group.forEach((entry) => {
-      if (putUpper && upperOpen.length > 0) {
-        slots[upperOpen.shift()] = entry;
-      } else if (!putUpper && lowerOpen.length > 0) {
-        slots[lowerOpen.shift()] = entry;
-      } else if (upperOpen.length > 0) {
-        slots[upperOpen.shift()] = entry;
-      } else if (lowerOpen.length > 0) {
-        slots[lowerOpen.shift()] = entry;
+      const canUpper = upperList.length < upperOpen.length;
+      const canLower = lowerList.length < lowerOpen.length;
+      const clubInUpper = upperList.filter((x) => x.clubId && x.clubId === entry.clubId).length;
+      const clubInLower = lowerList.filter((x) => x.clubId && x.clubId === entry.clubId).length;
+
+      if (canUpper && canLower) {
+        if (clubInUpper < clubInLower) upperList.push(entry);
+        else if (clubInLower < clubInUpper) lowerList.push(entry);
+        else if (upperList.length <= lowerList.length) upperList.push(entry);
+        else lowerList.push(entry);
+      } else if (canUpper) {
+        upperList.push(entry);
+      } else {
+        lowerList.push(entry);
       }
-      putUpper = !putUpper;
     });
+  });
+
+  const orderedUpper = interleaveByClub(upperList);
+  const orderedLower = interleaveByClub(lowerList);
+
+  orderedUpper.forEach((entry, i) => {
+    slots[upperOpen[i]] = entry;
+  });
+  orderedLower.forEach((entry, i) => {
+    slots[lowerOpen[i]] = entry;
   });
 
   return slots;
 }
 
-export function generateOpenBracket(entries, tournament) {
+export function generateOpenBracket(entries, tournament, seed = 0) {
   if (!entries.length) return { rounds: [], thirdPlaceMatch: null, size: 0 };
 
   const size = Math.max(2, nextPowerOfTwo(entries.length));
-  const slots = placeWithHalfSeparation(entries, size);
+  const slots = placeWithHalfSeparation(entries, size, seed);
 
   const rounds = [];
   let currentSlots = slots;
@@ -180,7 +243,7 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
     return `<p style="color:var(--text-muted)">Belum ada peserta di kelas Open ini.</p>`;
   }
 
-  const cardW = compact ? 186 : 240;
+  const cardW = compact ? 186 : 246;
   const cardH = compact ? 66 : 80;
   const gapX = compact ? 32 : 52;
   const stepY = compact ? 80 : 100;
@@ -213,18 +276,19 @@ export function renderOpenBracketHtml(bracket, clubMap, options = {}) {
       const y = centerY - cardH / 2;
       roundPos.push({ x, y, centerY });
 
-      const renderSlot = (s, idx) => {
+      const renderSlot = (s, cornerClass) => {
         if (s.isBye) {
-          return `<div class="slot-row bye ${compact ? "slot-compact" : ""}"><span class="slot-idx">${idx}</span><span>BYE</span><small>—</small></div>`;
+          return `<div class="slot-row bye ${compact ? "slot-compact" : ""}"><span class="slot-idx neutral">—</span><span>BYE</span><small>—</small></div>`;
         }
         const club = clubMap.get(s.clubId) || "";
         const clashClass = m.sameClubClash && !s.pending ? "clash" : "";
-        const label = s.startNo ? `${s.startNo} ${s.name}` : s.name;
-        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(label)} — ${escapeHtml(club)}"><span class="slot-idx">${idx}</span><span>${escapeHtml(label)}</span><small>${escapeHtml(club)}</small></div>`;
+        const badgeText = s.startNo || "—";
+        const badgeClass = s.pending ? "neutral" : cornerClass;
+        return `<div class="slot-row ${clashClass} ${compact ? "slot-compact" : ""}" title="${escapeHtml(s.name)} — ${escapeHtml(club)}"><span class="slot-idx ${badgeClass}">${escapeHtml(badgeText)}</span><span>${escapeHtml(s.name)}</span><small>${escapeHtml(club)}</small></div>`;
       };
 
       cardsHtml.push(
-        `<div class="match-card-abs ${compact ? "card-compact" : ""}" style="left:${x}px;top:${y}px;width:${cardW}px;height:${cardH}px">${renderSlot(m.slotA, 1)}${renderSlot(m.slotB, 2)}</div>`
+        `<div class="match-card-abs ${compact ? "card-compact" : ""}" style="left:${x}px;top:${y}px;width:${cardW}px;height:${cardH}px">${renderSlot(m.slotA, "aka")}${renderSlot(m.slotB, "ao")}</div>`
       );
     });
 

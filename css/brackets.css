@@ -111,6 +111,32 @@
   color: var(--primary);
 }
 
+.slot-idx.aka {
+  background: #dc2626;
+  color: #fff;
+  padding: 0 5px;
+  border-radius: 4px;
+  font-size: 11px;
+  text-align: center;
+  min-width: 28px;
+}
+
+.slot-idx.ao {
+  background: #2563eb;
+  color: #fff;
+  padding: 0 5px;
+  border-radius: 4px;
+  font-size: 11px;
+  text-align: center;
+  min-width: 28px;
+}
+
+.slot-idx.neutral {
+  color: var(--text-muted);
+  min-width: 28px;
+  text-align: center;
+}
+
 .slot-row.clash {
   border-color: #ef4444;
   background: var(--danger-soft);

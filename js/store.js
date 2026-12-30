@@ -40,6 +40,7 @@ export class Store {
       filters: { type: "all", discipline: "all", onlyUnderQuota: false },
       selectedCategoryId: null,
       festivalByeOverrides: {},
+      bracketSeeds: {},
       previewOpen: false,
       exportingPdf: false,
       data: this.#cloneSeed()
@@ -112,6 +113,21 @@ export class Store {
 
   setExportingPdf(exporting) {
     this.state.exportingPdf = Boolean(exporting);
+    this.emit();
+  }
+
+  setBracketSeed(categoryId, seed) {
+    this.state.bracketSeeds = {
+      ...this.state.bracketSeeds,
+      [categoryId]: seed
+    };
+    this.emit();
+  }
+
+  resetBracketSeed(categoryId) {
+    const next = { ...(this.state.bracketSeeds || {}) };
+    delete next[categoryId];
+    this.state.bracketSeeds = next;
     this.emit();
   }
 

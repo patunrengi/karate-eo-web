@@ -157,8 +157,8 @@ function renderMain(state) {
           </div>
           <div class="tab-bar" role="tablist">
             <button class="tab-btn ${type === "all" ? "active" : ""}" data-type="all">Semua</button>
-            <button class="tab-btn ${type === "open" ? "active" : ""}" data-type="open">Open (P*)</button>
-            <button class="tab-btn ${type === "festival" ? "active" : ""}" data-type="festival">Festival (F*)</button>
+            <button class="tab-btn ${type === "open" ? "active" : ""}" data-type="open">Open</button>
+            <button class="tab-btn ${type === "festival" ? "active" : ""}" data-type="festival">Festival</button>
             <button class="tab-btn ${discipline === "Kata" ? "active" : ""}" data-disc="${discipline === "Kata" ? "all" : "Kata"}">Kata</button>
             <button class="tab-btn ${discipline === "Kumite" ? "active" : ""}" data-disc="${discipline === "Kumite" ? "all" : "Kumite"}">Kumite</button>
             <button class="tab-btn ${onlyUnderQuota ? "active" : ""}" id="tab-under">Belum Layak</button>
@@ -212,8 +212,8 @@ function renderMain(state) {
     const filterTabsHtml = `
       <div class="tab-bar" role="tablist" aria-label="Filter Tipe Bagan">
         <button class="tab-btn ${bracketType === "all" ? "active" : ""}" data-bracket-type="all">Semua</button>
-        <button class="tab-btn ${bracketType === "open" ? "active" : ""}" data-bracket-type="open">Open (P*)</button>
-        <button class="tab-btn ${bracketType === "festival" ? "active" : ""}" data-bracket-type="festival">Festival (F*)</button>
+        <button class="tab-btn ${bracketType === "open" ? "active" : ""}" data-bracket-type="open">Open</button>
+        <button class="tab-btn ${bracketType === "festival" ? "active" : ""}" data-bracket-type="festival">Festival</button>
       </div>
     `;
 
@@ -230,15 +230,16 @@ function renderMain(state) {
         </div>
       `;
       document.querySelectorAll("[data-bracket-type]").forEach((b) => {
-        b.onclick = () => store.setFilter({ type: b.dataset.bracket-type });
+        b.onclick = () => store.setFilter({ type: b.dataset.bracketType });
       });
       return;
     }
 
+    const activeSeed = Number(state.bracketSeeds?.[activeCat.id] || 0);
     const entries = buildEntriesForCategory(state, trn.id, activeCat.id);
     const elig = evaluateCategoryEligibility(activeCat, entries.length, trn);
 
-    const pools = splitIntoBalancedPools(entries, 8);
+    const pools = splitIntoBalancedPools(entries, 8, activeSeed);
     const sheetItems = pools.map((p) => ({
       key: `pool-${p.index}`,
       label: pools.length > 1 ? `Pool ${p.index}` : "Lembar 1",
@@ -250,7 +251,8 @@ function renderMain(state) {
         clubMap,
         poolLabel: p.label,
         totalPools: pools.length,
-        poolIndex: p.index
+        poolIndex: p.index,
+        seed: activeSeed
       })
     }));
 
@@ -299,7 +301,7 @@ function renderMain(state) {
 
     let bodyHtml = "";
     if (activeCat.type === "open") {
-      const bracket = generateOpenBracket(entries, trn);
+      const bracket = generateOpenBracket(entries, trn, activeSeed);
       bodyHtml = renderOpenBracketHtml(bracket, clubMap);
     } else {
       const overrideBye = state.festivalByeOverrides?.[activeCat.id] || null;
@@ -335,6 +337,12 @@ function renderMain(state) {
           <div class="filters" style="flex-wrap:wrap;gap:8px;align-items:center">
             ${filterTabsHtml}
             <select id="sel-bracket-cat">${catOptions}</select>
+            ${
+              activeCat.type === "open"
+                ? `<button class="btn" id="btn-regenerate">Generate Ulang</button>
+                   <button class="btn" id="btn-reset-order" ${activeSeed ? "" : "disabled"}>Reset Urutan</button>`
+                : ""
+            }
             <button class="btn" id="btn-preview">Preview</button>
             <button class="btn btn-primary" id="btn-export" ${state.exportingPdf ? "disabled" : ""}>${exportLabel}</button>
           </div>
@@ -362,6 +370,23 @@ function renderMain(state) {
     document.getElementById("btn-preview").onclick = () => store.setPreviewOpen(true);
     document.getElementById("btn-export").onclick = exportAllSheets;
 
+    const btnRegen = document.getElementById("btn-regenerate");
+    if (btnRegen) {
+      btnRegen.onclick = () => {
+        const nextSeed = (activeSeed || 0) + 1 + Math.floor(Math.random() * 999);
+        store.setBracketSeed(activeCat.id, nextSeed);
+        toast("Bagan berhasil di-generate ulang.");
+      };
+    }
+
+    const btnResetOrder = document.getElementById("btn-reset-order");
+    if (btnResetOrder) {
+      btnResetOrder.onclick = () => {
+        store.resetBracketSeed(activeCat.id);
+        toast("Urutan dikembalikan ke pendaftaran awal.");
+      };
+    }
+
     if (state.previewOpen) {
       document.getElementById("btn-close-preview").onclick = () => store.setPreviewOpen(false);
       document.getElementById("btn-modal-export").onclick = exportAllSheets;
@@ -384,7 +409,7 @@ function renderMain(state) {
       <div class="card"><div class="kpi-label">Kontingen Terdaftar</div><div class="kpi-value">${state.data.clubs.length}</div></div>
       <div class="card"><div class="kpi-label">Atlet Unik</div><div class="kpi-value">${state.data.athletes.length}</div></div>
       <div class="card"><div class="kpi-label">Pendaftaran Turnamen</div><div class="kpi-value">${regs.length}</div></div>
-      <div class="card"><div class="kpi-label">Kelas (P*: ${openCount} / F*: ${festCount})</div><div class="kpi-value">${state.data.categories.length}</div></div>
+      <div class="card"><div class="kpi-label">Kelas (Open: ${openCount} / Festival: ${festCount})</div><div class="kpi-value">${state.data.categories.length}</div></div>
       <div class="card"><div class="kpi-label">Open di Bawah Ambang</div><div class="kpi-value">${underOpen}</div></div>
     </div>
     <div class="card">
