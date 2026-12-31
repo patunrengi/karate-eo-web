@@ -78,9 +78,21 @@ function inferDiscipline(desc = "") {
   return /kumite/i.test(desc) ? "Kumite" : "Kata";
 }
 
-function inferWeightLabel(desc = "") {
-  const m = String(desc).match(/([+-]?\d+\s*kg)/i);
-  return m ? m[1].toUpperCase() : "";
+function inferWeightBounds(desc = "") {
+  const text = String(desc).replace(",", ".");
+  const under = text.match(/-\s*(\d+(?:\.\d+)?)\s*kg/i);
+  if (under) return { label: `-${under[1]} kg`, min: 0, max: Number(under[1]) };
+  const over = text.match(/\+\s*(\d+(?:\.\d+)?)\s*kg/i);
+  if (over) return { label: `+${over[1]} kg`, min: Number(over[1]), max: 999 };
+  const range = text.match(/(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)\s*kg/i);
+  if (range) return { label: `${range[1]}-${range[2]} kg`, min: Number(range[1]), max: Number(range[2]) };
+  return { label: "", min: null, max: null };
+}
+
+function inferGender(desc = "") {
+  if (/putri|female|\bpi\b/i.test(desc)) return "Putri";
+  if (/putra|male|\bpa\b/i.test(desc)) return "Putra";
+  return "";
 }
 
 export async function loadTournamentDatasetFromCsv(fallbackSeed, baseTournament) {
@@ -98,13 +110,17 @@ export async function loadTournamentDatasetFromCsv(fallbackSeed, baseTournament)
     .map((r) => {
       const id = String(r.Id).trim();
       const name = String(r.Description || id).trim();
+      const w = inferWeightBounds(name);
       return {
         id,
         type: "open",
         name,
         discipline: inferDiscipline(name),
         mode: /beregu/i.test(name) ? "Beregu" : "Perorangan",
-        weightLabel: inferWeightLabel(name)
+        gender: inferGender(name),
+        weightLabel: w.label,
+        weightMinKg: w.min,
+        weightMaxKg: w.max
       };
     });
 
@@ -121,12 +137,21 @@ export async function loadTournamentDatasetFromCsv(fallbackSeed, baseTournament)
     if (!categoryId) return;
 
     if (!clubMap.has(clubId)) {
-      clubMap.set(clubId, { id: clubId, name: clubName });
+      clubMap.set(clubId, { id: clubId, name: clubName, paymentStatus: "Unpaid" });
     }
 
     const athleteId = `ath-${rawId}`;
     if (!athleteMap.has(athleteId)) {
-      athleteMap.set(athleteId, { id: athleteId, name, clubId });
+      athleteMap.set(athleteId, {
+        id: athleteId,
+        nik: String(r.NIK || "").trim(),
+        name,
+        birthDate: String(r.BirthDate || "").trim(),
+        gender: String(r.Gender || "").trim(),
+        weightKg: r.Weight ? Number(r.Weight) : null,
+        clubId,
+        docName: ""
+      });
     }
 
     registrations.push({
@@ -134,7 +159,9 @@ export async function loadTournamentDatasetFromCsv(fallbackSeed, baseTournament)
       tournamentId: baseTournament.id,
       categoryId,
       athleteId,
-      clubId
+      clubId,
+      weighInKg: r.Weight ? Number(r.Weight) : null,
+      weighInStatus: "Belum"
     });
   });
 
