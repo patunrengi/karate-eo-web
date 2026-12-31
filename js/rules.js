@@ -12,15 +12,13 @@ export function evaluateCategoryEligibility(category, participantCount, tourname
     };
   }
 
-  const parity = participantCount % 2 === 0 ? "genap" : "ganjil";
-  const eligible = participantCount >= 1;
+  const minAthletes = tournament?.openMinAthletes ?? 2;
+  const eligible = participantCount >= minAthletes;
   return {
-    ruleType: "festival_parity",
+    ruleType: "open_min_athletes",
     eligible,
-    label: parity === "ganjil" ? "Ganjil (1 BYE)" : "Genap (1v1)",
-    badgeClass: parity === "ganjil" ? "badge-warn" : "badge-ok",
-    needsByeDragDrop: parity === "ganjil",
-    parity
+    label: eligible ? "Layak" : `Kurang (min ${minAthletes})`,
+    badgeClass: eligible ? "badge-ok" : "badge-warn"
   };
 }
 

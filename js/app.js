@@ -77,9 +77,8 @@ function renderMain(state) {
   const main = document.getElementById("main-content");
 
   if (state.activeRoute === "classes") {
-    const { type, discipline, onlyUnderQuota } = state.filters;
+    const { discipline, onlyUnderQuota } = state.filters;
     const rows = state.data.categories
-      .filter((c) => type === "all" || c.type === type)
       .filter((c) => discipline === "all" || c.discipline === discipline)
       .map((c) => {
         const cnt = countByCat.get(c.id) || 0;
@@ -93,14 +92,12 @@ function renderMain(state) {
         <div class="toolbar">
           <div>
             <h2 style="margin:0">Kelas Pertandingan</h2>
-            <small style="color:var(--text-muted)">Open cek minimal ${trn.openMinAthletes} atlet • Festival cek genap/ganjil</small>
+            <small style="color:var(--text-muted)">Open cek minimal ${trn.openMinAthletes} atlet</small>
           </div>
           <div class="tab-bar" role="tablist">
-            <button class="tab-btn ${type === "all" ? "active" : ""}" data-type="all">Semua</button>
-            <button class="tab-btn ${type === "open" ? "active" : ""}" data-type="open">Open</button>
-            <button class="tab-btn ${type === "festival" ? "active" : ""}" data-type="festival">Festival</button>
-            <button class="tab-btn ${discipline === "Kata" ? "active" : ""}" data-disc="${discipline === "Kata" ? "all" : "Kata"}">Kata</button>
-            <button class="tab-btn ${discipline === "Kumite" ? "active" : ""}" data-disc="${discipline === "Kumite" ? "all" : "Kumite"}">Kumite</button>
+            <button class="tab-btn ${discipline === "all" ? "active" : ""}" data-disc="all">Semua</button>
+            <button class="tab-btn ${discipline === "Kata" ? "active" : ""}" data-disc="Kata">Kata</button>
+            <button class="tab-btn ${discipline === "Kumite" ? "active" : ""}" data-disc="Kumite">Kumite</button>
             <button class="tab-btn ${onlyUnderQuota ? "active" : ""}" id="tab-under">Belum Layak</button>
           </div>
         </div>
@@ -113,7 +110,7 @@ function renderMain(state) {
               ${rows.map(({ c, cnt, elig }) => `
                 <tr>
                   <td><strong>${c.id}</strong></td>
-                  <td><span class="badge ${c.type === "open" ? "badge-open" : "badge-festival"}">${c.type.toUpperCase()}</span></td>
+                  <td><span class="badge badge-open">OPEN</span></td>
                   <td>${c.name}</td>
                   <td>${c.mode}</td>
                   <td>${c.weightLabel || "—"}</td>
@@ -127,9 +124,6 @@ function renderMain(state) {
       </div>
     `;
 
-    document.querySelectorAll("[data-type]").forEach((b) => {
-      b.onclick = () => store.setFilter({ type: b.dataset.type });
-    });
     document.querySelectorAll("[data-disc]").forEach((b) => {
       b.onclick = () => store.setFilter({ discipline: b.dataset.disc });
     });
@@ -137,10 +131,9 @@ function renderMain(state) {
     return;
   }
 
-  const openCount = state.data.categories.filter((c) => c.type === "open").length;
-  const festCount = state.data.categories.filter((c) => c.type === "festival").length;
+  const openCount = state.data.categories.filter((c) => c.type !== "festival").length;
   const underOpen = state.data.categories
-    .filter((c) => c.type === "open")
+    .filter((c) => c.type !== "festival")
     .filter((c) => !evaluateCategoryEligibility(c, countByCat.get(c.id) || 0, trn).eligible).length;
 
   main.innerHTML = `
@@ -148,7 +141,7 @@ function renderMain(state) {
       <div class="card"><div class="kpi-label">Kontingen Terdaftar</div><div class="kpi-value">${state.data.clubs.length}</div></div>
       <div class="card"><div class="kpi-label">Atlet Unik</div><div class="kpi-value">${state.data.athletes.length}</div></div>
       <div class="card"><div class="kpi-label">Pendaftaran Turnamen</div><div class="kpi-value">${regs.length}</div></div>
-      <div class="card"><div class="kpi-label">Kelas (Open: ${openCount} / Festival: ${festCount})</div><div class="kpi-value">${state.data.categories.length}</div></div>
+      <div class="card"><div class="kpi-label">Kelas Open</div><div class="kpi-value">${openCount}</div></div>
       <div class="card"><div class="kpi-label">Open di Bawah Ambang</div><div class="kpi-value">${underOpen}</div></div>
     </div>
     <div class="card">

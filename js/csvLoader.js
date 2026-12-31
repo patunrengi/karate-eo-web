@@ -66,6 +66,8 @@ async function fetchCsvRows(url) {
 
 function slugClubId(name) {
   const slug = String(name || "")
+    .replace(/\s+/g, " ")
+    .trim()
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
@@ -91,30 +93,32 @@ export async function loadTournamentDatasetFromCsv(fallbackSeed, baseTournament)
     throw new Error("CSV kosong");
   }
 
-  const categories = kelasRows.map((r) => {
-    const id = r.Id;
-    const name = r.Description || id;
-    const type = String(id).toUpperCase().startsWith("F") ? "festival" : "open";
-    return {
-      id,
-      type,
-      name,
-      discipline: inferDiscipline(name),
-      mode: /beregu/i.test(name) ? "Beregu" : "Perorangan",
-      weightLabel: inferWeightLabel(name)
-    };
-  });
+  const categories = kelasRows
+    .filter((r) => String(r.Id || "").trim() !== "")
+    .map((r) => {
+      const id = String(r.Id).trim();
+      const name = String(r.Description || id).trim();
+      return {
+        id,
+        type: "open",
+        name,
+        discipline: inferDiscipline(name),
+        mode: /beregu/i.test(name) ? "Beregu" : "Perorangan",
+        weightLabel: inferWeightLabel(name)
+      };
+    });
 
   const clubMap = new Map();
   const athleteMap = new Map();
   const registrations = [];
 
   pesertaRows.forEach((r, idx) => {
-    const rawId = r.Id || String(idx + 1);
-    const name = r.Name || `Atlet ${rawId}`;
-    const clubName = r.Club || "Tanpa Kontingen";
+    const rawId = String(r.Id || idx + 1).trim();
+    const name = String(r.Name || `Atlet ${rawId}`).trim();
+    const clubName = String(r.Club || "Tanpa Kontingen").trim();
     const clubId = slugClubId(clubName);
-    const categoryId = r["Category Id"];
+    const categoryId = String(r["Category Id"] || "").trim();
+    if (!categoryId) return;
 
     if (!clubMap.has(clubId)) {
       clubMap.set(clubId, { id: clubId, name: clubName });
