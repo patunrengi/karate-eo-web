@@ -26,14 +26,11 @@ export class Store {
         role: parsed.role || base.role,
         activeClubId: parsed.activeClubId || base.activeClubId,
         activeTournamentId: parsed.activeTournamentId || base.activeTournamentId,
-        activeRoute: parsed.activeRoute === "print" ? "brackets" : (parsed.activeRoute || "overview"),
+        activeRoute: parsed.activeRoute === "brackets" || parsed.activeRoute === "print"
+          ? "overview"
+          : (parsed.activeRoute || "overview"),
         filters: { ...base.filters, ...(parsed.filters || {}) },
         selectedCategoryId: parsed.selectedCategoryId ?? null,
-        festivalByeOverrides: parsed.festivalByeOverrides || {},
-        bracketSeeds: parsed.bracketSeeds || {},
-        previewOpen: false,
-        exportingPdf: false,
-        exportProgress: "",
         data: base.data
       };
     } catch {
@@ -49,11 +46,6 @@ export class Store {
       activeRoute: "overview",
       filters: { type: "all", discipline: "all", onlyUnderQuota: false },
       selectedCategoryId: null,
-      festivalByeOverrides: {},
-      bracketSeeds: {},
-      previewOpen: false,
-      exportingPdf: false,
-      exportProgress: "",
       data: this.#cloneSeed()
     };
   }
@@ -65,9 +57,7 @@ export class Store {
       activeTournamentId: this.state.activeTournamentId,
       activeRoute: this.state.activeRoute,
       filters: this.state.filters,
-      selectedCategoryId: this.state.selectedCategoryId,
-      festivalByeOverrides: this.state.festivalByeOverrides,
-      bracketSeeds: this.state.bracketSeeds
+      selectedCategoryId: this.state.selectedCategoryId
     };
     localStorage.setItem(STORAGE_KEY, JSON.stringify(lightweightState));
   }
@@ -96,8 +86,7 @@ export class Store {
   }
 
   setRoute(route) {
-    this.state.activeRoute = route;
-    this.state.previewOpen = false;
+    this.state.activeRoute = route === "brackets" || route === "print" ? "overview" : route;
     this.emit();
   }
 
@@ -114,48 +103,6 @@ export class Store {
   setSelectedCategory(categoryId) {
     this.state.selectedCategoryId = categoryId;
     this.emit();
-  }
-
-  setFestivalBye(categoryId, athleteId) {
-    this.state.festivalByeOverrides = {
-      ...this.state.festivalByeOverrides,
-      [categoryId]: athleteId
-    };
-    this.emit();
-  }
-
-  setBracketSeed(categoryId, seed) {
-    this.state.bracketSeeds = {
-      ...this.state.bracketSeeds,
-      [categoryId]: seed
-    };
-    this.emit();
-  }
-
-  resetBracketSeed(categoryId) {
-    const next = { ...(this.state.bracketSeeds || {}) };
-    delete next[categoryId];
-    this.state.bracketSeeds = next;
-    this.emit();
-  }
-
-  setPrintOptions(patch) {
-    this.state = {
-      ...this.state,
-      ...patch
-    };
-    this.emit();
-  }
-
-  setPreviewOpen(open) {
-    this.state.previewOpen = Boolean(open);
-    this.emit();
-  }
-
-  setExportingPdf(exporting, progress = "") {
-    this.state.exportingPdf = Boolean(exporting);
-    this.state.exportProgress = exporting ? progress : "";
-    this.listeners.forEach((fn) => fn(this.state));
   }
 
   resetSeed() {
